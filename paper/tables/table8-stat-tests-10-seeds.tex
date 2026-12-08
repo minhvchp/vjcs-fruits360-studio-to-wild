@@ -1,0 +1,35 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Primary comparisons with $n{=}10$ training seeds (seeds 0--9; the configurations re-run with seven extra seeds
+were fixed before those runs). Fruit-262 test top-1 (\%), source-val selection; A, B: means over the 10 seeds. $\Delta$:
+mean paired difference (pp). CI: 95\% two-level bootstrap (seeds and near-duplicate image clusters, 2{,}000 resamples).
+Sign: seeds with the sign of $\Delta$. $p$ values are Holm-corrected within this family of 16
+comparisons: paired $t$-test over seeds, Wilcoxon signed-rank over seeds (exact; smallest attainable two-sided value
+$2/2^{10}$), and the two-level bootstrap (Wald). LMMD rows use unlabeled target images.}
+\label{tab:tests10}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{ll cc cc c ccc}
+\toprule
+Comparison (A vs B) & Setting & A & B & $\Delta$ & 95\% CI & Sign & $p_t^{\text{H}}$ & $p_{W}^{\text{H}}$ & $p_{\text{2-lev}}^{\text{H}}$ \\
+\midrule
+BG+geom vs ERM & ConvNeXt-T FT & 27.5 & 25.2 & +2.3 & [+1.4, +3.3] & 10/10 & 0.002 & 0.031 & $<$0.001 \\
+BG+geom vs ERM & ConvNeXt-T LP-FT & 35.9 & 32.1 & +3.8 & [+3.2, +4.4] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom vs ERM & ResNet-50 FT & 21.6 & 5.3 & +16.3 & [+15.2, +17.4] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom vs ERM & ResNet-50 LP-FT & 30.3 & 27.3 & +3.0 & [+2.0, +3.9] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG only vs ERM & ConvNeXt-T FT & 29.0 & 25.2 & +3.7 & [+2.9, +4.7] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+geom-only vs ERM & ConvNeXt-T FT & 27.9 & 25.2 & +2.7 & [+2.0, +3.5] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom vs BG only & ConvNeXt-T FT & 27.5 & 29.0 & $-$1.5 & [$-$2.1, $-$0.8] & 10/10 & 0.002 & 0.031 & $<$0.001 \\
+BG+geom vs geom-only & ConvNeXt-T FT & 27.5 & 27.9 & $-$0.4 & [$-$1.1, +0.2] & 6/10 & 0.348 & 0.211 & 0.407 \\
+BG only vs ERM & ConvNeXt-T LP-FT & 33.9 & 32.1 & +1.8 & [+1.4, +2.3] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+geom-only vs ERM & ConvNeXt-T LP-FT & 34.0 & 32.1 & +2.0 & [+1.6, +2.4] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom vs BG only & ConvNeXt-T LP-FT & 35.9 & 33.9 & +2.0 & [+1.4, +2.5] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom vs geom-only & ConvNeXt-T LP-FT & 35.9 & 34.0 & +1.9 & [+1.3, +2.4] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+LMMD vs ERM & ConvNeXt-T LP-FT & 29.5 & 32.1 & $-$2.6 & [$-$2.9, $-$2.3] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+BG+geom+LMMD vs BG+geom & ConvNeXt-T LP-FT & 44.8 & 35.9 & +8.9 & [+8.0, +9.8] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+LMMD vs ERM & ResNet-50 LP-FT & 27.3 & 27.3 & $-$0.0 & [$-$0.2, +0.1] & 6/10 & 0.536 & 0.557 & 0.570 \\
+BG+geom+LMMD vs BG+geom & ResNet-50 LP-FT & 39.0 & 30.3 & +8.7 & [+7.1, +10.3] & 10/10 & $<$0.001 & 0.031 & $<$0.001 \\
+\bottomrule
+\end{tabular}
+\end{table*}

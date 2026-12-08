@@ -1,0 +1,105 @@
+family,A,B,bb,finetune,setting_A,n_seed,acc_A_old,acc_A_new,acc_B_old,acc_B_new,delta_pp_old,delta_pp_new,concl_img_old,concl_img_new,p_seed_t_old,p_seed_t_new,p_seed_t_holm_old,p_seed_t_holm_new,p_seed_t_holm_primary,n_seed_same_sign_old,n_seed_same_sign_new,concl_2level,changed_concl_img,changed_seed_holm
+E5 vs ERM,ColorJitter,ERM,CNXT,FT,na,3,25.783,25.783,23.662,23.662,2.1206,2.1206,+,+,0.096504,0.096504,1,1,,3,3,+,False,False
+E5 vs ERM,WB-emulator,ERM,CNXT,FT,na,3,25.473,25.473,23.662,23.662,1.8104,1.8104,+,+,0.054417,0.054417,1,1,,3,3,+,False,False
+E5 vs ERM,AugMix-JSD,ERM,CNXT,FT,na,3,24.927,24.927,23.662,23.662,1.2652,1.2652,+,+,0.058713,0.058713,1,1,,3,3,+,False,False
+E5 vs ERM,BG-Places+geom,ERM,CNXT,FT,na,10,27.376,27.49,23.662,25.215,3.7144,2.2755,+,+,0.057383,0.00064673,1,0.071787,0.0021757,3,10,+,False,False
+E5 vs ERM,MixStyle,ERM,CNXT,FT,na,3,15.022,15.022,23.662,23.662,-8.6398,-8.6398,-,-,0.055627,0.055627,1,1,,3,3,-,False,False
+E5 vs ERM,AmpMix-Places,ERM,CNXT,FT,na,3,24.455,24.455,23.662,23.662,0.7926,0.7926,+,+,0.48961,0.48961,1,1,,2,2,ns,False,False
+E5 vs ERM,ColorJitter,ERM,CNXT,LP-FT,na,3,34.341,34.341,31.96,31.96,2.3815,2.3815,+,+,0.0013881,0.0013881,0.11243,0.14158,,3,3,+,False,False
+E5 vs ERM,WB-emulator,ERM,CNXT,LP-FT,na,3,33.403,33.403,31.96,31.96,1.4437,1.4437,+,+,0.0039191,0.0039191,0.25474,0.34097,,3,3,+,False,False
+E5 vs ERM,AugMix-JSD,ERM,CNXT,LP-FT,na,3,32.654,32.654,31.96,31.96,0.69414,0.69414,+,+,0.057283,0.057283,1,1,,3,3,ns,False,False
+E5 vs ERM,BG-Places+geom,ERM,CNXT,LP-FT,na,10,35.523,35.876,31.96,32.063,3.563,3.8122,+,+,0.012101,3.7113e-09,0.62924,5.233e-07,4.8247e-08,3,10,+,False,True
+E5 vs ERM,MixStyle,ERM,CNXT,LP-FT,na,3,24.558,24.558,31.96,31.96,-7.4017,-7.4017,-,-,0.00028432,0.00028432,0.026158,0.033266,,3,3,-,False,False
+E5 vs ERM,AmpMix-Places,ERM,CNXT,LP-FT,na,3,30.143,30.143,31.96,31.96,-1.8166,-1.8166,-,-,0.0060104,0.0060104,0.36055,0.48073,,3,3,-,False,False
+E5 vs ERM,ColorJitter,ERM,R50,FT,na,3,9.991,9.991,4.9687,4.9687,5.0226,5.0226,+,+,0.010667,0.010667,0.57599,0.73213,,3,3,+,False,False
+E5 vs ERM,WB-emulator,ERM,R50,FT,na,3,6.8283,6.8283,4.9687,4.9687,1.8597,1.8597,+,+,0.22743,0.22743,1,1,,2,2,ns,False,False
+E5 vs ERM,AugMix-JSD,ERM,R50,FT,na,3,13.166,13.166,4.9687,4.9687,8.198,8.198,+,+,0.00049932,0.00049932,0.04444,0.056923,,3,3,+,False,True
+E5 vs ERM,BG-Places+geom,ERM,R50,FT,na,10,22.285,21.628,4.9687,5.301,17.318,16.327,+,+,0.00085301,2.1343e-10,0.071652,3.0521e-08,3.2015e-09,3,10,+,False,True
+E5 vs ERM,MixStyle,ERM,R50,FT,na,3,8.1943,8.1943,4.9687,4.9687,3.2258,3.2258,+,+,0.040759,0.040759,1,1,,3,3,+,False,False
+E5 vs ERM,AmpMix-Places,ERM,R50,FT,na,3,13.33,13.33,4.9687,4.9687,8.3616,8.3616,+,+,0.0066818,0.0066818,0.38086,0.50113,,3,3,+,False,False
+E5 vs ERM,ColorJitter,ERM,R50,LP-FT,na,3,7.1343,7.1343,27.587,27.587,-20.452,-20.452,-,-,0.00025847,0.00025847,0.024297,0.030759,,3,3,-,False,False
+E5 vs ERM,WB-emulator,ERM,R50,LP-FT,na,3,27.704,27.704,27.587,27.587,0.11692,0.11692,ns,ns,0.37259,0.37259,1,1,,2,2,ns,False,False
+E5 vs ERM,AugMix-JSD,ERM,R50,LP-FT,na,3,30.979,30.979,27.587,27.587,3.3919,3.3919,+,+,0.00043484,0.00043484,0.039571,0.050442,,3,3,+,False,True
+E5 vs ERM,BG-Places+geom,ERM,R50,LP-FT,na,10,31.501,30.322,27.587,27.347,3.9137,2.9748,+,+,0.041551,6.3769e-05,1,0.00829,0.00031885,3,10,+,False,True
+E5 vs ERM,MixStyle,ERM,R50,LP-FT,na,3,12.677,12.677,27.587,27.587,-14.91,-14.91,-,-,0.1832,0.1832,1,1,,3,3,ns,False,False
+E5 vs ERM,AmpMix-Places,ERM,R50,LP-FT,na,3,27.774,27.774,27.587,27.587,0.18707,0.18707,ns,ns,0.41402,0.41402,1,1,,2,2,ns,False,False
+E7a ablation,BG-Places-only,ERM,CNXT,FT,na,10,28.318,28.963,23.662,25.215,4.6559,3.7483,+,+,0.035543,1.6136e-05,1,0.0021621,0.00011295,3,10,+,False,True
+E7a ablation,geom-only,ERM,CNXT,FT,na,10,27.341,27.94,23.662,25.215,3.6787,2.7252,+,+,0.044287,2.9963e-05,1,0.0039851,0.00017978,3,10,+,False,True
+E7a ablation,BG-Places+geom,BG-Places-only,CNXT,FT,na,10,27.376,27.49,28.318,28.963,-0.94151,-1.4728,-,-,0.36227,0.00054391,1,0.061462,0.0021757,3,10,-,False,False
+E7a ablation,BG-Places+geom,geom-only,CNXT,FT,na,10,27.376,27.49,27.341,27.94,0.035691,-0.44971,ns,ns,0.95928,0.17392,1,1,0.34784,2,6,ns,False,False
+E7a ablation,BG-Places-only,ERM,CNXT,LP-FT,na,10,33.956,33.907,31.96,32.063,1.9963,1.8432,+,+,0.0015974,7.3746e-07,0.123,0.00010251,8.112e-06,3,10,+,False,True
+E7a ablation,geom-only,ERM,CNXT,LP-FT,na,10,34.068,34.025,31.96,32.063,2.1083,1.9613,+,+,0.0023594,1.1288e-08,0.16987,1.5803e-06,1.3545e-07,3,10,+,False,True
+E7a ablation,BG-Places+geom,BG-Places-only,CNXT,LP-FT,na,10,35.523,35.876,33.956,33.907,1.5667,1.9691,+,+,0.06474,3.0136e-06,1,0.00041287,2.7123e-05,3,10,+,False,True
+E7a ablation,BG-Places+geom,geom-only,CNXT,LP-FT,na,10,35.523,35.876,34.068,34.025,1.4547,1.8509,+,+,0.094821,8.4071e-06,1,0.0011434,6.7257e-05,3,10,+,False,True
+E7a ablation,BG-Places-only,ERM,R50,FT,na,3,9.7163,9.7163,4.9687,4.9687,4.7482,4.7482,+,+,0.038945,0.038945,1,1,,3,3,+,False,False
+E7a ablation,geom-only,ERM,R50,FT,na,3,16.66,16.66,4.9687,4.9687,11.692,11.692,+,+,0.0098117,0.0098117,0.53965,0.68682,,3,3,+,False,False
+E7a ablation,BG-Places+geom,BG-Places-only,R50,FT,na,3,22.285,22.285,9.7163,9.7163,12.569,12.569,+,+,0.0035114,0.0035114,0.23878,0.31954,,3,3,+,False,False
+E7a ablation,BG-Places+geom,geom-only,R50,FT,na,3,22.285,22.285,16.66,16.66,5.6257,5.6257,+,+,0.013824,0.013824,0.67698,0.82895,,3,3,+,False,False
+E7a ablation,BG-Places-only,ERM,R50,LP-FT,na,3,12.767,12.767,27.587,27.587,-14.821,-14.821,-,-,0.0014838,0.0014838,0.11574,0.1469,,3,3,-,False,False
+E7a ablation,geom-only,ERM,R50,LP-FT,na,3,21.282,21.282,27.587,27.587,-6.3051,-6.3051,-,-,0.0020792,0.0020792,0.15386,0.19961,,3,3,-,False,False
+E7a ablation,BG-Places+geom,BG-Places-only,R50,LP-FT,na,3,31.501,31.501,12.767,12.767,18.734,18.734,+,+,0.0016684,0.0016684,0.1268,0.1635,,3,3,+,False,False
+E7a ablation,BG-Places+geom,geom-only,R50,LP-FT,na,3,31.501,31.501,21.282,21.282,10.219,10.219,+,+,0.010962,0.010962,0.581,0.73448,,3,3,+,False,False
+UDA vs source,DANN,ERM,CNXT,LP-FT,inductive,3,29.128,29.128,31.96,31.96,-2.8319,-2.8319,-,-,0.013072,0.013072,0.66666,0.82352,,3,3,-,False,False
+UDA vs source,LMMD,ERM,CNXT,LP-FT,inductive,10,29.491,29.458,31.96,32.063,-2.4689,-2.6056,-,-,0.00021676,4.2082e-11,0.020592,6.0598e-09,6.7331e-10,3,10,-,False,False
+UDA vs source,BG-Places+geom+DANN,BG-Places+geom,CNXT,LP-FT,inductive,3,35.876,35.876,35.523,35.523,0.35322,0.35322,ns,ns,0.41017,0.41017,1,1,,2,2,ns,False,False
+UDA vs source,BG-Places+geom+LMMD,BG-Places+geom,CNXT,LP-FT,inductive,10,44.645,44.794,35.523,35.876,9.1222,8.9185,+,+,0.0056773,1.402e-09,0.34631,1.9908e-07,1.9628e-08,3,10,+,False,True
+UDA vs source,DANN,ERM,R50,LP-FT,inductive,3,27.427,27.427,27.587,27.587,-0.16,-0.16,-,-,0.13626,0.13626,1,1,,3,3,ns,False,False
+UDA vs source,LMMD,ERM,R50,LP-FT,inductive,10,27.427,27.312,27.587,27.347,-0.16,-0.035445,-,ns,0.13626,0.53621,1,1,0.53621,3,6,ns,True,False
+UDA vs source,BG-Places+geom+DANN,BG-Places+geom,R50,LP-FT,inductive,3,31.775,31.775,31.501,31.501,0.27446,0.27446,ns,ns,0.88523,0.88523,1,1,,2,2,ns,False,False
+UDA vs source,BG-Places+geom+LMMD,BG-Places+geom,R50,LP-FT,inductive,10,38.591,39.021,31.501,30.322,7.0903,8.6989,+,+,0.064094,1.5296e-06,1,0.00021108,1.5296e-05,3,10,+,False,True
+TTA vs base,ERM+BN-adapt,ERM,R50,FT,inductive,3,13.53,13.53,4.9687,4.9687,8.561,8.561,+,+,0.0042875,0.0042875,0.2744,0.36444,,3,3,+,False,False
+TTA vs base,ERM+BN-adapt,ERM,R50,FT,transductive,3,12.922,12.922,4.9687,4.9687,7.953,7.953,+,+,0.0060091,0.0060091,0.36055,0.48073,,3,3,+,False,False
+TTA vs base,ERM+BN-adapt,ERM,R50,LP-FT,inductive,3,14.897,14.897,27.587,27.587,-12.69,-12.69,-,-,0.00010301,0.00010301,0.010301,0.012979,,3,3,-,False,False
+TTA vs base,ERM+BN-adapt,ERM,R50,LP-FT,transductive,3,13.907,13.907,27.587,27.587,-13.68,-13.68,-,-,0.00017431,0.00017431,0.016908,0.021092,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,CNXT,FT,inductive,3,1.9717,1.9717,23.662,23.662,-21.691,-21.691,-,-,0.0038192,0.0038192,0.25455,0.33813,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,CNXT,FT,transductive,3,4.1313,4.1313,23.662,23.662,-19.531,-19.531,-,-,0.0025444,0.0025444,0.17811,0.23663,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,CNXT,LP-FT,inductive,3,2.0207,2.0207,31.96,31.96,-29.939,-29.939,-,-,1.412e-05,1.412e-05,0.0014684,0.0019061,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,CNXT,LP-FT,transductive,3,11.044,11.044,31.96,31.96,-20.916,-20.916,-,-,0.0005917,0.0005917,0.05207,0.066271,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,R50,FT,inductive,3,13.482,13.482,4.9687,4.9687,8.513,8.513,+,+,0.0044895,0.0044895,0.28284,0.37712,,3,3,+,False,False
+TTA vs base,ERM+Tent,ERM,R50,FT,transductive,3,12.897,12.897,4.9687,4.9687,7.9296,7.9296,+,+,0.0062703,0.0062703,0.36368,0.48908,,3,3,+,False,False
+TTA vs base,ERM+Tent,ERM,R50,LP-FT,inductive,3,14.405,14.405,27.587,27.587,-13.182,-13.182,-,-,0.00013822,0.00013822,0.013684,0.017139,,3,3,-,False,False
+TTA vs base,ERM+Tent,ERM,R50,LP-FT,transductive,3,13.665,13.665,27.587,27.587,-13.922,-13.922,-,-,0.00016201,0.00016201,0.015877,0.019766,,3,3,-,False,False
+TTA vs base,ERM+T3A,ERM,CNXT,FT,inductive,3,29.818,29.818,23.662,23.662,6.1549,6.1549,+,+,0.047125,0.047125,1,1,,3,3,+,False,False
+TTA vs base,ERM+T3A,ERM,CNXT,FT,transductive,3,29.533,29.533,23.662,23.662,5.8694,5.8694,+,+,0.013184,0.013184,0.66666,0.82352,,3,3,+,False,False
+TTA vs base,ERM+T3A,ERM,CNXT,LP-FT,inductive,3,37.92,37.92,31.96,31.96,5.9605,5.9605,+,+,0.00027215,0.00027215,0.02531,0.032114,,3,3,+,False,False
+TTA vs base,ERM+T3A,ERM,CNXT,LP-FT,transductive,3,38.141,38.141,31.96,31.96,6.1771,6.1771,+,+,4.7347e-05,4.7347e-05,0.0048767,0.0062024,,3,3,+,False,False
+TTA vs base,ERM+T3A,ERM,R50,FT,inductive,3,5.8633,5.8633,4.9687,4.9687,0.89352,0.89352,+,+,0.21755,0.21755,1,1,,2,2,ns,False,False
+TTA vs base,ERM+T3A,ERM,R50,FT,transductive,3,5.569,5.569,4.9687,4.9687,0.6006,0.6006,+,+,0.23563,0.23563,1,1,,2,2,ns,False,False
+TTA vs base,ERM+T3A,ERM,R50,LP-FT,inductive,3,33.52,33.52,27.587,27.587,5.9322,5.9322,+,+,0.0014202,0.0014202,0.11243,0.14202,,3,3,+,False,False
+TTA vs base,ERM+T3A,ERM,R50,LP-FT,transductive,3,32.786,32.786,27.587,27.587,5.1962,5.1962,+,+,0.0011733,0.0011733,0.097384,0.12202,,3,3,+,False,False
+TTA vs base,BG-Places+geom+BN-adapt,BG-Places+geom,R50,FT,inductive,3,26.298,26.298,22.285,22.285,4.0122,4.0122,+,+,0.014135,0.014135,0.67698,0.82895,,3,3,+,False,False
+TTA vs base,BG-Places+geom+BN-adapt,BG-Places+geom,R50,FT,transductive,3,25.545,25.545,22.285,22.285,3.259,3.259,+,+,0.02187,0.02187,0.96575,1,,3,3,+,False,False
+TTA vs base,BG-Places+geom+BN-adapt,BG-Places+geom,R50,LP-FT,inductive,3,29.578,29.578,31.501,31.501,-1.9224,-1.9224,-,-,0.41449,0.41449,1,1,,2,2,ns,False,False
+TTA vs base,BG-Places+geom+BN-adapt,BG-Places+geom,R50,LP-FT,transductive,3,28.495,28.495,31.501,31.501,-3.0055,-3.0055,-,-,0.25767,0.25767,1,1,,2,2,ns,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,CNXT,FT,inductive,3,1.8647,1.8647,27.376,27.376,-25.512,-25.512,-,-,0.0004609,0.0004609,0.04148,0.053003,,3,3,-,False,True
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,CNXT,FT,transductive,3,7.958,7.958,27.376,27.376,-19.419,-19.419,-,-,0.0037992,0.0037992,0.25455,0.33813,,3,3,-,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,CNXT,LP-FT,inductive,3,4.7197,4.7197,35.523,35.523,-30.803,-30.803,-,-,0.0023872,0.0023872,0.16987,0.2244,,3,3,-,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,CNXT,LP-FT,transductive,3,21.222,21.222,35.523,35.523,-14.301,-14.301,-,-,0.036575,0.036575,1,1,,3,3,-,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,R50,FT,inductive,3,26.402,26.402,22.285,22.285,4.1156,4.1156,+,+,0.013816,0.013816,0.67698,0.82895,,3,3,+,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,R50,FT,transductive,3,25.581,25.581,22.285,22.285,3.2947,3.2947,+,+,0.021461,0.021461,0.96575,1,,3,3,+,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,R50,LP-FT,inductive,3,29.55,29.55,31.501,31.501,-1.9507,-1.9507,-,-,0.42243,0.42243,1,1,,2,2,ns,False,False
+TTA vs base,BG-Places+geom+Tent,BG-Places+geom,R50,LP-FT,transductive,3,28.481,28.481,31.501,31.501,-3.0202,-3.0202,-,-,0.25603,0.25603,1,1,,2,2,ns,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,CNXT,FT,inductive,3,32.172,32.172,27.376,27.376,4.795,4.795,+,+,0.0013339,0.0013339,0.10938,0.13739,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,CNXT,FT,transductive,3,32.002,32.002,27.376,27.376,4.6264,4.6264,+,+,0.0022551,0.0022551,0.16462,0.21423,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,CNXT,LP-FT,inductive,3,40.91,40.91,35.523,35.523,5.3845,5.3845,+,+,0.0045331,0.0045331,0.28284,0.37712,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,CNXT,LP-FT,transductive,3,41.216,41.216,35.523,35.523,5.6934,5.6934,+,+,0.0014027,0.0014027,0.11243,0.14167,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,R50,FT,inductive,3,28.015,28.015,22.285,22.285,5.7303,5.7303,+,+,0.0019569,0.0019569,0.14677,0.18982,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,R50,FT,transductive,3,27.367,27.367,22.285,22.285,5.0805,5.0805,+,+,0.0029384,0.0029384,0.20275,0.27033,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,R50,LP-FT,inductive,3,34.991,34.991,31.501,31.501,3.4928,3.4928,+,+,0.051906,0.051906,1,1,,3,3,+,False,False
+TTA vs base,BG-Places+geom+T3A,BG-Places+geom,R50,LP-FT,transductive,3,34.728,34.728,31.501,31.501,3.2282,3.2282,+,+,0.064533,0.064533,1,1,,3,3,+,False,False
+UDA+T3A vs UDA,DANN+T3A,DANN,CNXT,LP-FT,inductive,3,31.886,31.886,29.128,29.128,2.7605,2.7605,+,+,0.37933,0.37933,1,1,,2,2,ns,False,False
+UDA+T3A vs UDA,DANN+T3A,DANN,CNXT,LP-FT,transductive,3,31.726,31.726,29.128,29.128,2.5981,2.5981,+,+,0.32805,0.32805,1,1,,2,2,ns,False,False
+UDA+T3A vs UDA,DANN+T3A,DANN,R50,LP-FT,inductive,3,33.753,33.753,27.427,27.427,6.3248,6.3248,+,+,6.7339e-05,6.7339e-05,0.0068686,0.0086867,,3,3,+,False,False
+UDA+T3A vs UDA,DANN+T3A,DANN,R50,LP-FT,transductive,3,32.927,32.927,27.427,27.427,5.5026,5.5026,+,+,0.00074829,0.00074829,0.065102,0.081564,,3,3,+,False,False
+UDA+T3A vs UDA,LMMD+T3A,LMMD,CNXT,LP-FT,inductive,3,34.844,34.844,29.491,29.491,5.3525,5.3525,+,+,0.00082243,0.00082243,0.069906,0.087177,,3,3,+,False,False
+UDA+T3A vs UDA,LMMD+T3A,LMMD,CNXT,LP-FT,transductive,3,34.165,34.165,29.491,29.491,4.6694,4.6694,+,+,0.00018111,0.00018111,0.017386,0.021733,,3,3,+,False,False
+UDA+T3A vs UDA,LMMD+T3A,LMMD,R50,LP-FT,inductive,3,33.753,33.753,27.427,27.427,6.3248,6.3248,+,+,6.7339e-05,6.7339e-05,0.0068686,0.0086867,,3,3,+,False,False
+UDA+T3A vs UDA,LMMD+T3A,LMMD,R50,LP-FT,transductive,3,32.927,32.927,27.427,27.427,5.5026,5.5026,+,+,0.00074829,0.00074829,0.065102,0.081564,,3,3,+,False,False
+UDA+T3A vs UDA,BG-Places+geom+DANN+T3A,BG-Places+geom+DANN,CNXT,LP-FT,inductive,3,33.454,33.454,35.876,35.876,-2.4159,-2.4159,-,-,0.21974,0.21974,1,1,,3,3,ns,False,False
+UDA+T3A vs UDA,BG-Places+geom+DANN+T3A,BG-Places+geom+DANN,CNXT,LP-FT,transductive,3,34.173,34.173,35.876,35.876,-1.7021,-1.7021,-,-,0.37471,0.37471,1,1,,3,3,ns,False,False
+UDA+T3A vs UDA,BG-Places+geom+DANN+T3A,BG-Places+geom+DANN,R50,LP-FT,inductive,3,27.467,27.467,31.775,31.775,-4.3051,-4.3051,-,-,0.008083,0.008083,0.45265,0.59309,,3,3,-,False,False
+UDA+T3A vs UDA,BG-Places+geom+DANN+T3A,BG-Places+geom+DANN,R50,LP-FT,transductive,3,27.853,27.853,31.775,31.775,-3.9236,-3.9236,-,-,0.017201,0.017201,0.79126,0.92887,,3,3,-,False,False
+UDA+T3A vs UDA,BG-Places+geom+LMMD+T3A,BG-Places+geom+LMMD,CNXT,LP-FT,inductive,3,44.342,44.342,44.645,44.645,-0.30645,-0.30645,-,-,0.24075,0.24075,1,1,,2,2,ns,False,False
+UDA+T3A vs UDA,BG-Places+geom+LMMD+T3A,BG-Places+geom+LMMD,CNXT,LP-FT,transductive,3,44.357,44.357,44.645,44.645,-0.28307,-0.28307,-,-,0.11855,0.11855,1,1,,3,3,ns,False,False
+UDA+T3A vs UDA,BG-Places+geom+LMMD+T3A,BG-Places+geom+LMMD,R50,LP-FT,inductive,3,38.559,38.559,38.591,38.591,-0.03323,-0.03323,ns,ns,0.65546,0.65546,1,1,,1,1,ns,False,False
+UDA+T3A vs UDA,BG-Places+geom+LMMD+T3A,BG-Places+geom+LMMD,R50,LP-FT,transductive,3,38.596,38.596,38.591,38.591,0.0073844,0.0073844,ns,ns,0.91835,0.91835,1,1,,2,2,ns,False,False

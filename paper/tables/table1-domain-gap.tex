@@ -1,0 +1,36 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Studio-to-wild gap of ERM (E1). Src: top-1 on the Fruits-360 test split of the same protocol; F262: top-1 on the
+Fruit-262 test set (27{,}084 images, 54 shared species); Clean: top-1 on the manually verified clean subset (2{,}156 images);
+Gap = Src $-$ F262 (computed per seed); \#Coll: species (of 54) with F262 accuracy $<5\%$; $n$: seeds of the by-fruit
+rows (all original-split rows have $n{=}3$).
+By-fruit = our leakage-controlled split; Orig = the original Fruits-360 Training/Test split, whose test frames are
+interleaved with training frames of the same videos. Mean$\pm$std over $n$ seeds (\%); checkpoints selected on source
+validation. $^{\dagger k}$: in $k$ of the $n$ seeds the selected LP-FT checkpoint lies in the linear-probing phase.
+$^{a}$E1b ablation of the ResNet-50 FT collapse. Best F262/Clean per split in bold.}
+\label{tab:gap}
+\small
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{llc ccccc ccc}
+\toprule
+ & & & \multicolumn{5}{c}{By-fruit split (ours)} & \multicolumn{3}{c}{Original split} \\
+\cmidrule(lr){4-8}\cmidrule(lr){9-11}
+Backbone & Protocol & $n$ & Src & F262 & Clean & Gap & \#Coll & Src & F262 & Gap \\
+\midrule
+ResNet-50 & FT & 10 & 61.9$\pm$1.3 & 5.3$\pm$0.9 & 4.9$\pm$0.9 & 56.6$\pm$1.5 & 41.5$\pm$2.4 & 99.9$\pm$0.1 & 6.6$\pm$1.4 & 93.3$\pm$1.4 \\
+ & LP & 3 & 63.8$\pm$0.4 & 27.3$\pm$0.2 & 27.0$\pm$0.2 & 36.5$\pm$0.5 & 18.0$\pm$1.0 & 96.8$\pm$0.1 & 28.5$\pm$0.2 & 68.2$\pm$0.4 \\
+ & LP-FT & 10 & 62.7$\pm$0.6 & 27.3$\pm$0.2$^{\dagger10}$ & 26.9$\pm$0.2 & 35.4$\pm$0.8 & 17.8$\pm$0.8 & 99.7$\pm$0.1 & 4.5$\pm$0.3 & 95.2$\pm$0.3 \\
+ & FT, BN frozen$^{a}$ & 3 & 62.0$\pm$2.7 & 14.9$\pm$0.6 & 14.7$\pm$0.8 & 47.1$\pm$3.2 & 25.3$\pm$0.6 & 100.0$\pm$0.0 & 13.9$\pm$1.2 & 86.0$\pm$1.2 \\
+ & FT, lr $10^{-5}$$^{a}$ & 3 & 59.0$\pm$2.1 & 3.3$\pm$0.2 & 3.1$\pm$0.4 & 55.7$\pm$2.3 & 50.7$\pm$0.6 & 99.5$\pm$0.1 & 3.9$\pm$0.6 & 95.6$\pm$0.7 \\
+\midrule
+ConvNeXt-T & FT & 10 & 68.4$\pm$1.3 & 25.2$\pm$1.8 & 24.4$\pm$2.1 & 43.2$\pm$2.2 & 18.6$\pm$1.6 & 99.9$\pm$0.1 & 26.8$\pm$1.7 & 73.1$\pm$1.7 \\
+ & LP & 3 & 62.4$\pm$0.1 & 29.1$\pm$0.0 & 28.5$\pm$0.2 & 33.3$\pm$0.1 & 14.3$\pm$0.6 & 95.0$\pm$0.1 & 32.0$\pm$0.1 & 63.0$\pm$0.1 \\
+ & LP-FT & 10 & 70.5$\pm$0.5 & \textbf{32.1}$\pm$0.3 & \textbf{31.1}$\pm$0.5 & 38.5$\pm$0.5 & 13.2$\pm$0.4 & 99.9$\pm$0.1 & \textbf{35.4}$\pm$0.1 & 64.5$\pm$0.1 \\
+\midrule
+DeiT-S & FT & 3 & 66.2$\pm$2.3 & 21.3$\pm$1.4 & 21.2$\pm$1.5 & 44.9$\pm$3.7 & 23.3$\pm$3.8 & 99.9$\pm$0.0 & 23.1$\pm$2.1 & 76.9$\pm$2.1 \\
+ & LP & 3 & 61.1$\pm$0.8 & 27.8$\pm$0.4 & 27.0$\pm$0.5 & 33.3$\pm$1.2 & 16.0$\pm$1.0 & 97.2$\pm$0.1 & 30.8$\pm$0.1 & 66.4$\pm$0.1 \\
+ & LP-FT & 3 & 65.8$\pm$1.4 & 27.1$\pm$0.5 & 26.1$\pm$0.9 & 38.7$\pm$1.0 & 14.3$\pm$0.6 & 100.0$\pm$0.0 & 31.4$\pm$0.4 & 68.6$\pm$0.4 \\
+\bottomrule
+\end{tabular}
+\end{table*}

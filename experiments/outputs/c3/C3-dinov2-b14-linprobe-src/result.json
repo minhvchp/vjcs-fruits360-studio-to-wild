@@ -1,0 +1,25 @@
+{
+ "exp_id": "C3-dinov2-b14-linprobe-src",
+ "result_rows": [
+  {
+   "exp_id": "C3-dinov2-b14-linprobe-src",
+   "family": "foundation",
+   "method": "dinov2-b14 linear probe (Fruits-360; λ=1e-02)",
+   "backbone": "vit_base_patch14_dinov2.lvd142m",
+   "finetune": "linear-probe",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "foundation",
+   "source_acc": 0.82786,
+   "target_top1": 0.58042,
+   "target_macro_acc": 0.56972,
+   "target_worst_class_acc": 0.00383,
+   "target_worst5_acc": 0.04088,
+   "target_n_collapsed": 2,
+   "target_ece": 0.09094,
+   "train_gpu_hours": 0.0006,
+   "infer_ms_per_img": ""
+  }
+ ]
+}

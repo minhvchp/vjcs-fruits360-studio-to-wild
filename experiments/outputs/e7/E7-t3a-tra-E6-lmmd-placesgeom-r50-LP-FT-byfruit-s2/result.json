@@ -1,0 +1,28 @@
+{
+ "exp_id": "E7-t3a-tra-E6-lmmd-placesgeom-r50-LP-FT-byfruit-s2",
+ "base": "E6-lmmd-placesgeom-r50-LP-FT-byfruit-s2",
+ "tta": "t3a",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E7-t3a-tra-E6-lmmd-placesgeom-r50-LP-FT-byfruit-s2",
+   "family": "tta",
+   "method": "BG-Places+geom+LMMD+T3A",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 2,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.61381,
+   "target_top1": 0.39311,
+   "target_macro_acc": 0.38764,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 10,
+   "target_ece": 0.21687,
+   "train_gpu_hours": 0.0061,
+   "infer_ms_per_img": 0.8078
+  }
+ ]
+}

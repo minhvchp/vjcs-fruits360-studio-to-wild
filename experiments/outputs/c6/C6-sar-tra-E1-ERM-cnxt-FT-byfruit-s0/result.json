@@ -1,0 +1,28 @@
+{
+ "exp_id": "C6-sar-tra-E1-ERM-cnxt-FT-byfruit-s0",
+ "base": "E1-ERM-cnxt-FT-byfruit-s0",
+ "tta": "sar",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "C6-sar-tra-E1-ERM-cnxt-FT-byfruit-s0",
+   "family": "tta",
+   "method": "ERM+SAR",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "FT",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.69608,
+   "target_top1": 0.08743,
+   "target_macro_acc": 0.08231,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 38,
+   "target_ece": 0.61713,
+   "train_gpu_hours": 0.041,
+   "infer_ms_per_img": 5.4433
+  }
+ ]
+}

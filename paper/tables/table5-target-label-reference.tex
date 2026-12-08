@@ -1,0 +1,38 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{\textbf{Reference points that use Fruit-262 \emph{labels}} (C2; not comparable to the label-free methods of
+Tables~\ref{tab:fixes}--\ref{tab:target}). Labeled images are drawn per seed from the \texttt{adapt} split (never from
+test); ``Fruits-360 + $k$'' mixes each batch half source, half labeled target; ``Target only'' trains on the labeled target
+images alone. $k$-shot runs use ConvNeXt-T LP-FT. \#Lab: labeled target images. Sel.: checkpoint used for all columns
+except F262 (OL) --- \emph{last} = final step 3{,}000 (no validation labels needed), SV = source validation (reference rows).
+F262 (OL): oracle-lite selection on the labeled \texttt{oracle\_val} split. Src: Fruits-360 test top-1; Clean: clean subset;
+Macro: class-balanced accuracy; \#Coll: species with accuracy $<5\%$. Mean$\pm$std over $n$ seeds (\%).}
+\label{tab:labeled}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l r c c cccccc}
+\toprule
+Training data & \#Lab & $n$ & Sel. & Src & F262 & F262 (OL) & Clean & Macro & \#Coll \\
+\midrule
+\multicolumn{10}{l}{\emph{Reference: best methods without target labels (ConvNeXt-T LP-FT)}} \\
+ERM (no target data) & 0 & 10 & SV & 70.5$\pm$0.5 & 32.1$\pm$0.3 & 32.1$\pm$0.3 & 31.1$\pm$0.5 & 31.0$\pm$0.3 & 13.2$\pm$0.4 \\
+BG+geom (no target data) & 0 & 10 & SV & 69.5$\pm$0.9 & 35.9$\pm$0.5 & 36.1$\pm$0.5 & 33.9$\pm$0.6 & 34.9$\pm$0.5 & 13.7$\pm$0.8 \\
+BG+geom + LMMD (unlabeled target) & 0 & 10 & SV & 68.4$\pm$1.5 & 44.8$\pm$1.1 & 45.0$\pm$1.0 & 44.7$\pm$1.1 & 44.2$\pm$1.1 & 10.0$\pm$1.8 \\
+\midrule
+\multicolumn{10}{l}{\emph{Labeled target images from \texttt{adapt} (upper bound / few-shot reference)}} \\
+Target only, all \texttt{adapt} (ConvNeXt-T FT) & 21{,}661 & 3 & last & 47.8$\pm$0.8 & 91.3$\pm$0.1 & 91.2$\pm$0.2 & 90.3$\pm$0.2 & 91.0$\pm$0.1 & 0.0$\pm$0.0 \\
+Target only, all \texttt{adapt} (ResNet-50 FT) & 21{,}661 & 3 & last & 42.3$\pm$1.1 & 90.6$\pm$0.2 & 90.5$\pm$0.2 & 90.4$\pm$0.4 & 90.2$\pm$0.2 & 0.0$\pm$0.0 \\
+Fruits-360 + $k$/species, $k{=}1$ & 54 & 3 & last & 71.9$\pm$0.6 & 44.1$\pm$0.4 & 44.2$\pm$0.2 & 42.2$\pm$1.4 & 43.2$\pm$0.5 & 1.7$\pm$1.2 \\
+Fruits-360 + $k$/species, $k{=}5$ & 270 & 3 & last & 72.5$\pm$0.7 & 62.3$\pm$0.6 & 62.3$\pm$0.6 & 61.5$\pm$0.9 & 61.7$\pm$0.7 & 0.0$\pm$0.0 \\
+Fruits-360 + $k$/species, $k{=}10$ & 540 & 3 & last & 73.3$\pm$0.4 & 70.4$\pm$1.4 & 70.4$\pm$1.4 & 70.2$\pm$2.0 & 70.1$\pm$1.4 & 0.0$\pm$0.0 \\
+Fruits-360 + $k$/species, $k{=}25$ & 1{,}350 & 3 & last & 73.9$\pm$1.0 & 78.7$\pm$0.4 & 78.7$\pm$0.4 & 78.5$\pm$0.4 & 78.4$\pm$0.5 & 0.0$\pm$0.0 \\
+Fruits-360 + $k$/species, $k{=}50$ & 2{,}700 & 3 & last & 74.7$\pm$1.1 & 82.9$\pm$0.3 & 82.9$\pm$0.3 & 82.6$\pm$0.5 & 82.7$\pm$0.3 & 0.0$\pm$0.0 \\
+Target only, $k$/species, $k{=}1$ & 54 & 3 & last & 21.6$\pm$2.8 & 36.1$\pm$1.6 & 36.1$\pm$1.6 & 35.2$\pm$1.4 & 35.8$\pm$1.8 & 4.3$\pm$0.6 \\
+Target only, $k$/species, $k{=}5$ & 270 & 3 & last & 33.8$\pm$3.2 & 60.5$\pm$1.1 & 60.4$\pm$1.0 & 59.4$\pm$0.9 & 60.1$\pm$1.1 & 0.0$\pm$0.0 \\
+Target only, $k$/species, $k{=}10$ & 540 & 3 & last & 34.6$\pm$2.2 & 70.3$\pm$1.4 & 70.3$\pm$1.4 & 70.0$\pm$1.5 & 70.1$\pm$1.4 & 0.0$\pm$0.0 \\
+Target only, $k$/species, $k{=}25$ & 1{,}350 & 3 & last & 36.2$\pm$0.3 & 78.7$\pm$0.6 & 78.7$\pm$0.6 & 78.1$\pm$1.1 & 78.5$\pm$0.7 & 0.0$\pm$0.0 \\
+Target only, $k$/species, $k{=}50$ & 2{,}700 & 3 & last & 38.6$\pm$1.6 & 83.1$\pm$0.2 & 83.1$\pm$0.2 & 82.6$\pm$0.7 & 83.0$\pm$0.2 & 0.0$\pm$0.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

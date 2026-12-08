@@ -1,0 +1,279 @@
+f360_class,n_train,n_test,f262_class,decision,rule_or_reason
+almonds 1,232,77,,exclude,no corresponding species in Fruit-262
+apple 10,699,231,apple,keep,direct
+apple 11,430,142,apple,keep,direct
+apple 12,466,154,apple,keep,direct
+apple 13,699,235,apple,keep,direct
+apple 14,466,154,apple,keep,direct
+apple 17,610,201,apple,keep,direct
+apple 18,724,240,apple,keep,direct
+apple 19,729,241,apple,keep,direct
+apple 20,702,234,apple,keep,direct
+apple 21,488,162,apple,keep,direct
+apple 22,696,231,apple,keep,direct
+apple 23,470,156,apple,keep,direct
+apple 5,440,146,apple,keep,direct
+apple 6,473,157,apple,keep,direct
+apple 7,694,229,apple,keep,direct
+apple 8,687,228,apple,keep,direct
+apple 9,694,231,apple,keep,direct
+apple braeburn 1,492,164,apple,keep,merged variety/variant
+apple crimson snow 1,444,148,apple,keep,merged variety/variant
+apple golden 1,480,160,apple,keep,merged variety/variant
+apple golden 2,492,164,apple,keep,merged variety/variant
+apple golden 3,481,161,apple,keep,merged variety/variant
+apple granny smith 1,492,164,apple,keep,merged variety/variant
+apple pink lady 1,456,152,apple,keep,merged variety/variant
+apple red 1,492,164,apple,keep,merged variety/variant
+apple red 2,492,164,apple,keep,merged variety/variant
+apple red 3,429,144,apple,keep,merged variety/variant
+apple red delicious 1,490,166,apple,keep,merged variety/variant
+apple red yellow 1,492,164,apple,keep,merged variety/variant
+apple red yellow 2,672,219,apple,keep,merged variety/variant
+apricot 1,492,164,apricot,keep,direct
+avocado 1,427,143,avocado,keep,direct
+avocado 2,491,166,avocado,keep,direct
+avocado black 1,702,231,avocado,keep,merged variety/variant
+avocado black 2,738,246,avocado,keep,merged variety/variant
+avocado green 1,702,231,avocado,keep,merged variety/variant
+banana 1,490,166,banana,keep,direct
+banana 2,224,74,banana,keep,direct
+banana 3,233,77,banana,keep,direct
+banana 4,254,84,banana,keep,direct
+banana lady finger 1,450,152,banana,keep,merged variety/variant
+banana red 1,490,166,banana,keep,merged variety/variant
+bean pod 1,233,77,,exclude,no corresponding species in Fruit-262
+beetroot 1,450,150,,exclude,no corresponding species in Fruit-262
+blackberry 1,450,150,black berry,keep,synonym/spelling
+blackberry 2,225,75,black berry,keep,synonym/spelling
+blackberry 3,450,150,black berry,keep,synonym/spelling
+blackberry 4,439,145,black berry,keep,synonym/spelling
+blackberry 5,675,225,black berry,keep,synonym/spelling
+blueberry 1,462,154,blueberry,keep,direct
+cabbage red 1,149,49,,exclude,no corresponding species in Fruit-262
+cabbage white 1,144,47,,exclude,no corresponding species in Fruit-262
+cactus fruit 1,490,166,prikly pear,keep,synonym/spelling
+cactus fruit green 1,699,231,prikly pear,keep,merged variety/variant
+cactus fruit red 1,712,237,prikly pear,keep,merged variety/variant
+caju seed 1,226,75,,exclude,ambiguous: cashew nut vs the 'cashew' class (usually the cashew apple)
+cantaloupe 1,492,164,cantaloupe,keep,direct
+cantaloupe 2,492,164,cantaloupe,keep,direct
+cantaloupe 3,470,156,cantaloupe,keep,direct
+carambola 1,490,166,carambola,keep,direct
+carambola 2,473,156,carambola,keep,direct
+carambola 3,960,320,carambola,keep,direct
+carrot 1,151,50,,exclude,no corresponding species in Fruit-262
+cauliflower 1,702,234,,exclude,no corresponding species in Fruit-262
+celery 1,728,242,,exclude,no corresponding species in Fruit-262
+cherimoya 1,972,320,cherimoya,keep,direct
+cherry 1,492,164,cherry,keep,direct
+cherry 2,738,246,cherry,keep,direct
+cherry 3,699,231,cherry,keep,direct
+cherry 4,699,231,cherry,keep,direct
+cherry 5,693,228,cherry,keep,direct
+cherry rainier 1,738,246,cherry,keep,merged variety/variant
+cherry rainier 2,696,231,cherry,keep,merged variety/variant
+cherry rainier 3,686,228,cherry,keep,merged variety/variant
+cherry sour 1,456,150,cherry,keep,merged variety/variant
+cherry wax 1,675,225,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax 2,228,76,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax black 1,492,164,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax red 1,492,164,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax red 2,452,150,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax red 3,454,150,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+cherry wax yellow 1,492,164,,exclude,"ambiguous: images inspected, they look like plums/round drupes, not clearly cherries"
+chestnut 1,450,153,,exclude,no corresponding species in Fruit-262
+clementine 1,490,166,clementine,keep,direct
+cocos 1,490,166,coconut,keep,synonym/spelling
+corn 1,450,150,,exclude,ambiguous: whole/husked cob vs the 'corn kernel' class
+corn husk 1,462,154,,exclude,ambiguous: whole/husked cob vs the 'corn kernel' class
+cucumber 1,150,50,,exclude,no corresponding species in Fruit-262
+cucumber 10,720,240,,exclude,no corresponding species in Fruit-262
+cucumber 11,699,232,,exclude,no corresponding species in Fruit-262
+cucumber 12,392,130,,exclude,no corresponding species in Fruit-262
+cucumber 13,468,156,,exclude,no corresponding species in Fruit-262
+cucumber 3,474,157,,exclude,no corresponding species in Fruit-262
+cucumber 4,228,76,,exclude,no corresponding species in Fruit-262
+cucumber 5,708,234,,exclude,no corresponding species in Fruit-262
+cucumber 6,977,325,,exclude,no corresponding species in Fruit-262
+cucumber 7,709,234,,exclude,no corresponding species in Fruit-262
+cucumber 8,697,231,,exclude,no corresponding species in Fruit-262
+cucumber 9,702,232,,exclude,no corresponding species in Fruit-262
+dates 1,490,166,date,keep,synonym/spelling
+dates 2,959,319,date,keep,synonym/spelling
+eggplant 1,468,156,eggplant,keep,direct
+eggplant long 1,240,80,eggplant,keep,merged variety/variant
+fig 1,702,234,fig,keep,direct
+garlic bulb 1,483,160,,exclude,no corresponding species in Fruit-262
+ginger 1,777,259,,exclude,no corresponding species in Fruit-262
+ginger 2,436,144,,exclude,no corresponding species in Fruit-262
+gooseberry 1,466,154,gooseberry,keep,direct
+granadilla 1,490,166,grenadilla,keep,synonym/spelling
+grape 1,469,155,grape,keep,direct
+grape blue 1,984,328,grape,keep,merged variety/variant
+grape pink 1,492,164,grape,keep,merged variety/variant
+grape pink 2,711,237,grape,keep,merged variety/variant
+grape pink 3,476,158,grape,keep,merged variety/variant
+grape white 1,490,166,grape,keep,merged variety/variant
+grape white 2,490,166,grape,keep,merged variety/variant
+grape white 3,492,164,grape,keep,merged variety/variant
+grape white 4,471,158,grape,keep,merged variety/variant
+grapefruit pink 1,490,166,grapefruit,keep,merged variety/variant
+grapefruit white 1,492,164,grapefruit,keep,merged variety/variant
+guava 1,490,166,guava,keep,direct
+hazelnut 1,464,157,,exclude,no corresponding species in Fruit-262
+huckleberry 1,490,166,,exclude,no corresponding species in Fruit-262
+kaki 1,490,166,persimmon,keep,synonym/spelling
+kiwi 1,466,156,kiwi,keep,direct
+kiwi 2,684,228,kiwi,keep,direct
+kiwi 3,466,154,kiwi,keep,direct
+kohlrabi 1,471,157,,exclude,no corresponding species in Fruit-262
+kumquats 1,490,166,kumquat,keep,synonym/spelling
+lemon 1,492,164,lemon,keep,direct
+lemon meyer 1,490,166,lemon,keep,merged variety/variant
+limes 1,490,166,lime,keep,synonym/spelling
+lychee 1,490,166,lychee,keep,direct
+mandarine 1,490,166,mandarine,keep,direct
+mango 1,490,166,mango,keep,direct
+mango red 1,426,142,mango,keep,merged variety/variant
+mangostan 1,300,102,mangosteen,keep,synonym/spelling
+maracuja 1,490,166,passion fruit,keep,synonym/spelling
+melon piel de sapo 1,738,246,,exclude,"ambiguous: Fruit-262 has muskmelon/galia melon/cantaloupe, unclear which one"
+mulberry 1,492,164,black mullberry,keep,synonym/spelling
+mushroom champignon 1,711,237,,exclude,no corresponding species in Fruit-262
+mushroom champignon 2,710,235,,exclude,no corresponding species in Fruit-262
+mushroom champignon 3,729,242,,exclude,no corresponding species in Fruit-262
+mushroom champignon 4,710,234,,exclude,no corresponding species in Fruit-262
+mushroom champignon 5,707,234,,exclude,no corresponding species in Fruit-262
+nectarine 1,492,164,nectarine,keep,direct
+nectarine flat 1,480,160,nectarine,keep,merged variety/variant
+nectarine flat 2,463,153,nectarine,keep,merged variety/variant
+nut 1,241,80,,exclude,no corresponding species in Fruit-262
+nut 2,240,79,,exclude,no corresponding species in Fruit-262
+nut 3,240,79,,exclude,no corresponding species in Fruit-262
+nut 4,239,79,,exclude,no corresponding species in Fruit-262
+nut 5,243,80,,exclude,no corresponding species in Fruit-262
+nut forest 1,654,218,,exclude,no corresponding species in Fruit-262
+nut pecan 1,534,178,,exclude,no corresponding species in Fruit-262
+onion 2,765,255,,exclude,no corresponding species in Fruit-262
+onion red 1,450,150,,exclude,no corresponding species in Fruit-262
+onion red 2,720,237,,exclude,no corresponding species in Fruit-262
+onion red 3,445,155,,exclude,no corresponding species in Fruit-262
+onion white 1,438,146,,exclude,no corresponding species in Fruit-262
+onion white 2,310,102,,exclude,no corresponding species in Fruit-262
+orange 1,479,160,orange,keep,direct
+orange 2,702,231,orange,keep,direct
+orange 3,716,237,orange,keep,direct
+orange 4,948,316,orange,keep,direct
+orange 5,710,236,orange,keep,direct
+orange peeled 1,480,158,,exclude,appearance differs from the whole fruit (peeled)
+papaya 1,492,164,papaya,keep,direct
+papaya 2,725,240,papaya,keep,direct
+passion fruit 1,490,166,passion fruit,keep,direct
+peach 1,492,164,,exclude,no corresponding species in Fruit-262
+peach 2,738,246,,exclude,no corresponding species in Fruit-262
+peach 3,927,306,,exclude,no corresponding species in Fruit-262
+peach 4,720,240,,exclude,no corresponding species in Fruit-262
+peach 5,720,240,,exclude,no corresponding species in Fruit-262
+peach 6,714,237,,exclude,no corresponding species in Fruit-262
+peach flat 1,492,164,,exclude,no corresponding species in Fruit-262
+peanut shell 1x 1,159,52,peanut,keep,synonym/spelling
+peanut shell 2x 1,559,185,peanut,keep,synonym/spelling
+peanut shell 3x 1,340,112,peanut,keep,synonym/spelling
+pear 1,492,164,pear,keep,direct
+pear 10,701,231,pear,keep,direct
+pear 11,698,231,pear,keep,direct
+pear 12,469,156,pear,keep,direct
+pear 13,720,240,pear,keep,direct
+pear 14,690,228,pear,keep,direct
+pear 2,696,232,pear,keep,direct
+pear 3,449,149,pear,keep,direct
+pear 5,704,233,pear,keep,direct
+pear 6,708,233,pear,keep,direct
+pear 7,709,235,pear,keep,direct
+pear 8,936,308,pear,keep,direct
+pear 9,928,308,pear,keep,direct
+pear abate 1,490,166,pear,keep,merged variety/variant
+pear forelle 1,702,234,pear,keep,merged variety/variant
+pear kaiser 1,300,102,pear,keep,merged variety/variant
+pear monster 1,490,166,pear,keep,merged variety/variant
+pear red 1,666,222,pear,keep,merged variety/variant
+pear stone 1,711,237,pear,keep,merged variety/variant
+pear williams 1,490,166,pear,keep,merged variety/variant
+pepino 1,490,166,,exclude,no corresponding species in Fruit-262
+pepper 1,686,228,bell pepper,keep,synonym/spelling
+pepper 2,480,158,bell pepper,keep,synonym/spelling
+pepper green 1,444,148,bell pepper,keep,merged variety/variant
+pepper orange 1,702,234,bell pepper,keep,merged variety/variant
+pepper orange 2,707,235,bell pepper,keep,merged variety/variant
+pepper red 1,666,222,bell pepper,keep,merged variety/variant
+pepper red 2,233,77,bell pepper,keep,merged variety/variant
+pepper red 3,472,156,bell pepper,keep,merged variety/variant
+pepper red 4,477,158,bell pepper,keep,merged variety/variant
+pepper red 5,709,236,bell pepper,keep,merged variety/variant
+pepper yellow 1,666,222,bell pepper,keep,merged variety/variant
+physalis 1,492,164,cape gooseberry,keep,synonym/spelling
+physalis with husk 1,492,164,cape gooseberry,keep,merged variety/variant
+physalis with husk 2,720,240,cape gooseberry,keep,merged variety/variant
+physalis with husk 3,720,240,cape gooseberry,keep,merged variety/variant
+pineapple 1,490,166,pineapple,keep,direct
+pineapple mini 1,493,163,pineapple,keep,merged variety/variant
+pistachio 1,699,231,,exclude,no corresponding species in Fruit-262
+pitahaya red 1,490,166,dragonfruit,keep,merged variety/variant
+pitahaya red 2,710,235,dragonfruit,keep,merged variety/variant
+pitahaya red 3,702,232,dragonfruit,keep,merged variety/variant
+plum 1,447,151,,exclude,"ambiguous: Fruit-262 has no generic 'plum' class (only yellow plum, damson, greengage…)"
+plum 2,420,142,,exclude,"ambiguous: Fruit-262 has no generic 'plum' class (only yellow plum, damson, greengage…)"
+plum 3,900,304,,exclude,"ambiguous: Fruit-262 has no generic 'plum' class (only yellow plum, damson, greengage…)"
+plum 4,698,231,,exclude,"ambiguous: Fruit-262 has no generic 'plum' class (only yellow plum, damson, greengage…)"
+plum 5,678,225,,exclude,"ambiguous: Fruit-262 has no generic 'plum' class (only yellow plum, damson, greengage…)"
+pomegranate 1,492,164,pomegranate,keep,direct
+pomelo sweetie 1,450,153,pomelo,keep,merged variety/variant
+potato red 1,450,150,,exclude,no corresponding species in Fruit-262
+potato red 2,453,151,,exclude,no corresponding species in Fruit-262
+potato sweet 1,450,150,,exclude,no corresponding species in Fruit-262
+potato white 1,450,150,,exclude,no corresponding species in Fruit-262
+quince 1,490,166,quince,keep,direct
+quince 2,728,240,quince,keep,direct
+quince 3,731,242,quince,keep,direct
+quince 4,750,249,quince,keep,direct
+rambutan 1,492,164,rambutan,keep,direct
+raspberry 1,490,166,raspberry,keep,direct
+raspberry 2,437,145,raspberry,keep,direct
+raspberry 3,442,147,raspberry,keep,direct
+raspberry 4,453,150,raspberry,keep,direct
+raspberry 5,227,75,raspberry,keep,direct
+raspberry 6,450,150,raspberry,keep,direct
+redcurrant 1,492,164,redcurrant,keep,direct
+redcurrant 2,464,154,redcurrant,keep,direct
+salak 1,490,162,salak,keep,direct
+strawberry 1,492,164,strawberry,keep,direct
+strawberry 2,267,88,strawberry,keep,direct
+strawberry 3,684,227,strawberry,keep,direct
+strawberry wedge 1,738,246,,exclude,appearance differs from the whole fruit (cut)
+tamarillo 1,490,166,tamarillo,keep,direct
+tangelo 1,490,166,tangelo,keep,direct
+tomato 1,738,246,tomato,keep,direct
+tomato 10,691,228,tomato,keep,direct
+tomato 11,474,158,tomato,keep,direct
+tomato 2,672,225,tomato,keep,direct
+tomato 3,738,246,tomato,keep,direct
+tomato 4,479,160,tomato,keep,direct
+tomato 5,669,222,tomato,keep,direct
+tomato 7,700,231,tomato,keep,direct
+tomato 8,722,239,tomato,keep,direct
+tomato 9,720,239,tomato,keep,direct
+tomato cherry maroon 1,302,100,tomato,keep,merged variety/variant
+tomato cherry orange 1,302,100,tomato,keep,merged variety/variant
+tomato cherry red 1,492,164,tomato,keep,merged variety/variant
+tomato cherry red 2,302,100,tomato,keep,merged variety/variant
+tomato cherry yellow 1,303,100,tomato,keep,merged variety/variant
+tomato heart 1,684,228,tomato,keep,merged variety/variant
+tomato maroon 1,367,127,tomato,keep,merged variety/variant
+tomato maroon 2,445,147,tomato,keep,merged variety/variant
+tomato yellow 1,459,153,tomato,keep,merged variety/variant
+walnut 1,735,249,,exclude,no corresponding species in Fruit-262
+watermelon 1,475,157,watermelon,keep,direct
+zucchini 1,240,80,zucchini,keep,direct
+zucchini dark 1,383,127,zucchini,keep,merged variety/variant
+zucchini green 1,144,47,zucchini,keep,merged variety/variant

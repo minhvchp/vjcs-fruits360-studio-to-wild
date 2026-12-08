@@ -1,0 +1,44 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Methods that use \emph{unlabeled} Fruit-262 images (E6, E7b, C6), reported separately from Tables~\ref{tab:fixes}
+and~\ref{tab:ablation}. Fruit-262 test top-1. TTA is online: adapted on the unlabeled test stream itself while predicting it.
+UDA uses unlabeled \texttt{adapt} images during training; SHOT adapts a trained source checkpoint on the unlabeled
+\texttt{adapt} images without source data. SAR and SHOT were not evaluated by their authors on ConvNeXt-T, BN-ResNet-50 or
+a bare linear head; our configuration follows their papers otherwise (Appendix). ``--'': not run (BN-adapt needs
+BatchNorm, i.e.\ ResNet-50 only; UDA and SHOT were run with LP-FT only). All TTA, SAR, SHOT and DANN rows and the
+UDA+T3A rows have $n{=}3$ seeds; their reference checkpoints are the seeds 0--2 of the rows above. Mean$\pm$std over seeds (\%): $n{=}10$ seeds (0--9) for ERM and BG-Places + geom in the four by-fruit settings, for BG-Places only and geom only on ConvNeXt-T, and (where present) for the LMMD rows; $n{=}3$ seeds (0--2) for all other rows. Checkpoints selected on source validation (no target labels). $^{\uparrow}$/$^{\downarrow}$: significantly higher/lower than the reference row (image-level paired cluster bootstrap on the 27{,}084 Fruit-262 test images, paired on the seeds both rows share, Holm-corrected over 144 comparisons, $p<0.05$; seed-level tests in Table~\ref{tab:app-tests}). $^{\dagger k}$: in $k$ of the $n$ seeds the selected LP-FT checkpoint lies in the linear-probing phase.
+Reference for $^{\uparrow}$/$^{\downarrow}$: the checkpoint the row is built on (TTA/T3A/SHOT rows: the same checkpoint
+without adaptation; UDA rows: the same augmentation without the UDA loss). Best per column in bold.}
+\label{tab:app-target-trans}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l cccc}
+\toprule
+Method & ConvNeXt-T FT & ConvNeXt-T LP-FT & ResNet-50 FT & ResNet-50 LP-FT \\
+\midrule
+\multicolumn{5}{l}{\emph{Source-only checkpoints (reference; no target data)}} \\
+ERM & 25.2$\pm$1.8 & 32.1$\pm$0.3 & 5.3$\pm$0.9 & 27.3$\pm$0.2$^{\dagger10}$ \\
+BG+geom & 27.5$\pm$0.9 & 35.9$\pm$0.5 & 21.6$\pm$1.4 & 30.3$\pm$1.5$^{\dagger3}$ \\
+\multicolumn{5}{l}{\emph{Test-time adaptation (online)}} \\
+ERM + BN-adapt & -- & -- & 12.9$\pm$0.7$^{\uparrow}$ & 13.9$\pm$0.1$^{\downarrow}$$^{\dagger3}$ \\
+ERM + Tent & 4.1$\pm$0.4$^{\downarrow}$ & 11.0$\pm$0.9$^{\downarrow}$ & 12.9$\pm$0.7$^{\uparrow}$ & 13.7$\pm$0.1$^{\downarrow}$$^{\dagger3}$ \\
+ERM + SAR & 10.9$\pm$1.9$^{\downarrow}$ & 27.7$\pm$0.7$^{\downarrow}$ & 12.9$\pm$0.7$^{\uparrow}$ & 13.8$\pm$0.1$^{\downarrow}$$^{\dagger3}$ \\
+ERM + T3A & 29.5$\pm$1.0$^{\uparrow}$ & 38.1$\pm$0.0$^{\uparrow}$ & 5.6$\pm$1.6$^{\uparrow}$ & 32.8$\pm$0.1$^{\uparrow}$$^{\dagger3}$ \\
+BG+geom + BN-adapt & -- & -- & 25.5$\pm$0.8$^{\uparrow}$ & 28.5$\pm$1.7$^{\downarrow}$$^{\dagger2}$ \\
+BG+geom + Tent & 8.0$\pm$1.1$^{\downarrow}$ & 21.2$\pm$5.5$^{\downarrow}$ & 25.6$\pm$0.8$^{\uparrow}$ & 28.5$\pm$1.7$^{\downarrow}$$^{\dagger2}$ \\
+BG+geom + SAR & 22.9$\pm$2.4$^{\downarrow}$ & 34.1$\pm$0.8$^{\downarrow}$ & 25.6$\pm$0.8$^{\uparrow}$ & 28.5$\pm$1.8$^{\downarrow}$$^{\dagger2}$ \\
+BG+geom + T3A & \textbf{32.0}$\pm$1.3$^{\uparrow}$ & 41.2$\pm$0.9$^{\uparrow}$ & \textbf{27.4}$\pm$1.1$^{\uparrow}$ & 34.7$\pm$0.1$^{\uparrow}$$^{\dagger2}$ \\
+\multicolumn{5}{l}{\emph{Unsupervised DA (LP-FT only; adapts on the unlabeled \texttt{adapt} split)}} \\
+ERM + DANN & -- & 29.1$\pm$0.6$^{\downarrow}$$^{\dagger2}$ & -- & 27.4$\pm$0.3$^{\downarrow}$$^{\dagger3}$ \\
+ERM + LMMD & -- & 29.5$\pm$0.1$^{\downarrow}$$^{\dagger10}$ & -- & 27.3$\pm$0.2$^{\dagger10}$ \\
+BG+geom + DANN & -- & 35.9$\pm$0.7 & -- & 31.8$\pm$2.5 \\
+BG+geom + LMMD & -- & \textbf{44.8}$\pm$1.1$^{\uparrow}$ & -- & \textbf{39.0}$\pm$1.3$^{\uparrow}$ \\
+\multicolumn{5}{l}{\emph{UDA + T3A (online)}} \\
+ERM + DANN + T3A & -- & 31.7$\pm$4.1$^{\uparrow}$$^{\dagger2}$ & -- & 32.9$\pm$0.1$^{\uparrow}$$^{\dagger3}$ \\
+ERM + LMMD + T3A & -- & 34.2$\pm$0.1$^{\uparrow}$$^{\dagger3}$ & -- & 32.9$\pm$0.1$^{\uparrow}$$^{\dagger3}$ \\
+BG+geom + DANN + T3A & -- & 34.2$\pm$3.2$^{\downarrow}$ & -- & 27.9$\pm$3.2$^{\downarrow}$ \\
+BG+geom + LMMD + T3A & -- & 44.4$\pm$1.4$^{\downarrow}$ & -- & 38.6$\pm$1.8 \\
+\bottomrule
+\end{tabular}
+\end{table*}

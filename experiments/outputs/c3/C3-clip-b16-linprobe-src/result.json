@@ -1,0 +1,25 @@
+{
+ "exp_id": "C3-clip-b16-linprobe-src",
+ "result_rows": [
+  {
+   "exp_id": "C3-clip-b16-linprobe-src",
+   "family": "foundation",
+   "method": "clip-b16 linear probe (Fruits-360; λ=1e-06)",
+   "backbone": "ViT-B-16.openai (open_clip)",
+   "finetune": "linear-probe",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "foundation",
+   "source_acc": 0.68175,
+   "target_top1": 0.30967,
+   "target_macro_acc": 0.30625,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 16,
+   "target_ece": 0.23891,
+   "train_gpu_hours": 0.0008,
+   "infer_ms_per_img": ""
+  }
+ ]
+}

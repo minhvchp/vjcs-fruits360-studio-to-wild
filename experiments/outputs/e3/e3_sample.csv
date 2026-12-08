@@ -1,0 +1,2157 @@
+path,species,mask_area,ambiguous_frac,mask_ok
+f262_shared/apple/train-00001-of-00007_22131.jpg,apple,0.4153,0.5234,0
+f262_shared/apple/train-00001-of-00007_22551.jpg,apple,0.0686,0.0509,1
+f262_shared/apple/train-00001-of-00007_22934.jpg,apple,0.4961,0.0488,1
+f262_shared/apple/train-00001-of-00007_22953.jpg,apple,0.4314,0.0486,1
+f262_shared/apple/train-00001-of-00007_22103.jpg,apple,0.4071,0.6733,0
+f262_shared/apple/train-00001-of-00007_22349.jpg,apple,0.3945,0.0519,1
+f262_shared/apple/train-00001-of-00007_23043.jpg,apple,0.721,0.0369,1
+f262_shared/apple/train-00001-of-00007_22767.jpg,apple,0.5584,0.0233,1
+f262_shared/apple/train-00001-of-00007_23073.jpg,apple,0.0032,3.7899,0
+f262_shared/apple/train-00001-of-00007_23023.jpg,apple,0.1084,0.6983,0
+f262_shared/apple/train-00001-of-00007_22914.jpg,apple,0.4533,0.0715,1
+f262_shared/apple/train-00001-of-00007_23097.jpg,apple,0.2777,0.0796,1
+f262_shared/apple/train-00001-of-00007_22819.jpg,apple,0.4915,0.4014,1
+f262_shared/apple/train-00001-of-00007_22393.jpg,apple,0.1649,0.7476,0
+f262_shared/apple/train-00001-of-00007_21903.jpg,apple,0.6868,0.1192,1
+f262_shared/apple/train-00001-of-00007_22062.jpg,apple,0.4405,0.0744,1
+f262_shared/apple/train-00001-of-00007_22117.jpg,apple,0.6469,0.032,1
+f262_shared/apple/train-00001-of-00007_22487.jpg,apple,0.1084,0.9265,0
+f262_shared/apple/train-00001-of-00007_22094.jpg,apple,0.4703,0.0799,1
+f262_shared/apple/train-00001-of-00007_22835.jpg,apple,0.0887,1.0785,0
+f262_shared/apple/train-00001-of-00007_21919.jpg,apple,0.329,0.044,1
+f262_shared/apple/train-00001-of-00007_22543.jpg,apple,0.3193,0.1868,1
+f262_shared/apple/train-00001-of-00007_22325.jpg,apple,0.473,0.037,1
+f262_shared/apple/train-00001-of-00007_22726.jpg,apple,0.4857,0.4244,1
+f262_shared/apple/train-00001-of-00007_22414.jpg,apple,0.0,1161.4702,0
+f262_shared/apple/train-00001-of-00007_22604.jpg,apple,0.0019,83.6667,0
+f262_shared/apple/train-00001-of-00007_22620.jpg,apple,0.1306,0.8664,0
+f262_shared/apple/train-00001-of-00007_22671.jpg,apple,0.3792,0.0564,1
+f262_shared/apple/train-00001-of-00007_22955.jpg,apple,0.4474,0.3554,1
+f262_shared/apple/train-00001-of-00007_22056.jpg,apple,0.2497,0.5813,0
+f262_shared/apple/train-00001-of-00007_22587.jpg,apple,0.7865,0.2374,1
+f262_shared/apple/train-00001-of-00007_22081.jpg,apple,0.1843,0.0704,1
+f262_shared/apple/train-00001-of-00007_23045.jpg,apple,0.4198,0.041,1
+f262_shared/apple/train-00001-of-00007_23005.jpg,apple,0.3409,0.4228,1
+f262_shared/apple/train-00001-of-00007_22497.jpg,apple,0.6142,0.2333,1
+f262_shared/apple/train-00001-of-00007_22852.jpg,apple,0.5896,0.0895,1
+f262_shared/apple/train-00001-of-00007_22174.jpg,apple,0.3883,0.0988,1
+f262_shared/apple/train-00001-of-00007_23080.jpg,apple,0.5436,0.0387,1
+f262_shared/apple/train-00001-of-00007_22533.jpg,apple,0.1653,1.486,0
+f262_shared/apple/train-00001-of-00007_21946.jpg,apple,0.4248,0.0446,1
+f262_shared/apricot/train-00004-of-00007_5146.jpg,apricot,0.3057,0.1971,1
+f262_shared/apricot/train-00004-of-00007_5138.jpg,apricot,0.2677,0.8803,0
+f262_shared/apricot/train-00004-of-00007_5319.jpg,apricot,0.5774,0.1982,1
+f262_shared/apricot/train-00004-of-00007_5246.jpg,apricot,0.4716,0.0949,1
+f262_shared/apricot/train-00004-of-00007_4569.jpg,apricot,0.2313,0.5746,0
+f262_shared/apricot/train-00004-of-00007_5202.jpg,apricot,0.1893,0.096,1
+f262_shared/apricot/train-00004-of-00007_5391.jpg,apricot,0.1234,0.1108,1
+f262_shared/apricot/train-00004-of-00007_4623.jpg,apricot,0.1292,1.1398,0
+f262_shared/apricot/train-00004-of-00007_5251.jpg,apricot,0.613,0.0397,1
+f262_shared/apricot/train-00004-of-00007_5410.jpg,apricot,0.5448,0.5266,0
+f262_shared/apricot/train-00004-of-00007_5374.jpg,apricot,0.2956,1.3866,0
+f262_shared/apricot/train-00004-of-00007_5201.jpg,apricot,0.4193,0.8409,0
+f262_shared/apricot/train-00004-of-00007_5446.jpg,apricot,0.0354,1.7023,0
+f262_shared/apricot/train-00004-of-00007_4925.jpg,apricot,0.1871,0.0886,1
+f262_shared/apricot/train-00004-of-00007_5242.jpg,apricot,0.3663,0.1539,1
+f262_shared/apricot/train-00004-of-00007_5350.jpg,apricot,0.0183,13.81,0
+f262_shared/apricot/train-00004-of-00007_5426.jpg,apricot,0.2172,0.0795,1
+f262_shared/apricot/train-00004-of-00007_5435.jpg,apricot,0.2605,0.0955,1
+f262_shared/apricot/train-00004-of-00007_4432.jpg,apricot,0.0084,11.9095,0
+f262_shared/apricot/train-00004-of-00007_4847.jpg,apricot,0.0694,0.1066,1
+f262_shared/apricot/train-00004-of-00007_4655.jpg,apricot,0.1656,2.0166,0
+f262_shared/apricot/train-00004-of-00007_4487.jpg,apricot,0.2864,0.1486,1
+f262_shared/apricot/train-00004-of-00007_5443.jpg,apricot,0.3151,0.237,1
+f262_shared/apricot/train-00004-of-00007_4599.jpg,apricot,0.0045,40.141,0
+f262_shared/apricot/train-00004-of-00007_5259.jpg,apricot,0.1964,0.3035,1
+f262_shared/apricot/train-00004-of-00007_5332.jpg,apricot,0.0813,0.916,0
+f262_shared/apricot/train-00004-of-00007_4690.jpg,apricot,0.3551,0.3046,1
+f262_shared/apricot/train-00004-of-00007_5353.jpg,apricot,0.0,66.75,0
+f262_shared/apricot/train-00004-of-00007_4857.jpg,apricot,0.0049,9.4497,0
+f262_shared/apricot/train-00004-of-00007_4639.jpg,apricot,0.5623,0.0903,1
+f262_shared/apricot/train-00004-of-00007_5312.jpg,apricot,0.0334,3.7802,0
+f262_shared/apricot/train-00004-of-00007_5331.jpg,apricot,0.022,0.9602,0
+f262_shared/apricot/train-00004-of-00007_5497.jpg,apricot,0.0269,0.7923,0
+f262_shared/apricot/train-00004-of-00007_4907.jpg,apricot,0.0116,0.3788,0
+f262_shared/apricot/train-00004-of-00007_5206.jpg,apricot,0.1251,0.1189,1
+f262_shared/apricot/train-00004-of-00007_5021.jpg,apricot,0.2061,0.0515,1
+f262_shared/apricot/train-00004-of-00007_5506.jpg,apricot,0.0843,2.2383,0
+f262_shared/apricot/train-00004-of-00007_5397.jpg,apricot,0.543,0.0524,1
+f262_shared/apricot/train-00004-of-00007_5266.jpg,apricot,0.0151,0.7294,0
+f262_shared/apricot/train-00004-of-00007_4800.jpg,apricot,0.5062,0.1387,1
+f262_shared/avocado/train-00005-of-00007_13330.jpg,avocado,0.4134,0.0619,1
+f262_shared/avocado/train-00005-of-00007_13278.jpg,avocado,0.6612,0.0423,1
+f262_shared/avocado/train-00005-of-00007_12732.jpg,avocado,0.2985,0.0678,1
+f262_shared/avocado/train-00005-of-00007_12778.jpg,avocado,0.2652,0.523,0
+f262_shared/avocado/train-00005-of-00007_13034.jpg,avocado,0.2036,0.4826,1
+f262_shared/avocado/train-00005-of-00007_13676.jpg,avocado,0.4802,0.0407,1
+f262_shared/avocado/train-00005-of-00007_13787.jpg,avocado,0.1555,1.3266,0
+f262_shared/avocado/train-00005-of-00007_13729.jpg,avocado,0.6363,0.0482,1
+f262_shared/avocado/train-00005-of-00007_13457.jpg,avocado,0.1055,0.1817,1
+f262_shared/avocado/train-00005-of-00007_13151.jpg,avocado,0.3863,1.6201,0
+f262_shared/avocado/train-00005-of-00007_13257.jpg,avocado,0.0651,0.2861,1
+f262_shared/avocado/train-00005-of-00007_13723.jpg,avocado,0.703,0.052,1
+f262_shared/avocado/train-00005-of-00007_13688.jpg,avocado,0.277,1.2865,0
+f262_shared/avocado/train-00005-of-00007_13766.jpg,avocado,0.3589,0.0935,1
+f262_shared/avocado/train-00005-of-00007_13744.jpg,avocado,0.5762,0.046,1
+f262_shared/avocado/train-00005-of-00007_13632.jpg,avocado,0.3223,0.5944,0
+f262_shared/avocado/train-00005-of-00007_13859.jpg,avocado,0.3279,0.3324,1
+f262_shared/avocado/train-00005-of-00007_12779.jpg,avocado,0.2374,0.3269,1
+f262_shared/avocado/train-00005-of-00007_13320.jpg,avocado,0.131,0.1024,1
+f262_shared/avocado/train-00005-of-00007_13366.jpg,avocado,0.1366,1.6398,0
+f262_shared/avocado/train-00005-of-00007_13675.jpg,avocado,0.5871,0.0366,1
+f262_shared/avocado/train-00005-of-00007_12924.jpg,avocado,0.0668,0.1557,1
+f262_shared/avocado/train-00005-of-00007_13637.jpg,avocado,0.0,21.5,0
+f262_shared/avocado/train-00005-of-00007_13773.jpg,avocado,0.1489,0.2686,1
+f262_shared/avocado/train-00005-of-00007_13256.jpg,avocado,0.0415,0.2932,1
+f262_shared/avocado/train-00005-of-00007_13665.jpg,avocado,0.0144,18.8963,0
+f262_shared/avocado/train-00005-of-00007_13109.jpg,avocado,0.2223,0.1102,1
+f262_shared/avocado/train-00005-of-00007_13608.jpg,avocado,0.1925,1.1275,0
+f262_shared/avocado/train-00005-of-00007_13711.jpg,avocado,0.0688,1.3519,0
+f262_shared/avocado/train-00005-of-00007_12850.jpg,avocado,0.4545,0.0546,1
+f262_shared/avocado/train-00005-of-00007_13272.jpg,avocado,0.1593,0.8279,0
+f262_shared/avocado/train-00005-of-00007_13745.jpg,avocado,0.4033,0.784,0
+f262_shared/avocado/train-00005-of-00007_13488.jpg,avocado,0.671,0.0417,1
+f262_shared/avocado/train-00005-of-00007_12920.jpg,avocado,0.0258,6.5296,0
+f262_shared/avocado/train-00005-of-00007_13135.jpg,avocado,0.4007,0.2798,1
+f262_shared/avocado/train-00005-of-00007_13573.jpg,avocado,0.4368,0.1942,1
+f262_shared/avocado/train-00005-of-00007_13024.jpg,avocado,0.4242,0.0819,1
+f262_shared/avocado/train-00005-of-00007_13659.jpg,avocado,0.2379,0.0677,1
+f262_shared/avocado/train-00005-of-00007_12739.jpg,avocado,0.0972,0.5635,0
+f262_shared/avocado/train-00005-of-00007_12909.jpg,avocado,0.1802,0.2791,1
+f262_shared/banana/train-00006-of-00007_14689.jpg,banana,0.234,0.0835,1
+f262_shared/banana/train-00006-of-00007_15607.jpg,banana,0.1781,0.0746,1
+f262_shared/banana/train-00006-of-00007_15804.jpg,banana,0.4504,0.1829,1
+f262_shared/banana/train-00006-of-00007_14854.jpg,banana,0.4818,0.7753,0
+f262_shared/banana/train-00006-of-00007_15099.jpg,banana,0.035,12.1491,0
+f262_shared/banana/train-00006-of-00007_15204.jpg,banana,0.343,0.0645,1
+f262_shared/banana/train-00006-of-00007_14925.jpg,banana,0.6245,0.0815,1
+f262_shared/banana/train-00006-of-00007_14776.jpg,banana,0.0377,0.2242,1
+f262_shared/banana/train-00006-of-00007_15239.jpg,banana,0.3083,1.4968,0
+f262_shared/banana/train-00006-of-00007_15414.jpg,banana,0.5513,0.0379,1
+f262_shared/banana/train-00006-of-00007_15014.jpg,banana,0.631,0.0509,1
+f262_shared/banana/train-00006-of-00007_14704.jpg,banana,0.2411,0.0927,1
+f262_shared/banana/train-00006-of-00007_15325.jpg,banana,0.1501,0.0851,1
+f262_shared/banana/train-00006-of-00007_15691.jpg,banana,0.3675,0.0649,1
+f262_shared/banana/train-00006-of-00007_14950.jpg,banana,0.3457,0.1265,1
+f262_shared/banana/train-00006-of-00007_15802.jpg,banana,0.4414,0.0551,1
+f262_shared/banana/train-00006-of-00007_15157.jpg,banana,0.0807,0.0779,1
+f262_shared/banana/train-00006-of-00007_15658.jpg,banana,0.7105,0.2057,1
+f262_shared/banana/train-00006-of-00007_14942.jpg,banana,0.323,0.0524,1
+f262_shared/banana/train-00006-of-00007_15712.jpg,banana,0.151,0.5352,0
+f262_shared/banana/train-00006-of-00007_15284.jpg,banana,0.165,2.508,0
+f262_shared/banana/train-00006-of-00007_14855.jpg,banana,0.1305,4.5166,0
+f262_shared/banana/train-00006-of-00007_15524.jpg,banana,0.0031,63.8608,0
+f262_shared/banana/train-00006-of-00007_15023.jpg,banana,0.5588,0.5284,0
+f262_shared/banana/train-00006-of-00007_15314.jpg,banana,0.2965,0.0818,1
+f262_shared/banana/train-00006-of-00007_15717.jpg,banana,0.4402,0.0486,1
+f262_shared/banana/train-00006-of-00007_15517.jpg,banana,0.2821,0.0867,1
+f262_shared/banana/train-00006-of-00007_15482.jpg,banana,0.2791,0.092,1
+f262_shared/banana/train-00006-of-00007_14995.jpg,banana,0.0334,6.9126,0
+f262_shared/banana/train-00006-of-00007_15739.jpg,banana,0.5914,0.051,1
+f262_shared/banana/train-00006-of-00007_15095.jpg,banana,0.1887,0.0606,1
+f262_shared/banana/train-00006-of-00007_15459.jpg,banana,0.6065,0.071,1
+f262_shared/banana/train-00006-of-00007_14721.jpg,banana,0.3472,0.0834,1
+f262_shared/banana/train-00006-of-00007_14900.jpg,banana,0.6231,0.0634,1
+f262_shared/banana/train-00006-of-00007_15481.jpg,banana,0.6095,0.4068,1
+f262_shared/banana/train-00006-of-00007_14831.jpg,banana,0.2605,0.067,1
+f262_shared/banana/train-00006-of-00007_14790.jpg,banana,0.2468,0.2597,1
+f262_shared/banana/train-00006-of-00007_15398.jpg,banana,0.401,0.3984,1
+f262_shared/banana/train-00006-of-00007_15407.jpg,banana,0.2331,0.1211,1
+f262_shared/banana/train-00006-of-00007_14743.jpg,banana,0.377,0.0547,1
+f262_shared/bell pepper/train-00002-of-00007_6184.jpg,bell pepper,0.4444,0.1228,1
+f262_shared/bell pepper/train-00002-of-00007_6697.jpg,bell pepper,0.2974,0.1154,1
+f262_shared/bell pepper/train-00002-of-00007_6662.jpg,bell pepper,0.3882,0.0573,1
+f262_shared/bell pepper/train-00002-of-00007_6494.jpg,bell pepper,0.2237,0.0789,1
+f262_shared/bell pepper/train-00002-of-00007_6867.jpg,bell pepper,0.2714,0.0521,1
+f262_shared/bell pepper/train-00002-of-00007_6477.jpg,bell pepper,0.294,0.0654,1
+f262_shared/bell pepper/train-00002-of-00007_6630.jpg,bell pepper,0.4475,0.0456,1
+f262_shared/bell pepper/train-00002-of-00007_6493.jpg,bell pepper,0.5637,0.3078,1
+f262_shared/bell pepper/train-00002-of-00007_7094.jpg,bell pepper,0.0698,1.2922,0
+f262_shared/bell pepper/train-00002-of-00007_6282.jpg,bell pepper,0.3811,0.044,1
+f262_shared/bell pepper/train-00002-of-00007_6680.jpg,bell pepper,0.3535,0.056,1
+f262_shared/bell pepper/train-00002-of-00007_7127.jpg,bell pepper,0.436,0.0733,1
+f262_shared/bell pepper/train-00002-of-00007_6651.jpg,bell pepper,0.3368,0.0881,1
+f262_shared/bell pepper/train-00002-of-00007_6762.jpg,bell pepper,0.1248,1.7448,0
+f262_shared/bell pepper/train-00002-of-00007_6806.jpg,bell pepper,0.219,0.3005,1
+f262_shared/bell pepper/train-00002-of-00007_6996.jpg,bell pepper,0.503,0.0774,1
+f262_shared/bell pepper/train-00002-of-00007_6325.jpg,bell pepper,0.2994,0.0676,1
+f262_shared/bell pepper/train-00002-of-00007_6311.jpg,bell pepper,0.4548,0.0432,1
+f262_shared/bell pepper/train-00002-of-00007_6783.jpg,bell pepper,0.2341,0.1062,1
+f262_shared/bell pepper/train-00002-of-00007_6714.jpg,bell pepper,0.0071,8.1541,0
+f262_shared/bell pepper/train-00002-of-00007_6368.jpg,bell pepper,0.4222,0.0435,1
+f262_shared/bell pepper/train-00002-of-00007_6609.jpg,bell pepper,0.2132,0.0955,1
+f262_shared/bell pepper/train-00002-of-00007_6813.jpg,bell pepper,0.3488,0.057,1
+f262_shared/bell pepper/train-00002-of-00007_6504.jpg,bell pepper,0.5747,0.1612,1
+f262_shared/bell pepper/train-00002-of-00007_6639.jpg,bell pepper,0.326,0.0539,1
+f262_shared/bell pepper/train-00002-of-00007_6791.jpg,bell pepper,0.2406,0.0755,1
+f262_shared/bell pepper/train-00002-of-00007_6395.jpg,bell pepper,0.5656,0.0501,1
+f262_shared/bell pepper/train-00002-of-00007_6865.jpg,bell pepper,0.218,0.0959,1
+f262_shared/bell pepper/train-00002-of-00007_6897.jpg,bell pepper,0.0159,4.7827,0
+f262_shared/bell pepper/train-00002-of-00007_6233.jpg,bell pepper,0.5436,0.0684,1
+f262_shared/bell pepper/train-00002-of-00007_6743.jpg,bell pepper,0.3443,0.056,1
+f262_shared/bell pepper/train-00002-of-00007_6570.jpg,bell pepper,0.3946,0.0816,1
+f262_shared/bell pepper/train-00002-of-00007_6196.jpg,bell pepper,0.3647,0.0599,1
+f262_shared/bell pepper/train-00002-of-00007_6360.jpg,bell pepper,0.7206,0.0527,1
+f262_shared/bell pepper/train-00002-of-00007_6835.jpg,bell pepper,0.0122,2.7955,0
+f262_shared/bell pepper/train-00002-of-00007_7104.jpg,bell pepper,0.4212,0.0685,1
+f262_shared/bell pepper/train-00002-of-00007_6327.jpg,bell pepper,0.512,0.0786,1
+f262_shared/bell pepper/train-00002-of-00007_6209.jpg,bell pepper,0.3547,0.0494,1
+f262_shared/bell pepper/train-00002-of-00007_6741.jpg,bell pepper,0.3437,0.0749,1
+f262_shared/bell pepper/train-00002-of-00007_7113.jpg,bell pepper,0.0042,46.5,0
+f262_shared/black berry/train-00003-of-00007_20875.jpg,black berry,0.2208,0.1423,1
+f262_shared/black berry/train-00003-of-00007_21698.jpg,black berry,0.0811,0.5668,0
+f262_shared/black berry/train-00003-of-00007_21170.jpg,black berry,0.4137,0.1179,1
+f262_shared/black berry/train-00003-of-00007_21779.jpg,black berry,0.149,0.4715,1
+f262_shared/black berry/train-00003-of-00007_20809.jpg,black berry,0.2919,0.134,1
+f262_shared/black berry/train-00003-of-00007_21049.jpg,black berry,0.0209,0.4388,1
+f262_shared/black berry/train-00003-of-00007_21854.jpg,black berry,0.4977,0.4232,1
+f262_shared/black berry/train-00003-of-00007_21223.jpg,black berry,0.1655,0.1224,1
+f262_shared/black berry/train-00003-of-00007_21836.jpg,black berry,0.0032,0.8,0
+f262_shared/black berry/train-00003-of-00007_21073.jpg,black berry,0.5412,0.5643,0
+f262_shared/black berry/train-00003-of-00007_21113.jpg,black berry,0.3814,0.3359,1
+f262_shared/black berry/train-00003-of-00007_21165.jpg,black berry,0.2968,0.3662,1
+f262_shared/black berry/train-00003-of-00007_21571.jpg,black berry,0.3459,0.0585,1
+f262_shared/black berry/train-00003-of-00007_21336.jpg,black berry,0.6507,0.2275,1
+f262_shared/black berry/train-00003-of-00007_21653.jpg,black berry,0.0937,0.1805,1
+f262_shared/black berry/train-00003-of-00007_21859.jpg,black berry,0.7323,0.485,1
+f262_shared/black berry/train-00003-of-00007_21622.jpg,black berry,0.0044,12.2063,0
+f262_shared/black berry/train-00003-of-00007_20940.jpg,black berry,0.2436,0.128,1
+f262_shared/black berry/train-00003-of-00007_21555.jpg,black berry,0.4143,1.1244,0
+f262_shared/black berry/train-00003-of-00007_21412.jpg,black berry,0.341,0.2697,1
+f262_shared/black berry/train-00003-of-00007_21168.jpg,black berry,0.1341,0.1111,1
+f262_shared/black berry/train-00003-of-00007_21484.jpg,black berry,0.3795,0.1674,1
+f262_shared/black berry/train-00003-of-00007_21141.jpg,black berry,0.0128,4.4973,0
+f262_shared/black berry/train-00003-of-00007_21314.jpg,black berry,0.0595,4.375,0
+f262_shared/black berry/train-00003-of-00007_21725.jpg,black berry,0.0312,0.4846,1
+f262_shared/black berry/train-00003-of-00007_21808.jpg,black berry,0.1484,0.0935,1
+f262_shared/black berry/train-00003-of-00007_21623.jpg,black berry,0.3076,0.2235,1
+f262_shared/black berry/train-00003-of-00007_21376.jpg,black berry,0.2243,0.0889,1
+f262_shared/black berry/train-00003-of-00007_21730.jpg,black berry,0.1945,0.3535,1
+f262_shared/black berry/train-00003-of-00007_21148.jpg,black berry,0.0017,18.0621,0
+f262_shared/black berry/train-00003-of-00007_21450.jpg,black berry,0.7166,0.0289,1
+f262_shared/black berry/train-00003-of-00007_21838.jpg,black berry,0.1348,0.1194,1
+f262_shared/black berry/train-00003-of-00007_21776.jpg,black berry,0.1489,0.7215,0
+f262_shared/black berry/train-00003-of-00007_21685.jpg,black berry,0.0001,2.5,0
+f262_shared/black berry/train-00003-of-00007_21030.jpg,black berry,0.0923,1.9487,0
+f262_shared/black berry/train-00003-of-00007_21850.jpg,black berry,0.0821,1.6834,0
+f262_shared/black berry/train-00003-of-00007_21848.jpg,black berry,0.4958,0.0861,1
+f262_shared/black berry/train-00003-of-00007_21339.jpg,black berry,0.3556,0.0877,1
+f262_shared/black berry/train-00003-of-00007_20970.jpg,black berry,0.052,11.7837,0
+f262_shared/black berry/train-00003-of-00007_21216.jpg,black berry,0.2487,0.2521,1
+f262_shared/black mullberry/train-00002-of-00007_22414.jpg,black mullberry,0.0066,1.9159,0
+f262_shared/black mullberry/train-00002-of-00007_21972.jpg,black mullberry,0.1594,0.2039,1
+f262_shared/black mullberry/train-00002-of-00007_22147.jpg,black mullberry,0.3788,0.4913,1
+f262_shared/black mullberry/train-00002-of-00007_22868.jpg,black mullberry,0.0352,1.8453,0
+f262_shared/black mullberry/train-00002-of-00007_22616.jpg,black mullberry,0.0245,0.6277,0
+f262_shared/black mullberry/train-00002-of-00007_22773.jpg,black mullberry,0.0786,0.1279,1
+f262_shared/black mullberry/train-00002-of-00007_22315.jpg,black mullberry,0.1015,0.8335,0
+f262_shared/black mullberry/train-00002-of-00007_22012.jpg,black mullberry,0.2122,0.5752,0
+f262_shared/black mullberry/train-00002-of-00007_22660.jpg,black mullberry,0.2831,0.1113,1
+f262_shared/black mullberry/train-00002-of-00007_22264.jpg,black mullberry,0.1071,0.1517,1
+f262_shared/black mullberry/train-00002-of-00007_22390.jpg,black mullberry,0.2578,0.1921,1
+f262_shared/black mullberry/train-00002-of-00007_22176.jpg,black mullberry,0.0052,7.3295,0
+f262_shared/black mullberry/train-00002-of-00007_22515.jpg,black mullberry,0.208,0.7514,0
+f262_shared/black mullberry/train-00002-of-00007_22387.jpg,black mullberry,0.2094,0.4145,1
+f262_shared/black mullberry/train-00002-of-00007_22540.jpg,black mullberry,0.0925,0.6937,0
+f262_shared/black mullberry/train-00002-of-00007_22486.jpg,black mullberry,0.3599,0.0962,1
+f262_shared/black mullberry/train-00002-of-00007_22220.jpg,black mullberry,0.2292,0.0732,1
+f262_shared/black mullberry/train-00002-of-00007_22159.jpg,black mullberry,0.0029,39.3784,0
+f262_shared/black mullberry/train-00002-of-00007_22479.jpg,black mullberry,0.0228,0.7394,0
+f262_shared/black mullberry/train-00002-of-00007_22152.jpg,black mullberry,0.2453,0.1691,1
+f262_shared/black mullberry/train-00002-of-00007_22817.jpg,black mullberry,0.0613,0.6874,0
+f262_shared/black mullberry/train-00002-of-00007_22289.jpg,black mullberry,0.2563,1.5854,0
+f262_shared/black mullberry/train-00002-of-00007_22170.jpg,black mullberry,0.0616,1.1737,0
+f262_shared/black mullberry/train-00002-of-00007_22072.jpg,black mullberry,0.3143,0.0605,1
+f262_shared/black mullberry/train-00002-of-00007_22670.jpg,black mullberry,0.0388,1.3013,0
+f262_shared/black mullberry/train-00002-of-00007_22324.jpg,black mullberry,0.0036,8.3879,0
+f262_shared/black mullberry/train-00002-of-00007_22579.jpg,black mullberry,0.1696,0.5335,0
+f262_shared/black mullberry/train-00002-of-00007_22511.jpg,black mullberry,0.2677,0.2186,1
+f262_shared/black mullberry/train-00002-of-00007_22077.jpg,black mullberry,0.1189,1.8635,0
+f262_shared/black mullberry/train-00002-of-00007_22534.jpg,black mullberry,0.0447,0.3673,1
+f262_shared/black mullberry/train-00002-of-00007_22580.jpg,black mullberry,0.0691,0.2427,1
+f262_shared/black mullberry/train-00002-of-00007_22273.jpg,black mullberry,0.0016,37.6615,0
+f262_shared/black mullberry/train-00002-of-00007_22474.jpg,black mullberry,0.1,0.7233,0
+f262_shared/black mullberry/train-00002-of-00007_22467.jpg,black mullberry,0.5593,0.1547,1
+f262_shared/black mullberry/train-00002-of-00007_22076.jpg,black mullberry,0.0361,1.1914,0
+f262_shared/black mullberry/train-00002-of-00007_21987.jpg,black mullberry,0.0026,5.1395,0
+f262_shared/black mullberry/train-00002-of-00007_22782.jpg,black mullberry,0.1075,0.8106,0
+f262_shared/black mullberry/train-00002-of-00007_22469.jpg,black mullberry,0.4322,0.1451,1
+f262_shared/black mullberry/train-00002-of-00007_22789.jpg,black mullberry,0.0073,2.0519,0
+f262_shared/black mullberry/train-00002-of-00007_21988.jpg,black mullberry,0.0008,161.8235,0
+f262_shared/blueberry/train-00004-of-00007_2365.jpg,blueberry,0.0451,0.1818,1
+f262_shared/blueberry/train-00004-of-00007_2416.jpg,blueberry,0.0011,9.2857,0
+f262_shared/blueberry/train-00004-of-00007_2563.jpg,blueberry,0.4885,0.0434,1
+f262_shared/blueberry/train-00004-of-00007_2333.jpg,blueberry,0.1331,0.11,1
+f262_shared/blueberry/train-00004-of-00007_2638.jpg,blueberry,0.1613,0.0589,1
+f262_shared/blueberry/train-00004-of-00007_2445.jpg,blueberry,0.3152,0.0678,1
+f262_shared/blueberry/train-00004-of-00007_2415.jpg,blueberry,0.2272,0.1756,1
+f262_shared/blueberry/train-00004-of-00007_3022.jpg,blueberry,0.3057,0.5907,0
+f262_shared/blueberry/train-00004-of-00007_2887.jpg,blueberry,0.1674,1.0369,0
+f262_shared/blueberry/train-00004-of-00007_2915.jpg,blueberry,0.0041,18.9557,0
+f262_shared/blueberry/train-00004-of-00007_3265.jpg,blueberry,0.4546,0.064,1
+f262_shared/blueberry/train-00004-of-00007_3188.jpg,blueberry,0.4457,0.5913,0
+f262_shared/blueberry/train-00004-of-00007_2682.jpg,blueberry,0.1235,0.3238,1
+f262_shared/blueberry/train-00004-of-00007_2644.jpg,blueberry,0.2637,0.6601,0
+f262_shared/blueberry/train-00004-of-00007_3114.jpg,blueberry,0.2172,0.0429,1
+f262_shared/blueberry/train-00004-of-00007_2788.jpg,blueberry,0.0391,0.179,1
+f262_shared/blueberry/train-00004-of-00007_2948.jpg,blueberry,0.3067,1.1191,0
+f262_shared/blueberry/train-00004-of-00007_2963.jpg,blueberry,0.2086,0.1237,1
+f262_shared/blueberry/train-00004-of-00007_2994.jpg,blueberry,0.0588,0.5195,0
+f262_shared/blueberry/train-00004-of-00007_3055.jpg,blueberry,0.0585,0.9407,0
+f262_shared/blueberry/train-00004-of-00007_2955.jpg,blueberry,0.2707,0.608,0
+f262_shared/blueberry/train-00004-of-00007_2349.jpg,blueberry,0.2235,0.141,1
+f262_shared/blueberry/train-00004-of-00007_3253.jpg,blueberry,0.2069,0.3179,1
+f262_shared/blueberry/train-00004-of-00007_2743.jpg,blueberry,0.0258,1.2741,0
+f262_shared/blueberry/train-00004-of-00007_2950.jpg,blueberry,0.1413,0.0541,1
+f262_shared/blueberry/train-00004-of-00007_2543.jpg,blueberry,0.1637,0.8638,0
+f262_shared/blueberry/train-00004-of-00007_2937.jpg,blueberry,0.164,0.4999,1
+f262_shared/blueberry/train-00004-of-00007_2800.jpg,blueberry,0.1866,0.251,1
+f262_shared/blueberry/train-00004-of-00007_2764.jpg,blueberry,0.3564,0.0383,1
+f262_shared/blueberry/train-00004-of-00007_3009.jpg,blueberry,0.0835,0.1776,1
+f262_shared/blueberry/train-00004-of-00007_3204.jpg,blueberry,0.0033,4.8444,0
+f262_shared/blueberry/train-00004-of-00007_2443.jpg,blueberry,0.2339,0.278,1
+f262_shared/blueberry/train-00004-of-00007_2709.jpg,blueberry,0.0035,1.2012,0
+f262_shared/blueberry/train-00004-of-00007_3190.jpg,blueberry,0.5588,0.4316,1
+f262_shared/blueberry/train-00004-of-00007_2833.jpg,blueberry,0.1026,0.2023,1
+f262_shared/blueberry/train-00004-of-00007_3014.jpg,blueberry,0.0464,1.83,0
+f262_shared/blueberry/train-00004-of-00007_3309.jpg,blueberry,0.005,6.0,0
+f262_shared/blueberry/train-00004-of-00007_3252.jpg,blueberry,0.1533,0.111,1
+f262_shared/blueberry/train-00004-of-00007_2575.jpg,blueberry,0.0002,5.2222,0
+f262_shared/blueberry/train-00004-of-00007_2727.jpg,blueberry,0.0148,0.8087,0
+f262_shared/cantaloupe/train-00005-of-00007_27692.jpg,cantaloupe,0.6063,0.1912,1
+f262_shared/cantaloupe/train-00005-of-00007_28383.jpg,cantaloupe,0.6141,0.0935,1
+f262_shared/cantaloupe/train-00005-of-00007_28262.jpg,cantaloupe,0.4712,0.0732,1
+f262_shared/cantaloupe/train-00005-of-00007_27759.jpg,cantaloupe,0.6106,0.0661,1
+f262_shared/cantaloupe/train-00005-of-00007_27466.jpg,cantaloupe,0.613,0.03,1
+f262_shared/cantaloupe/train-00005-of-00007_28176.jpg,cantaloupe,0.4006,0.0378,1
+f262_shared/cantaloupe/train-00005-of-00007_28157.jpg,cantaloupe,0.5153,0.0476,1
+f262_shared/cantaloupe/train-00005-of-00007_27873.jpg,cantaloupe,0.1155,0.0707,1
+f262_shared/cantaloupe/train-00005-of-00007_28326.jpg,cantaloupe,0.4454,0.0363,1
+f262_shared/cantaloupe/train-00005-of-00007_27442.jpg,cantaloupe,0.3523,0.054,1
+f262_shared/cantaloupe/train-00005-of-00007_27681.jpg,cantaloupe,0.496,0.1092,1
+f262_shared/cantaloupe/train-00005-of-00007_28138.jpg,cantaloupe,0.3592,0.0297,1
+f262_shared/cantaloupe/train-00005-of-00007_27736.jpg,cantaloupe,0.503,0.1388,1
+f262_shared/cantaloupe/train-00005-of-00007_27691.jpg,cantaloupe,0.3382,0.273,1
+f262_shared/cantaloupe/train-00005-of-00007_28170.jpg,cantaloupe,0.4238,0.0397,1
+f262_shared/cantaloupe/train-00005-of-00007_28391.jpg,cantaloupe,0.5077,0.0651,1
+f262_shared/cantaloupe/train-00005-of-00007_28209.jpg,cantaloupe,0.1241,0.9348,0
+f262_shared/cantaloupe/train-00005-of-00007_28244.jpg,cantaloupe,0.1872,0.0929,1
+f262_shared/cantaloupe/train-00005-of-00007_28361.jpg,cantaloupe,0.1465,0.0978,1
+f262_shared/cantaloupe/train-00005-of-00007_27524.jpg,cantaloupe,0.3309,0.0435,1
+f262_shared/cantaloupe/train-00005-of-00007_27697.jpg,cantaloupe,0.2532,0.115,1
+f262_shared/cantaloupe/train-00005-of-00007_27845.jpg,cantaloupe,0.3642,0.3815,1
+f262_shared/cantaloupe/train-00005-of-00007_27723.jpg,cantaloupe,0.5824,0.0365,1
+f262_shared/cantaloupe/train-00005-of-00007_28005.jpg,cantaloupe,0.4598,0.4955,1
+f262_shared/cantaloupe/train-00005-of-00007_28348.jpg,cantaloupe,0.4063,0.2708,1
+f262_shared/cantaloupe/train-00005-of-00007_27434.jpg,cantaloupe,0.7847,0.0334,1
+f262_shared/cantaloupe/train-00005-of-00007_27970.jpg,cantaloupe,0.4693,0.0666,1
+f262_shared/cantaloupe/train-00005-of-00007_28389.jpg,cantaloupe,0.3317,0.058,1
+f262_shared/cantaloupe/train-00005-of-00007_27748.jpg,cantaloupe,0.5806,0.04,1
+f262_shared/cantaloupe/train-00005-of-00007_27601.jpg,cantaloupe,0.5407,1.6119,0
+f262_shared/cantaloupe/train-00005-of-00007_27984.jpg,cantaloupe,0.6194,0.6259,0
+f262_shared/cantaloupe/train-00005-of-00007_27465.jpg,cantaloupe,0.1605,0.0762,1
+f262_shared/cantaloupe/train-00005-of-00007_28163.jpg,cantaloupe,0.1523,0.0829,1
+f262_shared/cantaloupe/train-00005-of-00007_27516.jpg,cantaloupe,0.6298,0.0426,1
+f262_shared/cantaloupe/train-00005-of-00007_27558.jpg,cantaloupe,0.2754,0.7339,0
+f262_shared/cantaloupe/train-00005-of-00007_28044.jpg,cantaloupe,0.0084,42.192,0
+f262_shared/cantaloupe/train-00005-of-00007_27521.jpg,cantaloupe,0.545,0.0451,1
+f262_shared/cantaloupe/train-00005-of-00007_27450.jpg,cantaloupe,0.5153,0.1345,1
+f262_shared/cantaloupe/train-00005-of-00007_27526.jpg,cantaloupe,0.6184,0.0707,1
+f262_shared/cantaloupe/train-00005-of-00007_27957.jpg,cantaloupe,0.506,0.1116,1
+f262_shared/cape gooseberry/train-00000-of-00007_2837.jpg,cape gooseberry,0.4916,0.1274,1
+f262_shared/cape gooseberry/train-00000-of-00007_3090.jpg,cape gooseberry,0.3764,0.0893,1
+f262_shared/cape gooseberry/train-00000-of-00007_3142.jpg,cape gooseberry,0.1599,0.5513,0
+f262_shared/cape gooseberry/train-00000-of-00007_3503.jpg,cape gooseberry,0.0401,0.1185,1
+f262_shared/cape gooseberry/train-00000-of-00007_3149.jpg,cape gooseberry,0.3807,0.1276,1
+f262_shared/cape gooseberry/train-00000-of-00007_2784.jpg,cape gooseberry,0.0756,2.2883,0
+f262_shared/cape gooseberry/train-00000-of-00007_2536.jpg,cape gooseberry,0.2507,0.2798,1
+f262_shared/cape gooseberry/train-00000-of-00007_2907.jpg,cape gooseberry,0.3103,0.0994,1
+f262_shared/cape gooseberry/train-00000-of-00007_3061.jpg,cape gooseberry,0.189,0.0982,1
+f262_shared/cape gooseberry/train-00000-of-00007_2629.jpg,cape gooseberry,0.0308,1.5077,0
+f262_shared/cape gooseberry/train-00000-of-00007_2839.jpg,cape gooseberry,0.4378,0.1022,1
+f262_shared/cape gooseberry/train-00000-of-00007_2893.jpg,cape gooseberry,0.5162,0.2114,1
+f262_shared/cape gooseberry/train-00000-of-00007_2865.jpg,cape gooseberry,0.0497,0.3562,1
+f262_shared/cape gooseberry/train-00000-of-00007_2861.jpg,cape gooseberry,0.063,0.1144,1
+f262_shared/cape gooseberry/train-00000-of-00007_2736.jpg,cape gooseberry,0.0592,0.7984,0
+f262_shared/cape gooseberry/train-00000-of-00007_3279.jpg,cape gooseberry,0.2498,0.4044,1
+f262_shared/cape gooseberry/train-00000-of-00007_2899.jpg,cape gooseberry,0.5199,0.6831,0
+f262_shared/cape gooseberry/train-00000-of-00007_3157.jpg,cape gooseberry,0.0805,0.1095,1
+f262_shared/cape gooseberry/train-00000-of-00007_2716.jpg,cape gooseberry,0.3879,0.0803,1
+f262_shared/cape gooseberry/train-00000-of-00007_3274.jpg,cape gooseberry,0.0069,10.3541,0
+f262_shared/cape gooseberry/train-00000-of-00007_2685.jpg,cape gooseberry,0.1422,0.1376,1
+f262_shared/cape gooseberry/train-00000-of-00007_3016.jpg,cape gooseberry,0.0225,7.1126,0
+f262_shared/cape gooseberry/train-00000-of-00007_3153.jpg,cape gooseberry,0.0718,0.0896,1
+f262_shared/cape gooseberry/train-00000-of-00007_3219.jpg,cape gooseberry,0.0744,0.0815,1
+f262_shared/cape gooseberry/train-00000-of-00007_3452.jpg,cape gooseberry,0.4352,0.0662,1
+f262_shared/cape gooseberry/train-00000-of-00007_3181.jpg,cape gooseberry,0.0421,0.1397,1
+f262_shared/cape gooseberry/train-00000-of-00007_3038.jpg,cape gooseberry,0.3909,0.1784,1
+f262_shared/cape gooseberry/train-00000-of-00007_2878.jpg,cape gooseberry,0.6252,0.0575,1
+f262_shared/cape gooseberry/train-00000-of-00007_3399.jpg,cape gooseberry,0.0377,0.2616,1
+f262_shared/cape gooseberry/train-00000-of-00007_2751.jpg,cape gooseberry,0.6263,0.2289,1
+f262_shared/cape gooseberry/train-00000-of-00007_3284.jpg,cape gooseberry,0.3275,0.0968,1
+f262_shared/cape gooseberry/train-00000-of-00007_2650.jpg,cape gooseberry,0.1572,0.2606,1
+f262_shared/cape gooseberry/train-00000-of-00007_2724.jpg,cape gooseberry,0.4399,0.0779,1
+f262_shared/cape gooseberry/train-00000-of-00007_2527.jpg,cape gooseberry,0.1047,1.3432,0
+f262_shared/cape gooseberry/train-00000-of-00007_2522.jpg,cape gooseberry,0.1017,0.1347,1
+f262_shared/cape gooseberry/train-00000-of-00007_2768.jpg,cape gooseberry,0.1431,0.1931,1
+f262_shared/cape gooseberry/train-00000-of-00007_2957.jpg,cape gooseberry,0.4433,0.0898,1
+f262_shared/cape gooseberry/train-00000-of-00007_2895.jpg,cape gooseberry,0.4452,0.1943,1
+f262_shared/cape gooseberry/train-00000-of-00007_2759.jpg,cape gooseberry,0.0398,0.5567,0
+f262_shared/cape gooseberry/train-00000-of-00007_3482.jpg,cape gooseberry,0.0326,0.1605,1
+f262_shared/carambola/train-00002-of-00007_847.jpg,carambola,0.3296,0.0446,1
+f262_shared/carambola/train-00002-of-00007_663.jpg,carambola,0.455,0.0332,1
+f262_shared/carambola/train-00002-of-00007_1493.jpg,carambola,0.4956,0.0431,1
+f262_shared/carambola/train-00002-of-00007_1181.jpg,carambola,0.0451,5.439,0
+f262_shared/carambola/train-00002-of-00007_1150.jpg,carambola,0.2976,0.0449,1
+f262_shared/carambola/train-00002-of-00007_625.jpg,carambola,0.2606,0.0931,1
+f262_shared/carambola/train-00002-of-00007_1397.jpg,carambola,0.0524,1.2395,0
+f262_shared/carambola/train-00002-of-00007_697.jpg,carambola,0.3547,0.0446,1
+f262_shared/carambola/train-00002-of-00007_1096.jpg,carambola,0.4343,0.0918,1
+f262_shared/carambola/train-00002-of-00007_565.jpg,carambola,0.1174,0.6314,0
+f262_shared/carambola/train-00002-of-00007_1211.jpg,carambola,0.052,6.3743,0
+f262_shared/carambola/train-00002-of-00007_1422.jpg,carambola,0.3285,0.0726,1
+f262_shared/carambola/train-00002-of-00007_1508.jpg,carambola,0.0549,0.6305,0
+f262_shared/carambola/train-00002-of-00007_1383.jpg,carambola,0.4053,0.0809,1
+f262_shared/carambola/train-00002-of-00007_1056.jpg,carambola,0.3396,0.0399,1
+f262_shared/carambola/train-00002-of-00007_1379.jpg,carambola,0.0879,0.2739,1
+f262_shared/carambola/train-00002-of-00007_802.jpg,carambola,0.0788,0.2134,1
+f262_shared/carambola/train-00002-of-00007_876.jpg,carambola,0.1666,1.5102,0
+f262_shared/carambola/train-00002-of-00007_1196.jpg,carambola,0.1836,0.1133,1
+f262_shared/carambola/train-00002-of-00007_1067.jpg,carambola,0.1755,0.1081,1
+f262_shared/carambola/train-00002-of-00007_1322.jpg,carambola,0.4238,0.0974,1
+f262_shared/carambola/train-00002-of-00007_1308.jpg,carambola,0.1535,1.2103,0
+f262_shared/carambola/train-00002-of-00007_849.jpg,carambola,0.3254,0.1144,1
+f262_shared/carambola/train-00002-of-00007_592.jpg,carambola,0.3726,0.0523,1
+f262_shared/carambola/train-00002-of-00007_1216.jpg,carambola,0.7338,0.0835,1
+f262_shared/carambola/train-00002-of-00007_1399.jpg,carambola,0.3373,0.2561,1
+f262_shared/carambola/train-00002-of-00007_535.jpg,carambola,0.2859,0.0841,1
+f262_shared/carambola/train-00002-of-00007_1182.jpg,carambola,0.2944,0.6437,0
+f262_shared/carambola/train-00002-of-00007_1525.jpg,carambola,0.2722,0.0911,1
+f262_shared/carambola/train-00002-of-00007_782.jpg,carambola,0.5867,0.6456,0
+f262_shared/carambola/train-00002-of-00007_1011.jpg,carambola,0.126,4.1469,0
+f262_shared/carambola/train-00002-of-00007_596.jpg,carambola,0.2724,0.277,1
+f262_shared/carambola/train-00002-of-00007_1520.jpg,carambola,0.0772,0.9822,0
+f262_shared/carambola/train-00002-of-00007_766.jpg,carambola,0.0261,0.1748,1
+f262_shared/carambola/train-00002-of-00007_1243.jpg,carambola,0.0193,2.2474,0
+f262_shared/carambola/train-00002-of-00007_1050.jpg,carambola,0.4459,0.2204,1
+f262_shared/carambola/train-00002-of-00007_1415.jpg,carambola,0.1545,0.3969,1
+f262_shared/carambola/train-00002-of-00007_676.jpg,carambola,0.3081,0.1318,1
+f262_shared/carambola/train-00002-of-00007_1476.jpg,carambola,0.256,0.0827,1
+f262_shared/carambola/train-00002-of-00007_1310.jpg,carambola,0.264,0.9186,0
+f262_shared/cherimoya/train-00001-of-00007_25125.jpg,cherimoya,0.2654,0.1718,1
+f262_shared/cherimoya/train-00001-of-00007_25036.jpg,cherimoya,0.2788,0.0682,1
+f262_shared/cherimoya/train-00001-of-00007_24797.jpg,cherimoya,0.2569,0.0608,1
+f262_shared/cherimoya/train-00001-of-00007_24877.jpg,cherimoya,0.2787,0.7373,0
+f262_shared/cherimoya/train-00001-of-00007_25003.jpg,cherimoya,0.3967,0.0643,1
+f262_shared/cherimoya/train-00001-of-00007_24727.jpg,cherimoya,0.4824,0.0366,1
+f262_shared/cherimoya/train-00001-of-00007_25076.jpg,cherimoya,0.2183,0.0706,1
+f262_shared/cherimoya/train-00001-of-00007_25034.jpg,cherimoya,0.2555,0.0775,1
+f262_shared/cherimoya/train-00001-of-00007_25230.jpg,cherimoya,0.3505,0.1283,1
+f262_shared/cherimoya/train-00001-of-00007_25225.jpg,cherimoya,0.4013,0.0712,1
+f262_shared/cherimoya/train-00001-of-00007_25258.jpg,cherimoya,0.0561,0.1398,1
+f262_shared/cherimoya/train-00001-of-00007_24948.jpg,cherimoya,0.1573,0.6882,0
+f262_shared/cherimoya/train-00001-of-00007_24700.jpg,cherimoya,0.614,0.0406,1
+f262_shared/cherimoya/train-00001-of-00007_24642.jpg,cherimoya,0.417,0.0595,1
+f262_shared/cherimoya/train-00001-of-00007_25149.jpg,cherimoya,0.3215,0.2698,1
+f262_shared/cherimoya/train-00001-of-00007_24626.jpg,cherimoya,0.3749,0.0498,1
+f262_shared/cherimoya/train-00001-of-00007_25285.jpg,cherimoya,0.2668,1.1921,0
+f262_shared/cherimoya/train-00001-of-00007_24308.jpg,cherimoya,0.5358,0.0539,1
+f262_shared/cherimoya/train-00001-of-00007_25018.jpg,cherimoya,0.3081,0.0495,1
+f262_shared/cherimoya/train-00001-of-00007_25147.jpg,cherimoya,0.3445,0.0604,1
+f262_shared/cherimoya/train-00001-of-00007_24369.jpg,cherimoya,0.0295,0.5667,0
+f262_shared/cherimoya/train-00001-of-00007_24664.jpg,cherimoya,0.4397,0.0442,1
+f262_shared/cherimoya/train-00001-of-00007_24464.jpg,cherimoya,0.1801,0.0707,1
+f262_shared/cherimoya/train-00001-of-00007_24921.jpg,cherimoya,0.5394,0.0714,1
+f262_shared/cherimoya/train-00001-of-00007_25067.jpg,cherimoya,0.1324,0.1621,1
+f262_shared/cherimoya/train-00001-of-00007_24853.jpg,cherimoya,0.2272,0.1145,1
+f262_shared/cherimoya/train-00001-of-00007_24589.jpg,cherimoya,0.1197,1.8313,0
+f262_shared/cherimoya/train-00001-of-00007_24499.jpg,cherimoya,0.5939,0.0974,1
+f262_shared/cherimoya/train-00001-of-00007_24329.jpg,cherimoya,0.278,0.9611,0
+f262_shared/cherimoya/train-00001-of-00007_24765.jpg,cherimoya,0.2786,0.0671,1
+f262_shared/cherimoya/train-00001-of-00007_24938.jpg,cherimoya,0.4325,0.0557,1
+f262_shared/cherimoya/train-00001-of-00007_24378.jpg,cherimoya,0.5312,0.0853,1
+f262_shared/cherimoya/train-00001-of-00007_25114.jpg,cherimoya,0.1832,0.0733,1
+f262_shared/cherimoya/train-00001-of-00007_25093.jpg,cherimoya,0.2887,0.0711,1
+f262_shared/cherimoya/train-00001-of-00007_24639.jpg,cherimoya,0.6543,0.0547,1
+f262_shared/cherimoya/train-00001-of-00007_24505.jpg,cherimoya,0.5585,0.0715,1
+f262_shared/cherimoya/train-00001-of-00007_24467.jpg,cherimoya,0.2032,0.0651,1
+f262_shared/cherimoya/train-00001-of-00007_24599.jpg,cherimoya,0.076,0.1184,1
+f262_shared/cherimoya/train-00001-of-00007_25103.jpg,cherimoya,0.398,0.0602,1
+f262_shared/cherimoya/train-00001-of-00007_24987.jpg,cherimoya,0.1834,0.1525,1
+f262_shared/cherry/train-00006-of-00007_16420.jpg,cherry,0.069,1.8581,0
+f262_shared/cherry/train-00006-of-00007_16125.jpg,cherry,0.1341,0.1423,1
+f262_shared/cherry/train-00006-of-00007_16165.jpg,cherry,0.0239,0.1789,1
+f262_shared/cherry/train-00006-of-00007_15907.jpg,cherry,0.5565,0.0478,1
+f262_shared/cherry/train-00006-of-00007_16624.jpg,cherry,0.3035,0.2153,1
+f262_shared/cherry/train-00006-of-00007_16472.jpg,cherry,0.2566,0.089,1
+f262_shared/cherry/train-00006-of-00007_16546.jpg,cherry,0.6059,0.0155,1
+f262_shared/cherry/train-00006-of-00007_16670.jpg,cherry,0.2394,0.1051,1
+f262_shared/cherry/train-00006-of-00007_16051.jpg,cherry,0.2956,2.2845,0
+f262_shared/cherry/train-00006-of-00007_16025.jpg,cherry,0.1936,0.9196,0
+f262_shared/cherry/train-00006-of-00007_16769.jpg,cherry,0.0897,0.1331,1
+f262_shared/cherry/train-00006-of-00007_16152.jpg,cherry,0.1338,0.103,1
+f262_shared/cherry/train-00006-of-00007_16154.jpg,cherry,0.2735,0.1946,1
+f262_shared/cherry/train-00006-of-00007_16414.jpg,cherry,0.3642,0.1135,1
+f262_shared/cherry/train-00006-of-00007_16147.jpg,cherry,0.6509,0.1306,1
+f262_shared/cherry/train-00006-of-00007_16207.jpg,cherry,0.0347,12.1235,0
+f262_shared/cherry/train-00006-of-00007_15997.jpg,cherry,0.2692,0.3378,1
+f262_shared/cherry/train-00006-of-00007_16845.jpg,cherry,0.1947,0.2206,1
+f262_shared/cherry/train-00006-of-00007_16239.jpg,cherry,0.5319,0.0745,1
+f262_shared/cherry/train-00006-of-00007_16050.jpg,cherry,0.6685,0.2926,1
+f262_shared/cherry/train-00006-of-00007_16846.jpg,cherry,0.0562,4.9382,0
+f262_shared/cherry/train-00006-of-00007_16633.jpg,cherry,0.4847,0.0502,1
+f262_shared/cherry/train-00006-of-00007_16509.jpg,cherry,0.1662,0.2978,1
+f262_shared/cherry/train-00006-of-00007_15859.jpg,cherry,0.1917,0.1909,1
+f262_shared/cherry/train-00006-of-00007_16727.jpg,cherry,0.1835,0.1952,1
+f262_shared/cherry/train-00006-of-00007_16488.jpg,cherry,0.1311,0.1316,1
+f262_shared/cherry/train-00006-of-00007_16533.jpg,cherry,0.2657,0.3362,1
+f262_shared/cherry/train-00006-of-00007_16349.jpg,cherry,0.55,0.0344,1
+f262_shared/cherry/train-00006-of-00007_16815.jpg,cherry,0.0008,31.5263,0
+f262_shared/cherry/train-00006-of-00007_16284.jpg,cherry,0.031,0.4408,1
+f262_shared/cherry/train-00006-of-00007_16692.jpg,cherry,0.2704,0.1695,1
+f262_shared/cherry/train-00006-of-00007_16659.jpg,cherry,0.3793,0.2244,1
+f262_shared/cherry/train-00006-of-00007_16770.jpg,cherry,0.0563,0.1681,1
+f262_shared/cherry/train-00006-of-00007_16661.jpg,cherry,0.3749,0.1931,1
+f262_shared/cherry/train-00006-of-00007_16848.jpg,cherry,0.0024,31.2571,0
+f262_shared/cherry/train-00006-of-00007_16753.jpg,cherry,0.1829,0.2753,1
+f262_shared/cherry/train-00006-of-00007_16410.jpg,cherry,0.2302,0.0779,1
+f262_shared/cherry/train-00006-of-00007_16034.jpg,cherry,0.0037,2.6544,0
+f262_shared/cherry/train-00006-of-00007_16612.jpg,cherry,0.0855,0.6505,0
+f262_shared/cherry/train-00006-of-00007_16390.jpg,cherry,0.0225,0.9697,0
+f262_shared/clementine/train-00004-of-00007_18623.jpg,clementine,0.3318,0.9142,0
+f262_shared/clementine/train-00004-of-00007_18795.jpg,clementine,0.3668,0.3253,1
+f262_shared/clementine/train-00004-of-00007_18929.jpg,clementine,0.0124,28.0512,0
+f262_shared/clementine/train-00004-of-00007_19149.jpg,clementine,0.1212,0.6819,0
+f262_shared/clementine/train-00004-of-00007_18746.jpg,clementine,0.1868,0.1429,1
+f262_shared/clementine/train-00004-of-00007_18774.jpg,clementine,0.1575,0.5573,0
+f262_shared/clementine/train-00004-of-00007_18620.jpg,clementine,0.2221,0.1181,1
+f262_shared/clementine/train-00004-of-00007_19493.jpg,clementine,0.349,0.0999,1
+f262_shared/clementine/train-00004-of-00007_18715.jpg,clementine,0.2771,0.0895,1
+f262_shared/clementine/train-00004-of-00007_19123.jpg,clementine,0.1714,0.0848,1
+f262_shared/clementine/train-00004-of-00007_19278.jpg,clementine,0.2768,0.1695,1
+f262_shared/clementine/train-00004-of-00007_19489.jpg,clementine,0.2533,0.0466,1
+f262_shared/clementine/train-00004-of-00007_19323.jpg,clementine,0.3911,0.1074,1
+f262_shared/clementine/train-00004-of-00007_19258.jpg,clementine,0.3645,0.045,1
+f262_shared/clementine/train-00004-of-00007_19389.jpg,clementine,0.0543,0.1109,1
+f262_shared/clementine/train-00004-of-00007_18592.jpg,clementine,0.4323,0.0581,1
+f262_shared/clementine/train-00004-of-00007_19459.jpg,clementine,0.4888,0.0359,1
+f262_shared/clementine/train-00004-of-00007_18987.jpg,clementine,0.2802,0.076,1
+f262_shared/clementine/train-00004-of-00007_18651.jpg,clementine,0.2025,0.0939,1
+f262_shared/clementine/train-00004-of-00007_18984.jpg,clementine,0.2903,0.1338,1
+f262_shared/clementine/train-00004-of-00007_18916.jpg,clementine,0.5499,0.0417,1
+f262_shared/clementine/train-00004-of-00007_18836.jpg,clementine,0.2204,0.0947,1
+f262_shared/clementine/train-00004-of-00007_19143.jpg,clementine,0.215,0.2113,1
+f262_shared/clementine/train-00004-of-00007_18758.jpg,clementine,0.1457,0.0701,1
+f262_shared/clementine/train-00004-of-00007_19211.jpg,clementine,0.1853,0.682,0
+f262_shared/clementine/train-00004-of-00007_19223.jpg,clementine,0.0516,3.6424,0
+f262_shared/clementine/train-00004-of-00007_18860.jpg,clementine,0.4058,0.1045,1
+f262_shared/clementine/train-00004-of-00007_18726.jpg,clementine,0.2484,1.0484,0
+f262_shared/clementine/train-00004-of-00007_18703.jpg,clementine,0.1589,1.9358,0
+f262_shared/clementine/train-00004-of-00007_18941.jpg,clementine,0.1693,1.4068,0
+f262_shared/clementine/train-00004-of-00007_19104.jpg,clementine,0.2578,0.7354,0
+f262_shared/clementine/train-00004-of-00007_19479.jpg,clementine,0.0488,4.3161,0
+f262_shared/clementine/train-00004-of-00007_19455.jpg,clementine,0.3267,0.066,1
+f262_shared/clementine/train-00004-of-00007_19352.jpg,clementine,0.1157,0.0698,1
+f262_shared/clementine/train-00004-of-00007_18661.jpg,clementine,0.4694,0.0543,1
+f262_shared/clementine/train-00004-of-00007_18995.jpg,clementine,0.4199,0.0851,1
+f262_shared/clementine/train-00004-of-00007_18877.jpg,clementine,0.5177,0.2697,1
+f262_shared/clementine/train-00004-of-00007_19237.jpg,clementine,0.3448,0.2465,1
+f262_shared/clementine/train-00004-of-00007_19261.jpg,clementine,0.3473,0.1331,1
+f262_shared/clementine/train-00004-of-00007_18716.jpg,clementine,0.1038,0.0717,1
+f262_shared/coconut/train-00002-of-00007_3808.jpg,coconut,0.3266,0.0699,1
+f262_shared/coconut/train-00002-of-00007_4058.jpg,coconut,0.3939,0.5534,0
+f262_shared/coconut/train-00002-of-00007_4124.jpg,coconut,0.2314,1.609,0
+f262_shared/coconut/train-00002-of-00007_3338.jpg,coconut,0.5589,0.0486,1
+f262_shared/coconut/train-00002-of-00007_3602.jpg,coconut,0.1994,0.1359,1
+f262_shared/coconut/train-00002-of-00007_3821.jpg,coconut,0.0407,2.1145,0
+f262_shared/coconut/train-00002-of-00007_4022.jpg,coconut,0.0914,0.0969,1
+f262_shared/coconut/train-00002-of-00007_3803.jpg,coconut,0.1488,0.0847,1
+f262_shared/coconut/train-00002-of-00007_3265.jpg,coconut,0.1041,0.1144,1
+f262_shared/coconut/train-00002-of-00007_3234.jpg,coconut,0.1195,3.976,0
+f262_shared/coconut/train-00002-of-00007_3272.jpg,coconut,0.2966,0.7991,0
+f262_shared/coconut/train-00002-of-00007_4109.jpg,coconut,0.2701,0.1062,1
+f262_shared/coconut/train-00002-of-00007_3728.jpg,coconut,0.1163,0.1602,1
+f262_shared/coconut/train-00002-of-00007_3639.jpg,coconut,0.1805,0.1963,1
+f262_shared/coconut/train-00002-of-00007_3560.jpg,coconut,0.19,0.0983,1
+f262_shared/coconut/train-00002-of-00007_3448.jpg,coconut,0.285,1.364,0
+f262_shared/coconut/train-00002-of-00007_3750.jpg,coconut,0.3076,0.1995,1
+f262_shared/coconut/train-00002-of-00007_3980.jpg,coconut,0.2264,0.0972,1
+f262_shared/coconut/train-00002-of-00007_3770.jpg,coconut,0.268,0.7918,0
+f262_shared/coconut/train-00002-of-00007_3748.jpg,coconut,0.08,0.1155,1
+f262_shared/coconut/train-00002-of-00007_4108.jpg,coconut,0.2378,0.0959,1
+f262_shared/coconut/train-00002-of-00007_3932.jpg,coconut,0.2194,0.2148,1
+f262_shared/coconut/train-00002-of-00007_3734.jpg,coconut,0.4564,0.0389,1
+f262_shared/coconut/train-00002-of-00007_3463.jpg,coconut,0.2055,0.2371,1
+f262_shared/coconut/train-00002-of-00007_3499.jpg,coconut,0.4495,0.0491,1
+f262_shared/coconut/train-00002-of-00007_4033.jpg,coconut,0.3766,0.0681,1
+f262_shared/coconut/train-00002-of-00007_3550.jpg,coconut,0.1891,0.4098,1
+f262_shared/coconut/train-00002-of-00007_3811.jpg,coconut,0.1015,0.6546,0
+f262_shared/coconut/train-00002-of-00007_3943.jpg,coconut,0.2013,0.8904,0
+f262_shared/coconut/train-00002-of-00007_3885.jpg,coconut,0.214,0.8294,0
+f262_shared/coconut/train-00002-of-00007_3532.jpg,coconut,0.0306,0.1285,1
+f262_shared/coconut/train-00002-of-00007_3421.jpg,coconut,0.1779,0.3331,1
+f262_shared/coconut/train-00002-of-00007_4000.jpg,coconut,0.0636,0.6237,0
+f262_shared/coconut/train-00002-of-00007_3354.jpg,coconut,0.1566,0.3885,1
+f262_shared/coconut/train-00002-of-00007_3979.jpg,coconut,0.0016,13.5153,0
+f262_shared/coconut/train-00002-of-00007_3644.jpg,coconut,0.4335,0.0824,1
+f262_shared/coconut/train-00002-of-00007_3762.jpg,coconut,0.4506,0.0581,1
+f262_shared/coconut/train-00002-of-00007_3335.jpg,coconut,0.1805,0.7377,0
+f262_shared/coconut/train-00002-of-00007_3744.jpg,coconut,0.444,0.055,1
+f262_shared/coconut/train-00002-of-00007_3640.jpg,coconut,0.0795,3.497,0
+f262_shared/date/train-00006-of-00007_2852.jpg,date,0.0026,22.6752,0
+f262_shared/date/train-00006-of-00007_2884.jpg,date,0.4518,1.1554,0
+f262_shared/date/train-00006-of-00007_2447.jpg,date,0.1203,0.2716,1
+f262_shared/date/train-00006-of-00007_2276.jpg,date,0.199,0.1953,1
+f262_shared/date/train-00006-of-00007_2160.jpg,date,0.5394,0.161,1
+f262_shared/date/train-00006-of-00007_2545.jpg,date,0.3411,0.5647,0
+f262_shared/date/train-00006-of-00007_2627.jpg,date,0.2956,0.0658,1
+f262_shared/date/train-00006-of-00007_2283.jpg,date,0.2619,0.072,1
+f262_shared/date/train-00006-of-00007_2251.jpg,date,0.6947,0.4437,1
+f262_shared/date/train-00006-of-00007_2335.jpg,date,0.0825,0.2432,1
+f262_shared/date/train-00006-of-00007_2996.jpg,date,0.2922,0.1553,1
+f262_shared/date/train-00006-of-00007_2158.jpg,date,0.5055,0.1094,1
+f262_shared/date/train-00006-of-00007_2557.jpg,date,0.7246,0.1046,1
+f262_shared/date/train-00006-of-00007_2795.jpg,date,0.4092,0.3858,1
+f262_shared/date/train-00006-of-00007_2141.jpg,date,0.2274,0.0701,1
+f262_shared/date/train-00006-of-00007_2307.jpg,date,0.3305,0.3692,1
+f262_shared/date/train-00006-of-00007_2572.jpg,date,0.14,0.1239,1
+f262_shared/date/train-00006-of-00007_2461.jpg,date,0.1606,1.5515,0
+f262_shared/date/train-00006-of-00007_2634.jpg,date,0.3544,0.0554,1
+f262_shared/date/train-00006-of-00007_2402.jpg,date,0.0074,1.4814,0
+f262_shared/date/train-00006-of-00007_2401.jpg,date,0.0023,8.825,0
+f262_shared/date/train-00006-of-00007_2036.jpg,date,0.2745,1.1568,0
+f262_shared/date/train-00006-of-00007_2548.jpg,date,0.0104,6.7939,0
+f262_shared/date/train-00006-of-00007_2738.jpg,date,0.2216,0.7303,0
+f262_shared/date/train-00006-of-00007_2333.jpg,date,0.3437,0.1711,1
+f262_shared/date/train-00006-of-00007_2683.jpg,date,0.3779,0.0999,1
+f262_shared/date/train-00006-of-00007_2407.jpg,date,0.2497,0.0743,1
+f262_shared/date/train-00006-of-00007_2339.jpg,date,0.4191,0.1179,1
+f262_shared/date/train-00006-of-00007_2109.jpg,date,0.2037,0.5277,0
+f262_shared/date/train-00006-of-00007_2688.jpg,date,0.0096,17.3347,0
+f262_shared/date/train-00006-of-00007_2788.jpg,date,0.414,0.1882,1
+f262_shared/date/train-00006-of-00007_2943.jpg,date,0.4263,0.1552,1
+f262_shared/date/train-00006-of-00007_2501.jpg,date,0.2228,0.1574,1
+f262_shared/date/train-00006-of-00007_2922.jpg,date,0.6367,0.1162,1
+f262_shared/date/train-00006-of-00007_2857.jpg,date,0.2055,0.0774,1
+f262_shared/date/train-00006-of-00007_2969.jpg,date,0.3892,0.0545,1
+f262_shared/date/train-00006-of-00007_2678.jpg,date,0.1978,0.1581,1
+f262_shared/date/train-00006-of-00007_2784.jpg,date,0.0027,33.2409,0
+f262_shared/date/train-00006-of-00007_2522.jpg,date,0.3763,0.2424,1
+f262_shared/date/train-00006-of-00007_2220.jpg,date,0.3616,0.1794,1
+f262_shared/dragonfruit/train-00005-of-00007_5257.jpg,dragonfruit,0.5309,0.0607,1
+f262_shared/dragonfruit/train-00005-of-00007_5118.jpg,dragonfruit,0.166,0.1471,1
+f262_shared/dragonfruit/train-00005-of-00007_5079.jpg,dragonfruit,0.0036,21.6406,0
+f262_shared/dragonfruit/train-00005-of-00007_4511.jpg,dragonfruit,0.6053,0.3398,1
+f262_shared/dragonfruit/train-00005-of-00007_5210.jpg,dragonfruit,0.1647,0.0786,1
+f262_shared/dragonfruit/train-00005-of-00007_4742.jpg,dragonfruit,0.0686,6.8818,0
+f262_shared/dragonfruit/train-00005-of-00007_4413.jpg,dragonfruit,0.3169,0.2173,1
+f262_shared/dragonfruit/train-00005-of-00007_4944.jpg,dragonfruit,0.5967,0.0612,1
+f262_shared/dragonfruit/train-00005-of-00007_4905.jpg,dragonfruit,0.2561,0.5549,0
+f262_shared/dragonfruit/train-00005-of-00007_4658.jpg,dragonfruit,0.4993,0.0949,1
+f262_shared/dragonfruit/train-00005-of-00007_5085.jpg,dragonfruit,0.4005,0.1251,1
+f262_shared/dragonfruit/train-00005-of-00007_5242.jpg,dragonfruit,0.376,0.627,0
+f262_shared/dragonfruit/train-00005-of-00007_5365.jpg,dragonfruit,0.5556,0.2459,1
+f262_shared/dragonfruit/train-00005-of-00007_5378.jpg,dragonfruit,0.0555,3.3147,0
+f262_shared/dragonfruit/train-00005-of-00007_5090.jpg,dragonfruit,0.0205,3.2457,0
+f262_shared/dragonfruit/train-00005-of-00007_4415.jpg,dragonfruit,0.0361,0.2064,1
+f262_shared/dragonfruit/train-00005-of-00007_4465.jpg,dragonfruit,0.2466,0.1797,1
+f262_shared/dragonfruit/train-00005-of-00007_4834.jpg,dragonfruit,0.1735,0.2502,1
+f262_shared/dragonfruit/train-00005-of-00007_4635.jpg,dragonfruit,0.5587,0.061,1
+f262_shared/dragonfruit/train-00005-of-00007_4949.jpg,dragonfruit,0.008,0.4473,0
+f262_shared/dragonfruit/train-00005-of-00007_5075.jpg,dragonfruit,0.7056,0.169,1
+f262_shared/dragonfruit/train-00005-of-00007_4428.jpg,dragonfruit,0.1767,1.4373,0
+f262_shared/dragonfruit/train-00005-of-00007_4812.jpg,dragonfruit,0.5031,0.1343,1
+f262_shared/dragonfruit/train-00005-of-00007_5327.jpg,dragonfruit,0.0855,0.6942,0
+f262_shared/dragonfruit/train-00005-of-00007_4961.jpg,dragonfruit,0.6003,0.3323,1
+f262_shared/dragonfruit/train-00005-of-00007_5154.jpg,dragonfruit,0.4661,0.0635,1
+f262_shared/dragonfruit/train-00005-of-00007_4557.jpg,dragonfruit,0.024,1.7212,0
+f262_shared/dragonfruit/train-00005-of-00007_4768.jpg,dragonfruit,0.4392,0.129,1
+f262_shared/dragonfruit/train-00005-of-00007_4414.jpg,dragonfruit,0.0074,1.178,0
+f262_shared/dragonfruit/train-00005-of-00007_4584.jpg,dragonfruit,0.0271,6.9953,0
+f262_shared/dragonfruit/train-00005-of-00007_4710.jpg,dragonfruit,0.0039,14.7208,0
+f262_shared/dragonfruit/train-00005-of-00007_5078.jpg,dragonfruit,0.4992,0.0764,1
+f262_shared/dragonfruit/train-00005-of-00007_4833.jpg,dragonfruit,0.0957,0.1574,1
+f262_shared/dragonfruit/train-00005-of-00007_5343.jpg,dragonfruit,0.6012,0.2487,1
+f262_shared/dragonfruit/train-00005-of-00007_4806.jpg,dragonfruit,0.2467,0.9036,0
+f262_shared/dragonfruit/train-00005-of-00007_4739.jpg,dragonfruit,0.2649,0.3275,1
+f262_shared/dragonfruit/train-00005-of-00007_5042.jpg,dragonfruit,0.0461,4.9099,0
+f262_shared/dragonfruit/train-00005-of-00007_4569.jpg,dragonfruit,0.4885,0.2495,1
+f262_shared/dragonfruit/train-00005-of-00007_5246.jpg,dragonfruit,0.4858,0.0923,1
+f262_shared/dragonfruit/train-00005-of-00007_4666.jpg,dragonfruit,0.52,0.0882,1
+f262_shared/eggplant/train-00002-of-00007_8578.jpg,eggplant,0.2924,0.2298,1
+f262_shared/eggplant/train-00002-of-00007_8498.jpg,eggplant,0.3086,0.1466,1
+f262_shared/eggplant/train-00002-of-00007_8754.jpg,eggplant,0.1934,0.0899,1
+f262_shared/eggplant/train-00002-of-00007_9425.jpg,eggplant,0.2257,0.0788,1
+f262_shared/eggplant/train-00002-of-00007_8903.jpg,eggplant,0.4503,0.044,1
+f262_shared/eggplant/train-00002-of-00007_8517.jpg,eggplant,0.1336,0.7295,0
+f262_shared/eggplant/train-00002-of-00007_8678.jpg,eggplant,0.162,0.4886,1
+f262_shared/eggplant/train-00002-of-00007_9027.jpg,eggplant,0.4507,0.1342,1
+f262_shared/eggplant/train-00002-of-00007_9218.jpg,eggplant,0.1369,0.1168,1
+f262_shared/eggplant/train-00002-of-00007_8994.jpg,eggplant,0.0324,0.7045,0
+f262_shared/eggplant/train-00002-of-00007_8716.jpg,eggplant,0.4957,0.0628,1
+f262_shared/eggplant/train-00002-of-00007_9430.jpg,eggplant,0.0836,0.1531,1
+f262_shared/eggplant/train-00002-of-00007_9400.jpg,eggplant,0.2425,0.1478,1
+f262_shared/eggplant/train-00002-of-00007_8945.jpg,eggplant,0.3058,0.373,1
+f262_shared/eggplant/train-00002-of-00007_9140.jpg,eggplant,0.4376,0.093,1
+f262_shared/eggplant/train-00002-of-00007_9147.jpg,eggplant,0.3071,0.1678,1
+f262_shared/eggplant/train-00002-of-00007_8832.jpg,eggplant,0.0392,0.2797,1
+f262_shared/eggplant/train-00002-of-00007_8833.jpg,eggplant,0.4821,0.7557,0
+f262_shared/eggplant/train-00002-of-00007_8837.jpg,eggplant,0.0386,0.2029,1
+f262_shared/eggplant/train-00002-of-00007_8803.jpg,eggplant,0.029,0.2376,1
+f262_shared/eggplant/train-00002-of-00007_9093.jpg,eggplant,0.0131,9.3446,0
+f262_shared/eggplant/train-00002-of-00007_8953.jpg,eggplant,0.0702,1.0152,0
+f262_shared/eggplant/train-00002-of-00007_8741.jpg,eggplant,0.3606,0.7786,0
+f262_shared/eggplant/train-00002-of-00007_8964.jpg,eggplant,0.0403,5.2414,0
+f262_shared/eggplant/train-00002-of-00007_9368.jpg,eggplant,0.3111,0.2621,1
+f262_shared/eggplant/train-00002-of-00007_8815.jpg,eggplant,0.043,1.1438,0
+f262_shared/eggplant/train-00002-of-00007_9316.jpg,eggplant,0.2583,0.1333,1
+f262_shared/eggplant/train-00002-of-00007_8734.jpg,eggplant,0.3342,0.599,0
+f262_shared/eggplant/train-00002-of-00007_8507.jpg,eggplant,0.1837,0.289,1
+f262_shared/eggplant/train-00002-of-00007_9126.jpg,eggplant,0.3171,0.0632,1
+f262_shared/eggplant/train-00002-of-00007_8619.jpg,eggplant,0.0343,4.9379,0
+f262_shared/eggplant/train-00002-of-00007_8493.jpg,eggplant,0.4573,0.2179,1
+f262_shared/eggplant/train-00002-of-00007_8954.jpg,eggplant,0.4688,0.076,1
+f262_shared/eggplant/train-00002-of-00007_9293.jpg,eggplant,0.3579,0.4383,1
+f262_shared/eggplant/train-00002-of-00007_8853.jpg,eggplant,0.4523,0.0789,1
+f262_shared/eggplant/train-00002-of-00007_8736.jpg,eggplant,0.1019,2.4857,0
+f262_shared/eggplant/train-00002-of-00007_9315.jpg,eggplant,0.255,0.1115,1
+f262_shared/eggplant/train-00002-of-00007_9243.jpg,eggplant,0.339,0.0464,1
+f262_shared/eggplant/train-00002-of-00007_8941.jpg,eggplant,0.4597,0.4852,1
+f262_shared/eggplant/train-00002-of-00007_8692.jpg,eggplant,0.1487,0.2513,1
+f262_shared/fig/train-00000-of-00007_24545.jpg,fig,0.4364,0.0426,1
+f262_shared/fig/train-00000-of-00007_24434.jpg,fig,0.3794,0.187,1
+f262_shared/fig/train-00000-of-00007_24709.jpg,fig,0.1434,0.7286,0
+f262_shared/fig/train-00000-of-00007_25028.jpg,fig,0.4929,0.0377,1
+f262_shared/fig/train-00000-of-00007_24915.jpg,fig,0.2247,0.1118,1
+f262_shared/fig/train-00000-of-00007_24580.jpg,fig,0.474,0.0432,1
+f262_shared/fig/train-00000-of-00007_24478.jpg,fig,0.3372,0.3019,1
+f262_shared/fig/train-00000-of-00007_24372.jpg,fig,0.2256,0.0922,1
+f262_shared/fig/train-00000-of-00007_24774.jpg,fig,0.5286,0.1505,1
+f262_shared/fig/train-00000-of-00007_24208.jpg,fig,0.2281,0.0614,1
+f262_shared/fig/train-00000-of-00007_25003.jpg,fig,0.5132,0.1757,1
+f262_shared/fig/train-00000-of-00007_24602.jpg,fig,0.0599,0.2365,1
+f262_shared/fig/train-00000-of-00007_25047.jpg,fig,0.1693,0.0831,1
+f262_shared/fig/train-00000-of-00007_24222.jpg,fig,0.0907,0.1067,1
+f262_shared/fig/train-00000-of-00007_24911.jpg,fig,0.1014,0.6296,0
+f262_shared/fig/train-00000-of-00007_24908.jpg,fig,0.076,0.1384,1
+f262_shared/fig/train-00000-of-00007_24846.jpg,fig,0.2965,0.0818,1
+f262_shared/fig/train-00000-of-00007_24858.jpg,fig,0.2084,0.1003,1
+f262_shared/fig/train-00000-of-00007_24703.jpg,fig,0.1773,0.1351,1
+f262_shared/fig/train-00000-of-00007_24874.jpg,fig,0.0445,0.1019,1
+f262_shared/fig/train-00000-of-00007_24730.jpg,fig,0.2206,0.0912,1
+f262_shared/fig/train-00000-of-00007_24957.jpg,fig,0.4146,0.1228,1
+f262_shared/fig/train-00000-of-00007_25043.jpg,fig,0.3646,0.1084,1
+f262_shared/fig/train-00000-of-00007_24472.jpg,fig,0.3729,0.0609,1
+f262_shared/fig/train-00000-of-00007_25159.jpg,fig,0.2731,1.4484,0
+f262_shared/fig/train-00000-of-00007_24677.jpg,fig,0.2424,0.0724,1
+f262_shared/fig/train-00000-of-00007_24812.jpg,fig,0.1197,1.9936,0
+f262_shared/fig/train-00000-of-00007_24242.jpg,fig,0.2411,0.0673,1
+f262_shared/fig/train-00000-of-00007_25037.jpg,fig,0.287,0.061,1
+f262_shared/fig/train-00000-of-00007_25148.jpg,fig,0.4383,0.0421,1
+f262_shared/fig/train-00000-of-00007_24720.jpg,fig,0.2361,0.1008,1
+f262_shared/fig/train-00000-of-00007_24793.jpg,fig,0.1416,0.2532,1
+f262_shared/fig/train-00000-of-00007_24495.jpg,fig,0.3329,0.5441,0
+f262_shared/fig/train-00000-of-00007_24682.jpg,fig,0.4363,0.0798,1
+f262_shared/fig/train-00000-of-00007_24490.jpg,fig,0.4272,0.1035,1
+f262_shared/fig/train-00000-of-00007_24513.jpg,fig,0.1322,0.0832,1
+f262_shared/fig/train-00000-of-00007_24537.jpg,fig,0.0824,0.1042,1
+f262_shared/fig/train-00000-of-00007_24342.jpg,fig,0.2727,0.0945,1
+f262_shared/fig/train-00000-of-00007_24231.jpg,fig,0.1728,1.1072,0
+f262_shared/fig/train-00000-of-00007_24757.jpg,fig,0.4461,0.0623,1
+f262_shared/gooseberry/train-00005-of-00007_2705.jpg,gooseberry,0.414,0.4443,1
+f262_shared/gooseberry/train-00005-of-00007_2890.jpg,gooseberry,0.0169,3.8823,0
+f262_shared/gooseberry/train-00005-of-00007_3125.jpg,gooseberry,0.2062,1.025,0
+f262_shared/gooseberry/train-00005-of-00007_2543.jpg,gooseberry,0.078,0.525,0
+f262_shared/gooseberry/train-00005-of-00007_2794.jpg,gooseberry,0.0002,134.3947,0
+f262_shared/gooseberry/train-00005-of-00007_2389.jpg,gooseberry,0.155,0.169,1
+f262_shared/gooseberry/train-00005-of-00007_3295.jpg,gooseberry,0.008,0.4577,0
+f262_shared/gooseberry/train-00005-of-00007_2850.jpg,gooseberry,0.0008,18.6512,0
+f262_shared/gooseberry/train-00005-of-00007_2784.jpg,gooseberry,0.4534,0.086,1
+f262_shared/gooseberry/train-00005-of-00007_3229.jpg,gooseberry,0.0093,14.5418,0
+f262_shared/gooseberry/train-00005-of-00007_3370.jpg,gooseberry,0.1047,1.3078,0
+f262_shared/gooseberry/train-00005-of-00007_2587.jpg,gooseberry,0.108,0.2365,1
+f262_shared/gooseberry/train-00005-of-00007_2788.jpg,gooseberry,0.04,0.2884,1
+f262_shared/gooseberry/train-00005-of-00007_2921.jpg,gooseberry,0.0217,1.6005,0
+f262_shared/gooseberry/train-00005-of-00007_3340.jpg,gooseberry,0.1468,3.1654,0
+f262_shared/gooseberry/train-00005-of-00007_2609.jpg,gooseberry,0.0254,0.2832,1
+f262_shared/gooseberry/train-00005-of-00007_3019.jpg,gooseberry,0.0125,0.2715,0
+f262_shared/gooseberry/train-00005-of-00007_3089.jpg,gooseberry,0.0779,4.3661,0
+f262_shared/gooseberry/train-00005-of-00007_3143.jpg,gooseberry,0.0522,0.1284,1
+f262_shared/gooseberry/train-00005-of-00007_2736.jpg,gooseberry,0.0421,2.2137,0
+f262_shared/gooseberry/train-00005-of-00007_2642.jpg,gooseberry,0.1512,0.1056,1
+f262_shared/gooseberry/train-00005-of-00007_2650.jpg,gooseberry,0.0976,1.0271,0
+f262_shared/gooseberry/train-00005-of-00007_2622.jpg,gooseberry,0.0961,0.1037,1
+f262_shared/gooseberry/train-00005-of-00007_2598.jpg,gooseberry,0.4237,0.5874,0
+f262_shared/gooseberry/train-00005-of-00007_2454.jpg,gooseberry,0.0824,0.1786,1
+f262_shared/gooseberry/train-00005-of-00007_2398.jpg,gooseberry,0.0068,20.0848,0
+f262_shared/gooseberry/train-00005-of-00007_2934.jpg,gooseberry,0.0031,12.9484,0
+f262_shared/gooseberry/train-00005-of-00007_2976.jpg,gooseberry,0.1571,0.5271,0
+f262_shared/gooseberry/train-00005-of-00007_2721.jpg,gooseberry,0.0699,1.0873,0
+f262_shared/gooseberry/train-00005-of-00007_2615.jpg,gooseberry,0.0011,56.9321,0
+f262_shared/gooseberry/train-00005-of-00007_2909.jpg,gooseberry,0.2457,0.0658,1
+f262_shared/gooseberry/train-00005-of-00007_3078.jpg,gooseberry,0.5426,0.0285,1
+f262_shared/gooseberry/train-00005-of-00007_2591.jpg,gooseberry,0.2167,0.6022,0
+f262_shared/gooseberry/train-00005-of-00007_3283.jpg,gooseberry,0.247,0.1324,1
+f262_shared/gooseberry/train-00005-of-00007_2695.jpg,gooseberry,0.0779,1.1367,0
+f262_shared/gooseberry/train-00005-of-00007_2733.jpg,gooseberry,0.3005,0.6696,0
+f262_shared/gooseberry/train-00005-of-00007_2439.jpg,gooseberry,0.3033,0.3298,1
+f262_shared/gooseberry/train-00005-of-00007_2732.jpg,gooseberry,0.001,49.1443,0
+f262_shared/gooseberry/train-00005-of-00007_2652.jpg,gooseberry,0.0198,9.9374,0
+f262_shared/gooseberry/train-00005-of-00007_3193.jpg,gooseberry,0.1955,0.1227,1
+f262_shared/grape/train-00006-of-00007_14650.jpg,grape,0.4912,0.0597,1
+f262_shared/grape/train-00006-of-00007_13705.jpg,grape,0.6123,0.4522,1
+f262_shared/grape/train-00006-of-00007_14249.jpg,grape,0.4358,0.0788,1
+f262_shared/grape/train-00006-of-00007_14101.jpg,grape,0.6594,0.0984,1
+f262_shared/grape/train-00006-of-00007_14376.jpg,grape,0.0042,15.0686,0
+f262_shared/grape/train-00006-of-00007_13828.jpg,grape,0.0049,18.5952,0
+f262_shared/grape/train-00006-of-00007_14589.jpg,grape,0.4835,0.0408,1
+f262_shared/grape/train-00006-of-00007_14461.jpg,grape,0.0004,61.9375,0
+f262_shared/grape/train-00006-of-00007_13955.jpg,grape,0.0016,19.125,0
+f262_shared/grape/train-00006-of-00007_14302.jpg,grape,0.0098,2.9299,0
+f262_shared/grape/train-00006-of-00007_13926.jpg,grape,0.0017,3.0746,0
+f262_shared/grape/train-00006-of-00007_13723.jpg,grape,0.1439,0.3182,1
+f262_shared/grape/train-00006-of-00007_14598.jpg,grape,0.4145,0.1016,1
+f262_shared/grape/train-00006-of-00007_13667.jpg,grape,0.3126,0.1343,1
+f262_shared/grape/train-00006-of-00007_13763.jpg,grape,0.046,9.6642,0
+f262_shared/grape/train-00006-of-00007_13831.jpg,grape,0.3221,0.3098,1
+f262_shared/grape/train-00006-of-00007_14357.jpg,grape,0.0031,21.9778,0
+f262_shared/grape/train-00006-of-00007_14166.jpg,grape,0.0721,0.1884,1
+f262_shared/grape/train-00006-of-00007_14306.jpg,grape,0.0332,4.0985,0
+f262_shared/grape/train-00006-of-00007_13702.jpg,grape,0.1233,0.6622,0
+f262_shared/grape/train-00006-of-00007_13975.jpg,grape,0.0015,91.7241,0
+f262_shared/grape/train-00006-of-00007_14684.jpg,grape,0.2215,3.006,0
+f262_shared/grape/train-00006-of-00007_14033.jpg,grape,0.0065,58.4278,0
+f262_shared/grape/train-00006-of-00007_13820.jpg,grape,0.2269,0.6298,0
+f262_shared/grape/train-00006-of-00007_14495.jpg,grape,0.2949,0.1856,1
+f262_shared/grape/train-00006-of-00007_14519.jpg,grape,0.0026,107.4979,0
+f262_shared/grape/train-00006-of-00007_14055.jpg,grape,0.005,42.0602,0
+f262_shared/grape/train-00006-of-00007_13989.jpg,grape,0.4498,0.5603,0
+f262_shared/grape/train-00006-of-00007_14139.jpg,grape,0.004,77.9091,0
+f262_shared/grape/train-00006-of-00007_14109.jpg,grape,0.0527,1.034,0
+f262_shared/grape/train-00006-of-00007_14662.jpg,grape,0.0154,10.252,0
+f262_shared/grape/train-00006-of-00007_14087.jpg,grape,0.0007,108.24,0
+f262_shared/grape/train-00006-of-00007_14396.jpg,grape,0.0371,2.264,0
+f262_shared/grape/train-00006-of-00007_13965.jpg,grape,0.0333,1.1785,0
+f262_shared/grape/train-00006-of-00007_14496.jpg,grape,0.0082,2.128,0
+f262_shared/grape/train-00006-of-00007_14579.jpg,grape,0.0028,37.4352,0
+f262_shared/grape/train-00006-of-00007_14375.jpg,grape,0.3369,0.7291,0
+f262_shared/grape/train-00006-of-00007_14071.jpg,grape,0.0124,4.8263,0
+f262_shared/grape/train-00006-of-00007_14267.jpg,grape,0.0042,60.5138,0
+f262_shared/grape/train-00006-of-00007_14545.jpg,grape,0.0022,2.7937,0
+f262_shared/grapefruit/train-00006-of-00007_30756.jpg,grapefruit,0.1444,0.831,0
+f262_shared/grapefruit/train-00006-of-00007_30769.jpg,grapefruit,0.3172,0.2103,1
+f262_shared/grapefruit/train-00006-of-00007_30356.jpg,grapefruit,0.1912,0.2497,1
+f262_shared/grapefruit/train-00006-of-00007_30409.jpg,grapefruit,0.2346,0.0681,1
+f262_shared/grapefruit/train-00006-of-00007_30278.jpg,grapefruit,0.4964,0.0474,1
+f262_shared/grapefruit/train-00006-of-00007_30693.jpg,grapefruit,0.3527,0.0546,1
+f262_shared/grapefruit/train-00006-of-00007_30712.jpg,grapefruit,0.4377,0.0879,1
+f262_shared/grapefruit/train-00006-of-00007_29989.jpg,grapefruit,0.0042,6.5072,0
+f262_shared/grapefruit/train-00006-of-00007_30537.jpg,grapefruit,0.1103,0.1268,1
+f262_shared/grapefruit/train-00006-of-00007_29980.jpg,grapefruit,0.7022,0.3102,1
+f262_shared/grapefruit/train-00006-of-00007_29898.jpg,grapefruit,0.1381,0.0667,1
+f262_shared/grapefruit/train-00006-of-00007_30552.jpg,grapefruit,0.2013,0.8825,0
+f262_shared/grapefruit/train-00006-of-00007_29862.jpg,grapefruit,0.4058,0.0475,1
+f262_shared/grapefruit/train-00006-of-00007_30138.jpg,grapefruit,0.6058,0.0359,1
+f262_shared/grapefruit/train-00006-of-00007_30518.jpg,grapefruit,0.5909,0.0303,1
+f262_shared/grapefruit/train-00006-of-00007_30468.jpg,grapefruit,0.1938,0.8093,0
+f262_shared/grapefruit/train-00006-of-00007_30420.jpg,grapefruit,0.0857,0.1072,1
+f262_shared/grapefruit/train-00006-of-00007_30476.jpg,grapefruit,0.1103,0.0653,1
+f262_shared/grapefruit/train-00006-of-00007_29944.jpg,grapefruit,0.1599,0.0578,1
+f262_shared/grapefruit/train-00006-of-00007_29896.jpg,grapefruit,0.8255,0.5029,0
+f262_shared/grapefruit/train-00006-of-00007_29958.jpg,grapefruit,0.215,0.0653,1
+f262_shared/grapefruit/train-00006-of-00007_29985.jpg,grapefruit,0.1772,0.0841,1
+f262_shared/grapefruit/train-00006-of-00007_30435.jpg,grapefruit,0.7117,0.0423,1
+f262_shared/grapefruit/train-00006-of-00007_30238.jpg,grapefruit,0.1762,0.5454,0
+f262_shared/grapefruit/train-00006-of-00007_29970.jpg,grapefruit,0.426,0.0678,1
+f262_shared/grapefruit/train-00006-of-00007_30715.jpg,grapefruit,0.1076,0.2218,1
+f262_shared/grapefruit/train-00006-of-00007_30783.jpg,grapefruit,0.667,0.2121,1
+f262_shared/grapefruit/train-00006-of-00007_30797.jpg,grapefruit,0.0605,0.1498,1
+f262_shared/grapefruit/train-00006-of-00007_30233.jpg,grapefruit,0.1415,0.8021,0
+f262_shared/grapefruit/train-00006-of-00007_29816.jpg,grapefruit,0.2011,0.0396,1
+f262_shared/grapefruit/train-00006-of-00007_30341.jpg,grapefruit,0.0804,0.1242,1
+f262_shared/grapefruit/train-00006-of-00007_30786.jpg,grapefruit,0.4525,0.045,1
+f262_shared/grapefruit/train-00006-of-00007_29930.jpg,grapefruit,0.2539,0.0528,1
+f262_shared/grapefruit/train-00006-of-00007_30438.jpg,grapefruit,0.2764,0.5504,0
+f262_shared/grapefruit/train-00006-of-00007_30711.jpg,grapefruit,0.685,0.3567,1
+f262_shared/grapefruit/train-00006-of-00007_30727.jpg,grapefruit,0.3154,0.1651,1
+f262_shared/grapefruit/train-00006-of-00007_30431.jpg,grapefruit,0.0728,1.2668,0
+f262_shared/grapefruit/train-00006-of-00007_30586.jpg,grapefruit,0.2981,0.2056,1
+f262_shared/grapefruit/train-00006-of-00007_30044.jpg,grapefruit,0.1935,0.2008,1
+f262_shared/grenadilla/train-00004-of-00007_21573.jpg,grenadilla,0.0263,4.9439,0
+f262_shared/grenadilla/train-00004-of-00007_22049.jpg,grenadilla,0.3967,0.085,1
+f262_shared/grenadilla/train-00004-of-00007_21653.jpg,grenadilla,0.3812,0.2869,1
+f262_shared/grenadilla/train-00004-of-00007_21681.jpg,grenadilla,0.1548,0.0726,1
+f262_shared/grenadilla/train-00004-of-00007_21306.jpg,grenadilla,0.2899,0.339,1
+f262_shared/grenadilla/train-00004-of-00007_21764.jpg,grenadilla,0.1968,0.1026,1
+f262_shared/grenadilla/train-00004-of-00007_21798.jpg,grenadilla,0.3621,0.0501,1
+f262_shared/grenadilla/train-00004-of-00007_21743.jpg,grenadilla,0.2127,0.0968,1
+f262_shared/grenadilla/train-00004-of-00007_22210.jpg,grenadilla,0.4276,0.4476,1
+f262_shared/grenadilla/train-00004-of-00007_21557.jpg,grenadilla,0.0385,1.0913,0
+f262_shared/grenadilla/train-00004-of-00007_22166.jpg,grenadilla,0.2737,0.9339,0
+f262_shared/grenadilla/train-00004-of-00007_21642.jpg,grenadilla,0.3474,0.0636,1
+f262_shared/grenadilla/train-00004-of-00007_21774.jpg,grenadilla,0.4707,0.2271,1
+f262_shared/grenadilla/train-00004-of-00007_22307.jpg,grenadilla,0.6679,0.0424,1
+f262_shared/grenadilla/train-00004-of-00007_21427.jpg,grenadilla,0.5515,0.0906,1
+f262_shared/grenadilla/train-00004-of-00007_21405.jpg,grenadilla,0.251,0.0873,1
+f262_shared/grenadilla/train-00004-of-00007_22119.jpg,grenadilla,0.4533,0.0632,1
+f262_shared/grenadilla/train-00004-of-00007_21438.jpg,grenadilla,0.1594,0.0831,1
+f262_shared/grenadilla/train-00004-of-00007_21838.jpg,grenadilla,0.1491,0.4599,1
+f262_shared/grenadilla/train-00004-of-00007_21509.jpg,grenadilla,0.0967,4.5155,0
+f262_shared/grenadilla/train-00004-of-00007_22287.jpg,grenadilla,0.0478,0.9654,0
+f262_shared/grenadilla/train-00004-of-00007_21647.jpg,grenadilla,0.3578,0.053,1
+f262_shared/grenadilla/train-00004-of-00007_21740.jpg,grenadilla,0.4767,0.0614,1
+f262_shared/grenadilla/train-00004-of-00007_21665.jpg,grenadilla,0.4119,0.1947,1
+f262_shared/grenadilla/train-00004-of-00007_21889.jpg,grenadilla,0.1507,0.1339,1
+f262_shared/grenadilla/train-00004-of-00007_21922.jpg,grenadilla,0.4733,0.1015,1
+f262_shared/grenadilla/train-00004-of-00007_21869.jpg,grenadilla,0.054,0.6057,0
+f262_shared/grenadilla/train-00004-of-00007_21344.jpg,grenadilla,0.1155,0.1051,1
+f262_shared/grenadilla/train-00004-of-00007_22257.jpg,grenadilla,0.274,0.1162,1
+f262_shared/grenadilla/train-00004-of-00007_21999.jpg,grenadilla,0.3606,0.0729,1
+f262_shared/grenadilla/train-00004-of-00007_21964.jpg,grenadilla,0.0044,4.367,0
+f262_shared/grenadilla/train-00004-of-00007_21611.jpg,grenadilla,0.4633,0.0549,1
+f262_shared/grenadilla/train-00004-of-00007_22070.jpg,grenadilla,0.424,0.0375,1
+f262_shared/grenadilla/train-00004-of-00007_21540.jpg,grenadilla,0.6608,0.3572,1
+f262_shared/grenadilla/train-00004-of-00007_22286.jpg,grenadilla,0.1145,0.2134,1
+f262_shared/grenadilla/train-00004-of-00007_21975.jpg,grenadilla,0.6117,0.0298,1
+f262_shared/grenadilla/train-00004-of-00007_21378.jpg,grenadilla,0.3081,0.0906,1
+f262_shared/grenadilla/train-00004-of-00007_21745.jpg,grenadilla,0.2139,0.0991,1
+f262_shared/grenadilla/train-00004-of-00007_21755.jpg,grenadilla,0.3991,0.0537,1
+f262_shared/grenadilla/train-00004-of-00007_21634.jpg,grenadilla,0.2052,0.1009,1
+f262_shared/guava/train-00002-of-00007_11704.jpg,guava,0.3009,0.4183,1
+f262_shared/guava/train-00002-of-00007_12073.jpg,guava,0.3961,0.0587,1
+f262_shared/guava/train-00002-of-00007_12116.jpg,guava,0.2559,0.0927,1
+f262_shared/guava/train-00002-of-00007_11559.jpg,guava,0.3056,0.1133,1
+f262_shared/guava/train-00002-of-00007_11659.jpg,guava,0.2638,0.3637,1
+f262_shared/guava/train-00002-of-00007_11569.jpg,guava,0.5664,0.0539,1
+f262_shared/guava/train-00002-of-00007_11632.jpg,guava,0.3629,0.2244,1
+f262_shared/guava/train-00002-of-00007_12413.jpg,guava,0.3784,0.0935,1
+f262_shared/guava/train-00002-of-00007_11732.jpg,guava,0.1603,0.096,1
+f262_shared/guava/train-00002-of-00007_12288.jpg,guava,0.2294,0.0803,1
+f262_shared/guava/train-00002-of-00007_12423.jpg,guava,0.1541,0.4263,1
+f262_shared/guava/train-00002-of-00007_12472.jpg,guava,0.0003,40.8824,0
+f262_shared/guava/train-00002-of-00007_11522.jpg,guava,0.4314,0.0776,1
+f262_shared/guava/train-00002-of-00007_11810.jpg,guava,0.2287,0.233,1
+f262_shared/guava/train-00002-of-00007_12154.jpg,guava,0.4108,0.477,1
+f262_shared/guava/train-00002-of-00007_11777.jpg,guava,0.1751,0.0885,1
+f262_shared/guava/train-00002-of-00007_11535.jpg,guava,0.5878,0.039,1
+f262_shared/guava/train-00002-of-00007_11717.jpg,guava,0.4151,0.1273,1
+f262_shared/guava/train-00002-of-00007_12300.jpg,guava,0.5934,0.0557,1
+f262_shared/guava/train-00002-of-00007_11689.jpg,guava,0.3525,0.0646,1
+f262_shared/guava/train-00002-of-00007_11838.jpg,guava,0.3679,0.0931,1
+f262_shared/guava/train-00002-of-00007_12030.jpg,guava,0.1896,0.0895,1
+f262_shared/guava/train-00002-of-00007_11517.jpg,guava,0.4562,0.063,1
+f262_shared/guava/train-00002-of-00007_11574.jpg,guava,0.331,0.1472,1
+f262_shared/guava/train-00002-of-00007_11635.jpg,guava,0.1335,0.1509,1
+f262_shared/guava/train-00002-of-00007_11756.jpg,guava,0.358,0.0907,1
+f262_shared/guava/train-00002-of-00007_12182.jpg,guava,0.185,0.1078,1
+f262_shared/guava/train-00002-of-00007_12139.jpg,guava,0.2796,0.0684,1
+f262_shared/guava/train-00002-of-00007_12452.jpg,guava,0.5495,0.1194,1
+f262_shared/guava/train-00002-of-00007_12006.jpg,guava,0.3707,0.0605,1
+f262_shared/guava/train-00002-of-00007_12159.jpg,guava,0.6353,0.9924,0
+f262_shared/guava/train-00002-of-00007_12444.jpg,guava,0.5014,0.1652,1
+f262_shared/guava/train-00002-of-00007_12007.jpg,guava,0.6133,0.066,1
+f262_shared/guava/train-00002-of-00007_12318.jpg,guava,0.4706,0.0718,1
+f262_shared/guava/train-00002-of-00007_12002.jpg,guava,0.106,2.4146,0
+f262_shared/guava/train-00002-of-00007_12147.jpg,guava,0.4416,0.3261,1
+f262_shared/guava/train-00002-of-00007_12351.jpg,guava,0.492,0.0483,1
+f262_shared/guava/train-00002-of-00007_12498.jpg,guava,0.5922,0.0419,1
+f262_shared/guava/train-00002-of-00007_12020.jpg,guava,0.2271,0.0795,1
+f262_shared/guava/train-00002-of-00007_11877.jpg,guava,0.2139,0.0765,1
+f262_shared/kiwi/train-00002-of-00007_23423.jpg,kiwi,0.5732,0.0651,1
+f262_shared/kiwi/train-00002-of-00007_23168.jpg,kiwi,0.0911,0.9161,0
+f262_shared/kiwi/train-00002-of-00007_23767.jpg,kiwi,0.4481,0.7063,0
+f262_shared/kiwi/train-00002-of-00007_23096.jpg,kiwi,0.3981,0.0539,1
+f262_shared/kiwi/train-00002-of-00007_23591.jpg,kiwi,0.4726,0.0578,1
+f262_shared/kiwi/train-00002-of-00007_23453.jpg,kiwi,0.3789,0.1104,1
+f262_shared/kiwi/train-00002-of-00007_23592.jpg,kiwi,0.0751,0.2386,1
+f262_shared/kiwi/train-00002-of-00007_23359.jpg,kiwi,0.4651,1.7946,0
+f262_shared/kiwi/train-00002-of-00007_23459.jpg,kiwi,0.6567,0.1812,1
+f262_shared/kiwi/train-00002-of-00007_23513.jpg,kiwi,0.2676,1.7438,0
+f262_shared/kiwi/train-00002-of-00007_23003.jpg,kiwi,0.5508,0.0328,1
+f262_shared/kiwi/train-00002-of-00007_23480.jpg,kiwi,0.5297,0.1334,1
+f262_shared/kiwi/train-00002-of-00007_23951.jpg,kiwi,0.0993,0.9456,0
+f262_shared/kiwi/train-00002-of-00007_23190.jpg,kiwi,0.3464,0.2094,1
+f262_shared/kiwi/train-00002-of-00007_23362.jpg,kiwi,0.3397,0.3051,1
+f262_shared/kiwi/train-00002-of-00007_23721.jpg,kiwi,0.6266,0.3538,1
+f262_shared/kiwi/train-00002-of-00007_23020.jpg,kiwi,0.4921,0.0584,1
+f262_shared/kiwi/train-00002-of-00007_23447.jpg,kiwi,0.1272,1.6244,0
+f262_shared/kiwi/train-00002-of-00007_23781.jpg,kiwi,0.0055,42.4032,0
+f262_shared/kiwi/train-00002-of-00007_23125.jpg,kiwi,0.0921,0.1906,1
+f262_shared/kiwi/train-00002-of-00007_23271.jpg,kiwi,0.256,0.1794,1
+f262_shared/kiwi/train-00002-of-00007_23211.jpg,kiwi,0.1137,0.0689,1
+f262_shared/kiwi/train-00002-of-00007_23867.jpg,kiwi,0.0732,0.8046,0
+f262_shared/kiwi/train-00002-of-00007_23500.jpg,kiwi,0.3486,0.0598,1
+f262_shared/kiwi/train-00002-of-00007_23284.jpg,kiwi,0.2355,0.1192,1
+f262_shared/kiwi/train-00002-of-00007_23234.jpg,kiwi,0.2103,2.1857,0
+f262_shared/kiwi/train-00002-of-00007_23766.jpg,kiwi,0.3576,0.0519,1
+f262_shared/kiwi/train-00002-of-00007_23420.jpg,kiwi,0.3323,0.2486,1
+f262_shared/kiwi/train-00002-of-00007_23870.jpg,kiwi,0.4487,0.4187,1
+f262_shared/kiwi/train-00002-of-00007_23728.jpg,kiwi,0.0071,2.6604,0
+f262_shared/kiwi/train-00002-of-00007_23574.jpg,kiwi,0.4333,0.656,0
+f262_shared/kiwi/train-00002-of-00007_23015.jpg,kiwi,0.3042,0.0844,1
+f262_shared/kiwi/train-00002-of-00007_23322.jpg,kiwi,0.1552,2.359,0
+f262_shared/kiwi/train-00002-of-00007_23600.jpg,kiwi,0.3732,0.2478,1
+f262_shared/kiwi/train-00002-of-00007_23874.jpg,kiwi,0.7074,0.0471,1
+f262_shared/kiwi/train-00002-of-00007_23152.jpg,kiwi,0.4938,0.0652,1
+f262_shared/kiwi/train-00002-of-00007_23958.jpg,kiwi,0.344,0.1782,1
+f262_shared/kiwi/train-00002-of-00007_23104.jpg,kiwi,0.8187,0.3025,1
+f262_shared/kiwi/train-00002-of-00007_23556.jpg,kiwi,0.0057,14.3636,0
+f262_shared/kiwi/train-00002-of-00007_23338.jpg,kiwi,0.3175,0.0368,1
+f262_shared/kumquat/train-00006-of-00007_23892.jpg,kumquat,0.5621,0.0788,1
+f262_shared/kumquat/train-00006-of-00007_23595.jpg,kumquat,0.132,1.2873,0
+f262_shared/kumquat/train-00006-of-00007_23808.jpg,kumquat,0.1913,0.1112,1
+f262_shared/kumquat/train-00006-of-00007_24370.jpg,kumquat,0.0027,58.8759,0
+f262_shared/kumquat/train-00006-of-00007_24280.jpg,kumquat,0.4413,0.1574,1
+f262_shared/kumquat/train-00006-of-00007_23678.jpg,kumquat,0.127,0.9662,0
+f262_shared/kumquat/train-00006-of-00007_23666.jpg,kumquat,0.568,0.5759,0
+f262_shared/kumquat/train-00006-of-00007_24302.jpg,kumquat,0.0061,0.7891,0
+f262_shared/kumquat/train-00006-of-00007_24269.jpg,kumquat,0.4126,0.125,1
+f262_shared/kumquat/train-00006-of-00007_23463.jpg,kumquat,0.0753,0.2022,1
+f262_shared/kumquat/train-00006-of-00007_23938.jpg,kumquat,0.0466,0.1444,1
+f262_shared/kumquat/train-00006-of-00007_23856.jpg,kumquat,0.5081,0.3527,1
+f262_shared/kumquat/train-00006-of-00007_23544.jpg,kumquat,0.0007,3.0714,0
+f262_shared/kumquat/train-00006-of-00007_23974.jpg,kumquat,0.0371,0.1557,1
+f262_shared/kumquat/train-00006-of-00007_23807.jpg,kumquat,0.1171,0.149,1
+f262_shared/kumquat/train-00006-of-00007_23981.jpg,kumquat,0.0152,0.6817,0
+f262_shared/kumquat/train-00006-of-00007_24220.jpg,kumquat,0.1377,0.3474,1
+f262_shared/kumquat/train-00006-of-00007_23617.jpg,kumquat,0.5401,0.1001,1
+f262_shared/kumquat/train-00006-of-00007_23963.jpg,kumquat,0.0573,0.562,0
+f262_shared/kumquat/train-00006-of-00007_23803.jpg,kumquat,0.3819,0.0593,1
+f262_shared/kumquat/train-00006-of-00007_23516.jpg,kumquat,0.0323,15.1809,0
+f262_shared/kumquat/train-00006-of-00007_23893.jpg,kumquat,0.3616,0.1736,1
+f262_shared/kumquat/train-00006-of-00007_23691.jpg,kumquat,0.3692,0.0423,1
+f262_shared/kumquat/train-00006-of-00007_24359.jpg,kumquat,0.3844,0.1408,1
+f262_shared/kumquat/train-00006-of-00007_23515.jpg,kumquat,0.2677,0.3534,1
+f262_shared/kumquat/train-00006-of-00007_24178.jpg,kumquat,0.3762,0.0741,1
+f262_shared/kumquat/train-00006-of-00007_24401.jpg,kumquat,0.1288,0.9115,0
+f262_shared/kumquat/train-00006-of-00007_23514.jpg,kumquat,0.4856,1.0968,0
+f262_shared/kumquat/train-00006-of-00007_23845.jpg,kumquat,0.2194,0.0724,1
+f262_shared/kumquat/train-00006-of-00007_24429.jpg,kumquat,0.2872,0.0889,1
+f262_shared/kumquat/train-00006-of-00007_23538.jpg,kumquat,0.0433,0.1826,1
+f262_shared/kumquat/train-00006-of-00007_24036.jpg,kumquat,0.1367,0.586,0
+f262_shared/kumquat/train-00006-of-00007_23630.jpg,kumquat,0.3189,0.2947,1
+f262_shared/kumquat/train-00006-of-00007_23806.jpg,kumquat,0.0153,1.0186,0
+f262_shared/kumquat/train-00006-of-00007_23572.jpg,kumquat,0.3397,0.095,1
+f262_shared/kumquat/train-00006-of-00007_24008.jpg,kumquat,0.0676,0.8764,0
+f262_shared/kumquat/train-00006-of-00007_23874.jpg,kumquat,0.0019,3.7778,0
+f262_shared/kumquat/train-00006-of-00007_23469.jpg,kumquat,0.019,3.6885,0
+f262_shared/kumquat/train-00006-of-00007_24026.jpg,kumquat,0.1958,0.0989,1
+f262_shared/kumquat/train-00006-of-00007_23528.jpg,kumquat,0.42,0.7864,0
+f262_shared/lemon/train-00004-of-00007_30885.jpg,lemon,0.4362,0.6629,0
+f262_shared/lemon/train-00004-of-00007_31374.jpg,lemon,0.0155,0.8103,0
+f262_shared/lemon/train-00004-of-00007_30665.jpg,lemon,0.4559,0.538,0
+f262_shared/lemon/train-00004-of-00007_30481.jpg,lemon,0.1244,0.3032,1
+f262_shared/lemon/train-00004-of-00007_31331.jpg,lemon,0.0141,0.3281,0
+f262_shared/lemon/train-00004-of-00007_31137.jpg,lemon,0.1374,0.2298,1
+f262_shared/lemon/train-00004-of-00007_31165.jpg,lemon,0.246,0.0692,1
+f262_shared/lemon/train-00004-of-00007_30957.jpg,lemon,0.1823,0.7615,0
+f262_shared/lemon/train-00004-of-00007_30578.jpg,lemon,0.0355,2.2508,0
+f262_shared/lemon/train-00004-of-00007_30959.jpg,lemon,0.2986,0.0792,1
+f262_shared/lemon/train-00004-of-00007_31065.jpg,lemon,0.412,0.8761,0
+f262_shared/lemon/train-00004-of-00007_30925.jpg,lemon,0.0246,0.845,0
+f262_shared/lemon/train-00004-of-00007_31004.jpg,lemon,0.0961,1.786,0
+f262_shared/lemon/train-00004-of-00007_30949.jpg,lemon,0.0243,0.6272,0
+f262_shared/lemon/train-00004-of-00007_30644.jpg,lemon,0.2192,0.4708,1
+f262_shared/lemon/train-00004-of-00007_30905.jpg,lemon,0.2915,0.0784,1
+f262_shared/lemon/train-00004-of-00007_31262.jpg,lemon,0.4065,0.3232,1
+f262_shared/lemon/train-00004-of-00007_30465.jpg,lemon,0.1404,0.0653,1
+f262_shared/lemon/train-00004-of-00007_30951.jpg,lemon,0.0727,1.3433,0
+f262_shared/lemon/train-00004-of-00007_30768.jpg,lemon,0.4342,0.0574,1
+f262_shared/lemon/train-00004-of-00007_30636.jpg,lemon,0.0168,6.4061,0
+f262_shared/lemon/train-00004-of-00007_30947.jpg,lemon,0.518,0.2049,1
+f262_shared/lemon/train-00004-of-00007_30810.jpg,lemon,0.1168,1.1362,0
+f262_shared/lemon/train-00004-of-00007_30878.jpg,lemon,0.0635,2.5259,0
+f262_shared/lemon/train-00004-of-00007_30492.jpg,lemon,0.188,0.4018,1
+f262_shared/lemon/train-00004-of-00007_30441.jpg,lemon,0.0223,0.8481,0
+f262_shared/lemon/train-00004-of-00007_30428.jpg,lemon,0.0705,0.2142,1
+f262_shared/lemon/train-00004-of-00007_30824.jpg,lemon,0.0077,4.5501,0
+f262_shared/lemon/train-00004-of-00007_30801.jpg,lemon,0.0342,0.1293,1
+f262_shared/lemon/train-00004-of-00007_30973.jpg,lemon,0.1449,1.3511,0
+f262_shared/lemon/train-00004-of-00007_30494.jpg,lemon,0.0848,1.6207,0
+f262_shared/lemon/train-00004-of-00007_30851.jpg,lemon,0.4627,0.0447,1
+f262_shared/lemon/train-00004-of-00007_31104.jpg,lemon,0.2914,0.0705,1
+f262_shared/lemon/train-00004-of-00007_31051.jpg,lemon,0.0061,0.4207,0
+f262_shared/lemon/train-00004-of-00007_30593.jpg,lemon,0.245,0.0485,1
+f262_shared/lemon/train-00004-of-00007_30585.jpg,lemon,0.141,0.0823,1
+f262_shared/lemon/train-00004-of-00007_30577.jpg,lemon,0.0279,0.5063,0
+f262_shared/lemon/train-00004-of-00007_30977.jpg,lemon,0.4113,0.1211,1
+f262_shared/lemon/train-00004-of-00007_30612.jpg,lemon,0.067,0.4746,1
+f262_shared/lime/train-00001-of-00007_5783.jpg,lime,0.1792,0.0896,1
+f262_shared/lime/train-00001-of-00007_6022.jpg,lime,0.3692,0.0751,1
+f262_shared/lime/train-00001-of-00007_5594.jpg,lime,0.0028,9.951,0
+f262_shared/lime/train-00001-of-00007_5663.jpg,lime,0.0707,0.1341,1
+f262_shared/lime/train-00001-of-00007_5543.jpg,lime,0.5754,0.0366,1
+f262_shared/lime/train-00001-of-00007_6243.jpg,lime,0.1693,0.1349,1
+f262_shared/lime/train-00001-of-00007_5914.jpg,lime,0.302,0.1746,1
+f262_shared/lime/train-00001-of-00007_5921.jpg,lime,0.2693,0.2123,1
+f262_shared/lime/train-00001-of-00007_5420.jpg,lime,0.0974,1.869,0
+f262_shared/lime/train-00001-of-00007_5740.jpg,lime,0.2293,0.1748,1
+f262_shared/lime/train-00001-of-00007_5339.jpg,lime,0.335,0.1009,1
+f262_shared/lime/train-00001-of-00007_5252.jpg,lime,0.0266,6.6667,0
+f262_shared/lime/train-00001-of-00007_5601.jpg,lime,0.2826,0.0904,1
+f262_shared/lime/train-00001-of-00007_5319.jpg,lime,0.1901,0.7734,0
+f262_shared/lime/train-00001-of-00007_6010.jpg,lime,0.2811,0.0553,1
+f262_shared/lime/train-00001-of-00007_6019.jpg,lime,0.3559,0.06,1
+f262_shared/lime/train-00001-of-00007_5378.jpg,lime,0.1179,0.1514,1
+f262_shared/lime/train-00001-of-00007_6241.jpg,lime,0.2303,0.1288,1
+f262_shared/lime/train-00001-of-00007_6207.jpg,lime,0.1792,0.8065,0
+f262_shared/lime/train-00001-of-00007_5846.jpg,lime,0.1984,1.16,0
+f262_shared/lime/train-00001-of-00007_6135.jpg,lime,0.3859,0.1104,1
+f262_shared/lime/train-00001-of-00007_5793.jpg,lime,0.1668,0.0923,1
+f262_shared/lime/train-00001-of-00007_6044.jpg,lime,0.0333,0.174,1
+f262_shared/lime/train-00001-of-00007_5505.jpg,lime,0.3593,0.0656,1
+f262_shared/lime/train-00001-of-00007_6090.jpg,lime,0.1199,0.0864,1
+f262_shared/lime/train-00001-of-00007_6085.jpg,lime,0.0004,410.6154,0
+f262_shared/lime/train-00001-of-00007_5743.jpg,lime,0.1379,0.0616,1
+f262_shared/lime/train-00001-of-00007_6140.jpg,lime,0.2453,0.0635,1
+f262_shared/lime/train-00001-of-00007_5963.jpg,lime,0.6851,0.2596,1
+f262_shared/lime/train-00001-of-00007_5399.jpg,lime,0.0884,0.7441,0
+f262_shared/lime/train-00001-of-00007_5958.jpg,lime,0.1385,0.28,1
+f262_shared/lime/train-00001-of-00007_6064.jpg,lime,0.3663,0.0682,1
+f262_shared/lime/train-00001-of-00007_5581.jpg,lime,0.1747,0.1432,1
+f262_shared/lime/train-00001-of-00007_5423.jpg,lime,0.331,0.5666,0
+f262_shared/lime/train-00001-of-00007_5773.jpg,lime,0.3447,0.0498,1
+f262_shared/lime/train-00001-of-00007_5827.jpg,lime,0.2464,0.1528,1
+f262_shared/lime/train-00001-of-00007_5359.jpg,lime,0.5627,0.0515,1
+f262_shared/lime/train-00001-of-00007_5388.jpg,lime,0.3485,0.2329,1
+f262_shared/lime/train-00001-of-00007_5237.jpg,lime,0.3137,0.0725,1
+f262_shared/lime/train-00001-of-00007_6078.jpg,lime,0.2212,0.0559,1
+f262_shared/lychee/train-00003-of-00007_6128.jpg,lychee,0.1105,0.6091,0
+f262_shared/lychee/train-00003-of-00007_5832.jpg,lychee,0.2723,0.1584,1
+f262_shared/lychee/train-00003-of-00007_6758.jpg,lychee,0.0287,0.584,0
+f262_shared/lychee/train-00003-of-00007_6491.jpg,lychee,0.0024,54.3496,0
+f262_shared/lychee/train-00003-of-00007_6259.jpg,lychee,0.0433,0.6201,0
+f262_shared/lychee/train-00003-of-00007_6405.jpg,lychee,0.0214,11.6622,0
+f262_shared/lychee/train-00003-of-00007_6172.jpg,lychee,0.1992,0.2393,1
+f262_shared/lychee/train-00003-of-00007_6452.jpg,lychee,0.5392,0.1239,1
+f262_shared/lychee/train-00003-of-00007_6347.jpg,lychee,0.1275,0.9893,0
+f262_shared/lychee/train-00003-of-00007_6096.jpg,lychee,0.553,0.0526,1
+f262_shared/lychee/train-00003-of-00007_6276.jpg,lychee,0.1042,0.4593,1
+f262_shared/lychee/train-00003-of-00007_6732.jpg,lychee,0.4347,0.069,1
+f262_shared/lychee/train-00003-of-00007_6108.jpg,lychee,0.3295,0.5368,0
+f262_shared/lychee/train-00003-of-00007_5827.jpg,lychee,0.0045,38.1511,0
+f262_shared/lychee/train-00003-of-00007_6530.jpg,lychee,0.0851,1.2628,0
+f262_shared/lychee/train-00003-of-00007_6464.jpg,lychee,0.3411,0.0957,1
+f262_shared/lychee/train-00003-of-00007_6377.jpg,lychee,0.0018,7.5326,0
+f262_shared/lychee/train-00003-of-00007_5778.jpg,lychee,0.2585,0.785,0
+f262_shared/lychee/train-00003-of-00007_6425.jpg,lychee,0.2565,0.3405,1
+f262_shared/lychee/train-00003-of-00007_6002.jpg,lychee,0.0316,2.0315,0
+f262_shared/lychee/train-00003-of-00007_5983.jpg,lychee,0.3199,0.0688,1
+f262_shared/lychee/train-00003-of-00007_5860.jpg,lychee,0.1998,0.4192,1
+f262_shared/lychee/train-00003-of-00007_6125.jpg,lychee,0.4624,0.7733,0
+f262_shared/lychee/train-00003-of-00007_6669.jpg,lychee,0.1858,0.1312,1
+f262_shared/lychee/train-00003-of-00007_5993.jpg,lychee,0.2876,0.6096,0
+f262_shared/lychee/train-00003-of-00007_6733.jpg,lychee,0.4155,0.9985,0
+f262_shared/lychee/train-00003-of-00007_6064.jpg,lychee,0.0381,7.6079,0
+f262_shared/lychee/train-00003-of-00007_6379.jpg,lychee,0.0076,3.8134,0
+f262_shared/lychee/train-00003-of-00007_6456.jpg,lychee,0.3271,0.3255,1
+f262_shared/lychee/train-00003-of-00007_6361.jpg,lychee,0.0915,1.6625,0
+f262_shared/lychee/train-00003-of-00007_6463.jpg,lychee,0.1828,0.5743,0
+f262_shared/lychee/train-00003-of-00007_5924.jpg,lychee,0.407,0.058,1
+f262_shared/lychee/train-00003-of-00007_6067.jpg,lychee,0.0207,9.8792,0
+f262_shared/lychee/train-00003-of-00007_6533.jpg,lychee,0.4009,0.0881,1
+f262_shared/lychee/train-00003-of-00007_6304.jpg,lychee,0.028,2.7362,0
+f262_shared/lychee/train-00003-of-00007_5770.jpg,lychee,0.0275,2.685,0
+f262_shared/lychee/train-00003-of-00007_6762.jpg,lychee,0.322,0.1568,1
+f262_shared/lychee/train-00003-of-00007_5783.jpg,lychee,0.0097,26.9877,0
+f262_shared/lychee/train-00003-of-00007_6099.jpg,lychee,0.0041,5.1122,0
+f262_shared/lychee/train-00003-of-00007_6706.jpg,lychee,0.0019,13.2371,0
+f262_shared/mandarine/train-00005-of-00007_20022.jpg,mandarine,0.4013,0.0974,1
+f262_shared/mandarine/train-00005-of-00007_19464.jpg,mandarine,0.3104,0.2207,1
+f262_shared/mandarine/train-00005-of-00007_20001.jpg,mandarine,0.8752,0.0606,1
+f262_shared/mandarine/train-00005-of-00007_19736.jpg,mandarine,0.0544,1.7647,0
+f262_shared/mandarine/train-00005-of-00007_19879.jpg,mandarine,0.1419,0.1267,1
+f262_shared/mandarine/train-00005-of-00007_19379.jpg,mandarine,0.2646,0.2106,1
+f262_shared/mandarine/train-00005-of-00007_19542.jpg,mandarine,0.1983,0.0643,1
+f262_shared/mandarine/train-00005-of-00007_19954.jpg,mandarine,0.2263,0.0913,1
+f262_shared/mandarine/train-00005-of-00007_19750.jpg,mandarine,0.2194,2.1702,0
+f262_shared/mandarine/train-00005-of-00007_20033.jpg,mandarine,0.2448,0.4235,1
+f262_shared/mandarine/train-00005-of-00007_20225.jpg,mandarine,0.0222,3.7287,0
+f262_shared/mandarine/train-00005-of-00007_19899.jpg,mandarine,0.0813,0.3746,1
+f262_shared/mandarine/train-00005-of-00007_20235.jpg,mandarine,0.3201,0.087,1
+f262_shared/mandarine/train-00005-of-00007_19784.jpg,mandarine,0.0891,0.1142,1
+f262_shared/mandarine/train-00005-of-00007_20215.jpg,mandarine,0.3944,0.0463,1
+f262_shared/mandarine/train-00005-of-00007_19951.jpg,mandarine,0.0745,1.9961,0
+f262_shared/mandarine/train-00005-of-00007_19754.jpg,mandarine,0.0629,0.1013,1
+f262_shared/mandarine/train-00005-of-00007_19393.jpg,mandarine,0.0078,2.4324,0
+f262_shared/mandarine/train-00005-of-00007_19348.jpg,mandarine,0.4844,0.0513,1
+f262_shared/mandarine/train-00005-of-00007_19412.jpg,mandarine,0.0691,0.4897,1
+f262_shared/mandarine/train-00005-of-00007_19272.jpg,mandarine,0.0315,0.6728,0
+f262_shared/mandarine/train-00005-of-00007_19904.jpg,mandarine,0.6729,0.0992,1
+f262_shared/mandarine/train-00005-of-00007_19808.jpg,mandarine,0.5043,0.0564,1
+f262_shared/mandarine/train-00005-of-00007_19604.jpg,mandarine,0.2074,1.2657,0
+f262_shared/mandarine/train-00005-of-00007_19433.jpg,mandarine,0.213,0.5156,0
+f262_shared/mandarine/train-00005-of-00007_19691.jpg,mandarine,0.5075,0.081,1
+f262_shared/mandarine/train-00005-of-00007_20223.jpg,mandarine,0.0679,1.8847,0
+f262_shared/mandarine/train-00005-of-00007_19549.jpg,mandarine,0.0026,28.032,0
+f262_shared/mandarine/train-00005-of-00007_19291.jpg,mandarine,0.1376,0.29,1
+f262_shared/mandarine/train-00005-of-00007_19725.jpg,mandarine,0.2587,0.0977,1
+f262_shared/mandarine/train-00005-of-00007_19900.jpg,mandarine,0.4642,0.246,1
+f262_shared/mandarine/train-00005-of-00007_19591.jpg,mandarine,0.0369,2.401,0
+f262_shared/mandarine/train-00005-of-00007_20229.jpg,mandarine,0.4504,0.0876,1
+f262_shared/mandarine/train-00005-of-00007_19438.jpg,mandarine,0.1034,0.3386,1
+f262_shared/mandarine/train-00005-of-00007_19664.jpg,mandarine,0.7645,0.0446,1
+f262_shared/mandarine/train-00005-of-00007_19923.jpg,mandarine,0.163,1.7134,0
+f262_shared/mandarine/train-00005-of-00007_19914.jpg,mandarine,0.2392,0.4577,1
+f262_shared/mandarine/train-00005-of-00007_19877.jpg,mandarine,0.3101,0.0604,1
+f262_shared/mandarine/train-00005-of-00007_19404.jpg,mandarine,0.4631,0.2013,1
+f262_shared/mango/train-00006-of-00007_26852.jpg,mango,0.3982,0.0514,1
+f262_shared/mango/train-00006-of-00007_27129.jpg,mango,0.2263,0.1204,1
+f262_shared/mango/train-00006-of-00007_27328.jpg,mango,0.2792,0.0619,1
+f262_shared/mango/train-00006-of-00007_27563.jpg,mango,0.2381,0.7762,0
+f262_shared/mango/train-00006-of-00007_26791.jpg,mango,0.0766,2.9687,0
+f262_shared/mango/train-00006-of-00007_27447.jpg,mango,0.4618,0.3791,1
+f262_shared/mango/train-00006-of-00007_27237.jpg,mango,0.6813,0.0381,1
+f262_shared/mango/train-00006-of-00007_27550.jpg,mango,0.1987,0.0462,1
+f262_shared/mango/train-00006-of-00007_27278.jpg,mango,0.3221,0.1934,1
+f262_shared/mango/train-00006-of-00007_27183.jpg,mango,0.4714,0.0506,1
+f262_shared/mango/train-00006-of-00007_27572.jpg,mango,0.5013,0.0511,1
+f262_shared/mango/train-00006-of-00007_27497.jpg,mango,0.1287,0.1009,1
+f262_shared/mango/train-00006-of-00007_27618.jpg,mango,0.3786,0.1224,1
+f262_shared/mango/train-00006-of-00007_27275.jpg,mango,0.4183,0.0414,1
+f262_shared/mango/train-00006-of-00007_27307.jpg,mango,0.2307,0.1468,1
+f262_shared/mango/train-00006-of-00007_27007.jpg,mango,0.442,0.0477,1
+f262_shared/mango/train-00006-of-00007_26869.jpg,mango,0.6271,0.0448,1
+f262_shared/mango/train-00006-of-00007_26722.jpg,mango,0.3012,0.054,1
+f262_shared/mango/train-00006-of-00007_27089.jpg,mango,0.0234,0.2359,1
+f262_shared/mango/train-00006-of-00007_27110.jpg,mango,0.4015,0.1241,1
+f262_shared/mango/train-00006-of-00007_27273.jpg,mango,0.2885,0.1949,1
+f262_shared/mango/train-00006-of-00007_27485.jpg,mango,0.2172,0.3102,1
+f262_shared/mango/train-00006-of-00007_27127.jpg,mango,0.5795,0.2382,1
+f262_shared/mango/train-00006-of-00007_27332.jpg,mango,0.1846,0.1361,1
+f262_shared/mango/train-00006-of-00007_27000.jpg,mango,0.7756,0.2031,1
+f262_shared/mango/train-00006-of-00007_26866.jpg,mango,0.2162,0.0514,1
+f262_shared/mango/train-00006-of-00007_27134.jpg,mango,0.2499,0.3172,1
+f262_shared/mango/train-00006-of-00007_26924.jpg,mango,0.5403,0.399,1
+f262_shared/mango/train-00006-of-00007_27357.jpg,mango,0.5015,0.053,1
+f262_shared/mango/train-00006-of-00007_27465.jpg,mango,0.0006,69.4615,0
+f262_shared/mango/train-00006-of-00007_27094.jpg,mango,0.0694,0.1707,1
+f262_shared/mango/train-00006-of-00007_27290.jpg,mango,0.5428,0.3901,1
+f262_shared/mango/train-00006-of-00007_27438.jpg,mango,0.6596,0.0952,1
+f262_shared/mango/train-00006-of-00007_27207.jpg,mango,0.8236,0.0408,1
+f262_shared/mango/train-00006-of-00007_27378.jpg,mango,0.2612,0.0628,1
+f262_shared/mango/train-00006-of-00007_27587.jpg,mango,0.1127,0.0959,1
+f262_shared/mango/train-00006-of-00007_27168.jpg,mango,0.4852,0.0745,1
+f262_shared/mango/train-00006-of-00007_27019.jpg,mango,0.5698,0.3945,1
+f262_shared/mango/train-00006-of-00007_27287.jpg,mango,0.3382,0.0954,1
+f262_shared/mango/train-00006-of-00007_26737.jpg,mango,0.3113,0.0544,1
+f262_shared/mangosteen/train-00002-of-00007_24412.jpg,mangosteen,0.4493,0.2109,1
+f262_shared/mangosteen/train-00002-of-00007_24618.jpg,mangosteen,0.4959,0.5308,0
+f262_shared/mangosteen/train-00002-of-00007_24360.jpg,mangosteen,0.1932,0.3332,1
+f262_shared/mangosteen/train-00002-of-00007_24867.jpg,mangosteen,0.3271,0.0555,1
+f262_shared/mangosteen/train-00002-of-00007_24265.jpg,mangosteen,0.4892,0.6799,0
+f262_shared/mangosteen/train-00002-of-00007_24892.jpg,mangosteen,0.0631,0.6704,0
+f262_shared/mangosteen/train-00002-of-00007_24771.jpg,mangosteen,0.1144,1.1485,0
+f262_shared/mangosteen/train-00002-of-00007_24997.jpg,mangosteen,0.4916,0.0517,1
+f262_shared/mangosteen/train-00002-of-00007_24122.jpg,mangosteen,0.5181,0.3683,1
+f262_shared/mangosteen/train-00002-of-00007_24627.jpg,mangosteen,0.3572,0.4714,1
+f262_shared/mangosteen/train-00002-of-00007_24072.jpg,mangosteen,0.5875,0.1092,1
+f262_shared/mangosteen/train-00002-of-00007_25044.jpg,mangosteen,0.3604,0.1981,1
+f262_shared/mangosteen/train-00002-of-00007_24693.jpg,mangosteen,0.2573,0.1405,1
+f262_shared/mangosteen/train-00002-of-00007_24616.jpg,mangosteen,0.4525,0.0961,1
+f262_shared/mangosteen/train-00002-of-00007_24842.jpg,mangosteen,0.4643,0.1954,1
+f262_shared/mangosteen/train-00002-of-00007_24483.jpg,mangosteen,0.0384,0.355,1
+f262_shared/mangosteen/train-00002-of-00007_25089.jpg,mangosteen,0.1521,0.077,1
+f262_shared/mangosteen/train-00002-of-00007_25038.jpg,mangosteen,0.4266,0.4406,1
+f262_shared/mangosteen/train-00002-of-00007_24590.jpg,mangosteen,0.1883,0.3163,1
+f262_shared/mangosteen/train-00002-of-00007_25028.jpg,mangosteen,0.3042,0.0613,1
+f262_shared/mangosteen/train-00002-of-00007_24716.jpg,mangosteen,0.3082,0.0755,1
+f262_shared/mangosteen/train-00002-of-00007_24720.jpg,mangosteen,0.47,0.0737,1
+f262_shared/mangosteen/train-00002-of-00007_24788.jpg,mangosteen,0.6109,0.0386,1
+f262_shared/mangosteen/train-00002-of-00007_25065.jpg,mangosteen,0.4183,0.599,0
+f262_shared/mangosteen/train-00002-of-00007_24470.jpg,mangosteen,0.1729,0.9607,0
+f262_shared/mangosteen/train-00002-of-00007_24020.jpg,mangosteen,0.351,0.1837,1
+f262_shared/mangosteen/train-00002-of-00007_24858.jpg,mangosteen,0.0747,1.2421,0
+f262_shared/mangosteen/train-00002-of-00007_24866.jpg,mangosteen,0.2591,1.2958,0
+f262_shared/mangosteen/train-00002-of-00007_24785.jpg,mangosteen,0.336,0.1255,1
+f262_shared/mangosteen/train-00002-of-00007_24749.jpg,mangosteen,0.1241,0.1203,1
+f262_shared/mangosteen/train-00002-of-00007_24517.jpg,mangosteen,0.2436,0.4007,1
+f262_shared/mangosteen/train-00002-of-00007_24773.jpg,mangosteen,0.3529,0.0973,1
+f262_shared/mangosteen/train-00002-of-00007_24737.jpg,mangosteen,0.1527,0.083,1
+f262_shared/mangosteen/train-00002-of-00007_24051.jpg,mangosteen,0.4406,0.0658,1
+f262_shared/mangosteen/train-00002-of-00007_24222.jpg,mangosteen,0.299,0.0802,1
+f262_shared/mangosteen/train-00002-of-00007_24499.jpg,mangosteen,0.4386,0.0532,1
+f262_shared/mangosteen/train-00002-of-00007_24457.jpg,mangosteen,0.162,0.3181,1
+f262_shared/mangosteen/train-00002-of-00007_24369.jpg,mangosteen,0.4384,0.4714,1
+f262_shared/mangosteen/train-00002-of-00007_24984.jpg,mangosteen,0.3717,1.5119,0
+f262_shared/mangosteen/train-00002-of-00007_24798.jpg,mangosteen,0.319,0.0726,1
+f262_shared/nectarine/train-00004-of-00007_1242.jpg,nectarine,0.6453,0.3049,1
+f262_shared/nectarine/train-00004-of-00007_1085.jpg,nectarine,0.4765,0.0715,1
+f262_shared/nectarine/train-00004-of-00007_1118.jpg,nectarine,0.1374,0.0934,1
+f262_shared/nectarine/train-00004-of-00007_1136.jpg,nectarine,0.1149,1.6741,0
+f262_shared/nectarine/train-00004-of-00007_1049.jpg,nectarine,0.0686,0.3185,1
+f262_shared/nectarine/train-00004-of-00007_1098.jpg,nectarine,0.3593,0.0578,1
+f262_shared/nectarine/train-00004-of-00007_1009.jpg,nectarine,0.2601,0.5763,0
+f262_shared/nectarine/train-00004-of-00007_1147.jpg,nectarine,0.5929,0.0633,1
+f262_shared/nectarine/train-00004-of-00007_1023.jpg,nectarine,0.025,13.501,0
+f262_shared/nectarine/train-00004-of-00007_1026.jpg,nectarine,0.6405,0.0569,1
+f262_shared/nectarine/train-00004-of-00007_1030.jpg,nectarine,0.2228,0.0663,1
+f262_shared/nectarine/train-00004-of-00007_1055.jpg,nectarine,0.1007,0.1283,1
+f262_shared/nectarine/train-00004-of-00007_1104.jpg,nectarine,0.5461,0.0497,1
+f262_shared/nectarine/train-00004-of-00007_1031.jpg,nectarine,0.3672,0.0492,1
+f262_shared/nectarine/train-00004-of-00007_1122.jpg,nectarine,0.4531,0.0584,1
+f262_shared/nectarine/train-00004-of-00007_1157.jpg,nectarine,0.4328,0.1692,1
+f262_shared/nectarine/train-00004-of-00007_1091.jpg,nectarine,0.1336,0.1411,1
+f262_shared/nectarine/train-00004-of-00007_1169.jpg,nectarine,0.2684,0.0525,1
+f262_shared/nectarine/train-00004-of-00007_1138.jpg,nectarine,0.1894,0.1161,1
+f262_shared/nectarine/train-00004-of-00007_1166.jpg,nectarine,0.2822,0.7106,0
+f262_shared/nectarine/train-00004-of-00007_1238.jpg,nectarine,0.35,0.0558,1
+f262_shared/nectarine/train-00004-of-00007_1115.jpg,nectarine,0.5105,0.049,1
+f262_shared/nectarine/train-00004-of-00007_1058.jpg,nectarine,0.5912,0.0419,1
+f262_shared/nectarine/train-00004-of-00007_1088.jpg,nectarine,0.2937,0.0691,1
+f262_shared/nectarine/train-00004-of-00007_1083.jpg,nectarine,0.1124,0.2354,1
+f262_shared/nectarine/train-00004-of-00007_1004.jpg,nectarine,0.011,6.8428,0
+f262_shared/nectarine/train-00004-of-00007_1214.jpg,nectarine,0.5522,0.1406,1
+f262_shared/nectarine/train-00004-of-00007_1021.jpg,nectarine,0.4296,0.0266,1
+f262_shared/nectarine/train-00004-of-00007_1195.jpg,nectarine,0.2552,0.0477,1
+f262_shared/nectarine/train-00004-of-00007_1090.jpg,nectarine,0.3683,0.0547,1
+f262_shared/nectarine/train-00004-of-00007_1173.jpg,nectarine,0.4976,0.0495,1
+f262_shared/nectarine/train-00004-of-00007_1037.jpg,nectarine,0.5937,0.1589,1
+f262_shared/nectarine/train-00004-of-00007_1226.jpg,nectarine,0.0962,0.1644,1
+f262_shared/nectarine/train-00004-of-00007_1112.jpg,nectarine,0.0962,0.709,0
+f262_shared/nectarine/train-00004-of-00007_1200.jpg,nectarine,0.0464,3.6261,0
+f262_shared/nectarine/train-00004-of-00007_1170.jpg,nectarine,0.5347,0.0532,1
+f262_shared/nectarine/train-00004-of-00007_1029.jpg,nectarine,0.0294,2.486,0
+f262_shared/nectarine/train-00004-of-00007_1250.jpg,nectarine,0.5378,0.0648,1
+f262_shared/nectarine/train-00004-of-00007_1148.jpg,nectarine,0.3169,0.0527,1
+f262_shared/orange/train-00000-of-00007_9214.jpg,orange,0.6967,0.0257,1
+f262_shared/orange/train-00000-of-00007_9096.jpg,orange,0.0292,0.1487,1
+f262_shared/orange/train-00000-of-00007_9334.jpg,orange,0.4138,0.0415,1
+f262_shared/orange/train-00000-of-00007_8929.jpg,orange,0.4729,0.0477,1
+f262_shared/orange/train-00000-of-00007_8884.jpg,orange,0.4128,0.0578,1
+f262_shared/orange/train-00000-of-00007_8848.jpg,orange,0.3546,0.0502,1
+f262_shared/orange/train-00000-of-00007_9100.jpg,orange,0.1922,0.1049,1
+f262_shared/orange/train-00000-of-00007_8983.jpg,orange,0.2704,0.7156,0
+f262_shared/orange/train-00000-of-00007_8902.jpg,orange,0.1162,3.0098,0
+f262_shared/orange/train-00000-of-00007_9182.jpg,orange,0.0011,126.8148,0
+f262_shared/orange/train-00000-of-00007_9199.jpg,orange,0.2033,0.2988,1
+f262_shared/orange/train-00000-of-00007_8855.jpg,orange,0.3712,0.4862,1
+f262_shared/orange/train-00000-of-00007_9270.jpg,orange,0.3634,0.067,1
+f262_shared/orange/train-00000-of-00007_9545.jpg,orange,0.3881,0.0364,1
+f262_shared/orange/train-00000-of-00007_9167.jpg,orange,0.0421,0.1259,1
+f262_shared/orange/train-00000-of-00007_9507.jpg,orange,0.4771,0.0553,1
+f262_shared/orange/train-00000-of-00007_8888.jpg,orange,0.6288,0.0813,1
+f262_shared/orange/train-00000-of-00007_8850.jpg,orange,0.1947,0.0647,1
+f262_shared/orange/train-00000-of-00007_8763.jpg,orange,0.3723,0.0433,1
+f262_shared/orange/train-00000-of-00007_9443.jpg,orange,0.2205,0.3168,1
+f262_shared/orange/train-00000-of-00007_9195.jpg,orange,0.5286,0.0395,1
+f262_shared/orange/train-00000-of-00007_8821.jpg,orange,0.0046,6.4335,0
+f262_shared/orange/train-00000-of-00007_9180.jpg,orange,0.0253,0.4444,1
+f262_shared/orange/train-00000-of-00007_9225.jpg,orange,0.2465,0.0956,1
+f262_shared/orange/train-00000-of-00007_8818.jpg,orange,0.2015,0.2782,1
+f262_shared/orange/train-00000-of-00007_9186.jpg,orange,0.6165,0.0502,1
+f262_shared/orange/train-00000-of-00007_9207.jpg,orange,0.2235,0.0446,1
+f262_shared/orange/train-00000-of-00007_9104.jpg,orange,0.5334,0.0586,1
+f262_shared/orange/train-00000-of-00007_9496.jpg,orange,0.317,0.1671,1
+f262_shared/orange/train-00000-of-00007_8801.jpg,orange,0.0733,6.39,0
+f262_shared/orange/train-00000-of-00007_9155.jpg,orange,0.3575,0.0479,1
+f262_shared/orange/train-00000-of-00007_9171.jpg,orange,0.1273,0.1737,1
+f262_shared/orange/train-00000-of-00007_9386.jpg,orange,0.234,2.2247,0
+f262_shared/orange/train-00000-of-00007_8827.jpg,orange,0.1619,0.512,0
+f262_shared/orange/train-00000-of-00007_8996.jpg,orange,0.3175,0.1714,1
+f262_shared/orange/train-00000-of-00007_9464.jpg,orange,0.0451,0.112,1
+f262_shared/orange/train-00000-of-00007_9265.jpg,orange,0.0084,39.4887,0
+f262_shared/orange/train-00000-of-00007_9251.jpg,orange,0.085,0.7656,0
+f262_shared/orange/train-00000-of-00007_8990.jpg,orange,0.1273,0.068,1
+f262_shared/orange/train-00000-of-00007_9168.jpg,orange,0.1538,0.5085,0
+f262_shared/papaya/train-00002-of-00007_4353.jpg,papaya,0.3963,0.5319,0
+f262_shared/papaya/train-00002-of-00007_4828.jpg,papaya,0.0477,0.5614,0
+f262_shared/papaya/train-00002-of-00007_4469.jpg,papaya,0.1055,0.2299,1
+f262_shared/papaya/train-00002-of-00007_4150.jpg,papaya,0.2199,0.7338,0
+f262_shared/papaya/train-00002-of-00007_4417.jpg,papaya,0.3694,0.0824,1
+f262_shared/papaya/train-00002-of-00007_4744.jpg,papaya,0.0531,0.3432,1
+f262_shared/papaya/train-00002-of-00007_4649.jpg,papaya,0.0135,3.7097,0
+f262_shared/papaya/train-00002-of-00007_5008.jpg,papaya,0.4616,0.0399,1
+f262_shared/papaya/train-00002-of-00007_4338.jpg,papaya,0.5378,0.2812,1
+f262_shared/papaya/train-00002-of-00007_4595.jpg,papaya,0.6348,0.0431,1
+f262_shared/papaya/train-00002-of-00007_4854.jpg,papaya,0.3064,0.0515,1
+f262_shared/papaya/train-00002-of-00007_4283.jpg,papaya,0.6113,0.0471,1
+f262_shared/papaya/train-00002-of-00007_4945.jpg,papaya,0.2549,0.8223,0
+f262_shared/papaya/train-00002-of-00007_4296.jpg,papaya,0.0018,175.3548,0
+f262_shared/papaya/train-00002-of-00007_4658.jpg,papaya,0.4161,0.042,1
+f262_shared/papaya/train-00002-of-00007_4775.jpg,papaya,0.1749,0.6188,0
+f262_shared/papaya/train-00002-of-00007_4977.jpg,papaya,0.2607,0.0552,1
+f262_shared/papaya/train-00002-of-00007_4751.jpg,papaya,0.0327,0.9095,0
+f262_shared/papaya/train-00002-of-00007_4606.jpg,papaya,0.0086,4.7512,0
+f262_shared/papaya/train-00002-of-00007_4497.jpg,papaya,0.0517,2.2152,0
+f262_shared/papaya/train-00002-of-00007_4965.jpg,papaya,0.0115,11.8933,0
+f262_shared/papaya/train-00002-of-00007_4639.jpg,papaya,0.2353,2.3475,0
+f262_shared/papaya/train-00002-of-00007_4192.jpg,papaya,0.0795,1.1945,0
+f262_shared/papaya/train-00002-of-00007_4636.jpg,papaya,0.3448,0.0418,1
+f262_shared/papaya/train-00002-of-00007_5069.jpg,papaya,0.0692,0.1134,1
+f262_shared/papaya/train-00002-of-00007_4713.jpg,papaya,0.0147,0.2463,0
+f262_shared/papaya/train-00002-of-00007_4950.jpg,papaya,0.0793,1.3206,0
+f262_shared/papaya/train-00002-of-00007_4654.jpg,papaya,0.1674,1.6646,0
+f262_shared/papaya/train-00002-of-00007_4555.jpg,papaya,0.1725,0.0583,1
+f262_shared/papaya/train-00002-of-00007_5019.jpg,papaya,0.3958,0.0374,1
+f262_shared/papaya/train-00002-of-00007_4454.jpg,papaya,0.0261,0.6288,0
+f262_shared/papaya/train-00002-of-00007_4844.jpg,papaya,0.1964,0.4321,1
+f262_shared/papaya/train-00002-of-00007_4746.jpg,papaya,0.2183,0.6751,0
+f262_shared/papaya/train-00002-of-00007_4660.jpg,papaya,0.3102,0.0583,1
+f262_shared/papaya/train-00002-of-00007_4356.jpg,papaya,0.1688,1.5113,0
+f262_shared/papaya/train-00002-of-00007_4629.jpg,papaya,0.0768,3.151,0
+f262_shared/papaya/train-00002-of-00007_4131.jpg,papaya,0.0838,1.1361,0
+f262_shared/papaya/train-00002-of-00007_4535.jpg,papaya,0.3252,0.057,1
+f262_shared/papaya/train-00002-of-00007_4805.jpg,papaya,0.3023,0.0279,1
+f262_shared/papaya/train-00002-of-00007_4774.jpg,papaya,0.0275,5.7335,0
+f262_shared/passion fruit/train-00001-of-00007_6514.jpg,passion fruit,0.325,0.0588,1
+f262_shared/passion fruit/train-00001-of-00007_6935.jpg,passion fruit,0.277,0.2407,1
+f262_shared/passion fruit/train-00001-of-00007_7085.jpg,passion fruit,0.3445,0.1957,1
+f262_shared/passion fruit/train-00001-of-00007_7119.jpg,passion fruit,0.2419,0.0717,1
+f262_shared/passion fruit/train-00001-of-00007_7200.jpg,passion fruit,0.2721,0.0475,1
+f262_shared/passion fruit/train-00001-of-00007_7016.jpg,passion fruit,0.2754,0.3061,1
+f262_shared/passion fruit/train-00001-of-00007_6484.jpg,passion fruit,0.0267,0.3997,1
+f262_shared/passion fruit/train-00001-of-00007_7010.jpg,passion fruit,0.243,0.0677,1
+f262_shared/passion fruit/train-00001-of-00007_7134.jpg,passion fruit,0.3861,0.5542,0
+f262_shared/passion fruit/train-00001-of-00007_7182.jpg,passion fruit,0.3689,0.0559,1
+f262_shared/passion fruit/train-00001-of-00007_6909.jpg,passion fruit,0.5341,0.0721,1
+f262_shared/passion fruit/train-00001-of-00007_7018.jpg,passion fruit,0.0288,0.1576,1
+f262_shared/passion fruit/train-00001-of-00007_6978.jpg,passion fruit,0.382,0.3274,1
+f262_shared/passion fruit/train-00001-of-00007_6280.jpg,passion fruit,0.227,0.0862,1
+f262_shared/passion fruit/train-00001-of-00007_6974.jpg,passion fruit,0.2022,0.5014,0
+f262_shared/passion fruit/train-00001-of-00007_7037.jpg,passion fruit,0.3918,0.0372,1
+f262_shared/passion fruit/train-00001-of-00007_6967.jpg,passion fruit,0.452,0.4621,1
+f262_shared/passion fruit/train-00001-of-00007_6769.jpg,passion fruit,0.1896,0.0953,1
+f262_shared/passion fruit/train-00001-of-00007_7236.jpg,passion fruit,0.0593,0.134,1
+f262_shared/passion fruit/train-00001-of-00007_6274.jpg,passion fruit,0.2197,0.0717,1
+f262_shared/passion fruit/train-00001-of-00007_6980.jpg,passion fruit,0.2376,0.071,1
+f262_shared/passion fruit/train-00001-of-00007_7099.jpg,passion fruit,0.2306,0.057,1
+f262_shared/passion fruit/train-00001-of-00007_7208.jpg,passion fruit,0.3837,0.0412,1
+f262_shared/passion fruit/train-00001-of-00007_6347.jpg,passion fruit,0.4443,0.0482,1
+f262_shared/passion fruit/train-00001-of-00007_6301.jpg,passion fruit,0.3804,0.0436,1
+f262_shared/passion fruit/train-00001-of-00007_6848.jpg,passion fruit,0.085,0.3824,1
+f262_shared/passion fruit/train-00001-of-00007_6367.jpg,passion fruit,0.3847,0.0686,1
+f262_shared/passion fruit/train-00001-of-00007_6504.jpg,passion fruit,0.1114,0.6297,0
+f262_shared/passion fruit/train-00001-of-00007_6923.jpg,passion fruit,0.4067,0.0591,1
+f262_shared/passion fruit/train-00001-of-00007_7138.jpg,passion fruit,0.2609,0.0695,1
+f262_shared/passion fruit/train-00001-of-00007_6786.jpg,passion fruit,0.5087,0.3151,1
+f262_shared/passion fruit/train-00001-of-00007_7032.jpg,passion fruit,0.1104,0.2393,1
+f262_shared/passion fruit/train-00001-of-00007_6857.jpg,passion fruit,0.3811,0.0394,1
+f262_shared/passion fruit/train-00001-of-00007_6776.jpg,passion fruit,0.4971,0.5444,0
+f262_shared/passion fruit/train-00001-of-00007_6252.jpg,passion fruit,0.2329,0.0854,1
+f262_shared/passion fruit/train-00001-of-00007_6678.jpg,passion fruit,0.3669,0.0486,1
+f262_shared/passion fruit/train-00001-of-00007_6698.jpg,passion fruit,0.2538,0.0671,1
+f262_shared/passion fruit/train-00001-of-00007_6374.jpg,passion fruit,0.366,0.0561,1
+f262_shared/passion fruit/train-00001-of-00007_6424.jpg,passion fruit,0.4302,0.1196,1
+f262_shared/passion fruit/train-00001-of-00007_6718.jpg,passion fruit,0.2972,0.334,1
+f262_shared/peanut/train-00004-of-00007_10382.jpg,peanut,0.0194,23.1807,0
+f262_shared/peanut/train-00004-of-00007_10277.jpg,peanut,0.0037,66.3623,0
+f262_shared/peanut/train-00004-of-00007_10958.jpg,peanut,0.0118,38.2577,0
+f262_shared/peanut/train-00004-of-00007_10599.jpg,peanut,0.1731,1.0634,0
+f262_shared/peanut/train-00004-of-00007_10865.jpg,peanut,0.0122,16.9221,0
+f262_shared/peanut/train-00004-of-00007_10778.jpg,peanut,0.2679,0.1887,1
+f262_shared/peanut/train-00004-of-00007_10699.jpg,peanut,0.3022,0.085,1
+f262_shared/peanut/train-00004-of-00007_10323.jpg,peanut,0.0127,23.1384,0
+f262_shared/peanut/train-00004-of-00007_10931.jpg,peanut,0.4254,0.0948,1
+f262_shared/peanut/train-00004-of-00007_10859.jpg,peanut,0.128,0.5193,0
+f262_shared/peanut/train-00004-of-00007_10774.jpg,peanut,0.0177,8.0125,0
+f262_shared/peanut/train-00004-of-00007_10755.jpg,peanut,0.2096,0.0759,1
+f262_shared/peanut/train-00004-of-00007_10881.jpg,peanut,0.0037,19.2683,0
+f262_shared/peanut/train-00004-of-00007_10282.jpg,peanut,0.1912,0.0574,1
+f262_shared/peanut/train-00004-of-00007_10522.jpg,peanut,0.0005,26.7419,0
+f262_shared/peanut/train-00004-of-00007_10339.jpg,peanut,0.0062,13.6215,0
+f262_shared/peanut/train-00004-of-00007_10327.jpg,peanut,0.0125,1.3297,0
+f262_shared/peanut/train-00004-of-00007_10663.jpg,peanut,0.0444,9.3727,0
+f262_shared/peanut/train-00004-of-00007_10443.jpg,peanut,0.243,0.0463,1
+f262_shared/peanut/train-00004-of-00007_10332.jpg,peanut,0.0147,1.1309,0
+f262_shared/peanut/train-00004-of-00007_10948.jpg,peanut,0.0103,3.0709,0
+f262_shared/peanut/train-00004-of-00007_10289.jpg,peanut,0.0128,16.8479,0
+f262_shared/peanut/train-00004-of-00007_10325.jpg,peanut,0.0551,2.3298,0
+f262_shared/peanut/train-00004-of-00007_11055.jpg,peanut,0.0045,17.9077,0
+f262_shared/peanut/train-00004-of-00007_11052.jpg,peanut,0.1397,2.3042,0
+f262_shared/peanut/train-00004-of-00007_10295.jpg,peanut,0.148,0.074,1
+f262_shared/peanut/train-00004-of-00007_10841.jpg,peanut,0.1453,1.5357,0
+f262_shared/peanut/train-00004-of-00007_10994.jpg,peanut,0.0144,15.2314,0
+f262_shared/peanut/train-00004-of-00007_10973.jpg,peanut,0.2784,0.2368,1
+f262_shared/peanut/train-00004-of-00007_10628.jpg,peanut,0.1022,0.1743,1
+f262_shared/peanut/train-00004-of-00007_10268.jpg,peanut,0.012,16.1069,0
+f262_shared/peanut/train-00004-of-00007_10347.jpg,peanut,0.3383,0.2689,1
+f262_shared/peanut/train-00004-of-00007_10689.jpg,peanut,0.0055,8.8387,0
+f262_shared/peanut/train-00004-of-00007_11091.jpg,peanut,0.4146,0.1399,1
+f262_shared/peanut/train-00004-of-00007_10812.jpg,peanut,0.0169,19.1471,0
+f262_shared/peanut/train-00004-of-00007_10256.jpg,peanut,0.012,2.9583,0
+f262_shared/peanut/train-00004-of-00007_11010.jpg,peanut,0.2035,0.0972,1
+f262_shared/peanut/train-00004-of-00007_11031.jpg,peanut,0.561,0.0754,1
+f262_shared/peanut/train-00004-of-00007_10518.jpg,peanut,0.2113,0.0663,1
+f262_shared/peanut/train-00004-of-00007_10652.jpg,peanut,0.0288,8.8225,0
+f262_shared/pear/train-00002-of-00007_31873.jpg,pear,0.3557,0.2357,1
+f262_shared/pear/train-00002-of-00007_31329.jpg,pear,0.2008,0.0962,1
+f262_shared/pear/train-00002-of-00007_31524.jpg,pear,0.0899,0.1117,1
+f262_shared/pear/train-00002-of-00007_31637.jpg,pear,0.0691,0.1131,1
+f262_shared/pear/train-00002-of-00007_31798.jpg,pear,0.1747,0.8902,0
+f262_shared/pear/train-00002-of-00007_31751.jpg,pear,0.3935,0.507,0
+f262_shared/pear/train-00002-of-00007_31386.jpg,pear,0.1833,0.5193,0
+f262_shared/pear/train-00002-of-00007_31122.jpg,pear,0.5187,0.7249,0
+f262_shared/pear/train-00002-of-00007_31878.jpg,pear,0.3955,0.0709,1
+f262_shared/pear/train-00002-of-00007_30986.jpg,pear,0.6403,0.4806,1
+f262_shared/pear/train-00002-of-00007_31365.jpg,pear,0.286,0.3339,1
+f262_shared/pear/train-00002-of-00007_31260.jpg,pear,0.2091,0.0771,1
+f262_shared/pear/train-00002-of-00007_31077.jpg,pear,0.3072,0.0611,1
+f262_shared/pear/train-00002-of-00007_31206.jpg,pear,0.347,0.1191,1
+f262_shared/pear/train-00002-of-00007_31600.jpg,pear,0.1053,0.0827,1
+f262_shared/pear/train-00002-of-00007_31499.jpg,pear,0.2606,0.0752,1
+f262_shared/pear/train-00002-of-00007_31100.jpg,pear,0.3355,0.0667,1
+f262_shared/pear/train-00002-of-00007_31571.jpg,pear,0.3088,0.0557,1
+f262_shared/pear/train-00002-of-00007_31348.jpg,pear,0.0066,5.5338,0
+f262_shared/pear/train-00002-of-00007_31667.jpg,pear,0.13,0.7049,0
+f262_shared/pear/train-00002-of-00007_30980.jpg,pear,0.1659,1.8452,0
+f262_shared/pear/train-00002-of-00007_31004.jpg,pear,0.3117,0.0638,1
+f262_shared/pear/train-00002-of-00007_31404.jpg,pear,0.2318,0.0764,1
+f262_shared/pear/train-00002-of-00007_31911.jpg,pear,0.3667,0.0728,1
+f262_shared/pear/train-00002-of-00007_31541.jpg,pear,0.4196,0.1321,1
+f262_shared/pear/train-00002-of-00007_31362.jpg,pear,0.2283,0.0625,1
+f262_shared/pear/train-00002-of-00007_31776.jpg,pear,0.4043,0.2849,1
+f262_shared/pear/train-00002-of-00007_31434.jpg,pear,0.364,0.2038,1
+f262_shared/pear/train-00002-of-00007_31598.jpg,pear,0.326,0.0596,1
+f262_shared/pear/train-00002-of-00007_31074.jpg,pear,0.2135,2.4325,0
+f262_shared/pear/train-00002-of-00007_31731.jpg,pear,0.2666,0.0927,1
+f262_shared/pear/train-00002-of-00007_30922.jpg,pear,0.3728,0.05,1
+f262_shared/pear/train-00002-of-00007_31231.jpg,pear,0.1098,0.5101,0
+f262_shared/pear/train-00002-of-00007_31723.jpg,pear,0.1339,1.1666,0
+f262_shared/pear/train-00002-of-00007_31729.jpg,pear,0.0998,0.2151,1
+f262_shared/pear/train-00002-of-00007_31026.jpg,pear,0.2732,0.0517,1
+f262_shared/pear/train-00002-of-00007_31752.jpg,pear,0.105,1.0932,0
+f262_shared/pear/train-00002-of-00007_31058.jpg,pear,0.4,0.0509,1
+f262_shared/pear/train-00002-of-00007_31380.jpg,pear,0.0724,0.1653,1
+f262_shared/pear/train-00002-of-00007_31123.jpg,pear,0.3382,0.0559,1
+f262_shared/persimmon/train-00003-of-00007_10201.jpg,persimmon,0.3969,0.0579,1
+f262_shared/persimmon/train-00003-of-00007_10671.jpg,persimmon,0.3339,0.054,1
+f262_shared/persimmon/train-00003-of-00007_10407.jpg,persimmon,0.2478,0.0714,1
+f262_shared/persimmon/train-00003-of-00007_10474.jpg,persimmon,0.4004,0.0572,1
+f262_shared/persimmon/train-00003-of-00007_10560.jpg,persimmon,0.0838,2.6857,0
+f262_shared/persimmon/train-00003-of-00007_10071.jpg,persimmon,0.3003,0.1301,1
+f262_shared/persimmon/train-00003-of-00007_10134.jpg,persimmon,0.3341,0.3537,1
+f262_shared/persimmon/train-00003-of-00007_10245.jpg,persimmon,0.2759,0.0655,1
+f262_shared/persimmon/train-00003-of-00007_10079.jpg,persimmon,0.1122,2.0175,0
+f262_shared/persimmon/train-00003-of-00007_10699.jpg,persimmon,0.3338,0.1127,1
+f262_shared/persimmon/train-00003-of-00007_10733.jpg,persimmon,0.3888,0.0546,1
+f262_shared/persimmon/train-00003-of-00007_10620.jpg,persimmon,0.422,0.0667,1
+f262_shared/persimmon/train-00003-of-00007_10225.jpg,persimmon,0.2584,0.3161,1
+f262_shared/persimmon/train-00003-of-00007_9964.jpg,persimmon,0.5092,0.059,1
+f262_shared/persimmon/train-00003-of-00007_10826.jpg,persimmon,0.3335,0.0751,1
+f262_shared/persimmon/train-00003-of-00007_10031.jpg,persimmon,0.427,0.0379,1
+f262_shared/persimmon/train-00003-of-00007_10121.jpg,persimmon,0.3913,0.0761,1
+f262_shared/persimmon/train-00003-of-00007_10410.jpg,persimmon,0.5165,0.0596,1
+f262_shared/persimmon/train-00003-of-00007_10312.jpg,persimmon,0.4045,0.1877,1
+f262_shared/persimmon/train-00003-of-00007_10011.jpg,persimmon,0.003,4.7857,0
+f262_shared/persimmon/train-00003-of-00007_10281.jpg,persimmon,0.591,0.0653,1
+f262_shared/persimmon/train-00003-of-00007_10321.jpg,persimmon,0.4521,0.102,1
+f262_shared/persimmon/train-00003-of-00007_10007.jpg,persimmon,0.3558,0.0523,1
+f262_shared/persimmon/train-00003-of-00007_10787.jpg,persimmon,0.378,0.0594,1
+f262_shared/persimmon/train-00003-of-00007_9936.jpg,persimmon,0.2936,0.0616,1
+f262_shared/persimmon/train-00003-of-00007_10286.jpg,persimmon,0.5558,0.0356,1
+f262_shared/persimmon/train-00003-of-00007_10528.jpg,persimmon,0.3541,0.0443,1
+f262_shared/persimmon/train-00003-of-00007_10600.jpg,persimmon,0.2434,0.0524,1
+f262_shared/persimmon/train-00003-of-00007_10021.jpg,persimmon,0.2505,0.3146,1
+f262_shared/persimmon/train-00003-of-00007_10207.jpg,persimmon,0.2937,0.0493,1
+f262_shared/persimmon/train-00003-of-00007_10504.jpg,persimmon,0.2421,0.0783,1
+f262_shared/persimmon/train-00003-of-00007_10149.jpg,persimmon,0.4293,0.4635,1
+f262_shared/persimmon/train-00003-of-00007_10123.jpg,persimmon,0.4506,0.0588,1
+f262_shared/persimmon/train-00003-of-00007_10262.jpg,persimmon,0.1467,1.0403,0
+f262_shared/persimmon/train-00003-of-00007_10186.jpg,persimmon,0.53,0.0501,1
+f262_shared/persimmon/train-00003-of-00007_10234.jpg,persimmon,0.4196,0.0492,1
+f262_shared/persimmon/train-00003-of-00007_10490.jpg,persimmon,0.6777,0.0978,1
+f262_shared/persimmon/train-00003-of-00007_10514.jpg,persimmon,0.3541,0.4906,1
+f262_shared/persimmon/train-00003-of-00007_10040.jpg,persimmon,0.6739,0.284,1
+f262_shared/persimmon/train-00003-of-00007_10756.jpg,persimmon,0.3094,0.0462,1
+f262_shared/pineapple/train-00001-of-00007_16484.jpg,pineapple,0.2198,0.0675,1
+f262_shared/pineapple/train-00001-of-00007_16804.jpg,pineapple,0.025,3.362,0
+f262_shared/pineapple/train-00001-of-00007_17296.jpg,pineapple,0.1431,0.388,1
+f262_shared/pineapple/train-00001-of-00007_17055.jpg,pineapple,0.1844,0.2951,1
+f262_shared/pineapple/train-00001-of-00007_16610.jpg,pineapple,0.3605,1.0855,0
+f262_shared/pineapple/train-00001-of-00007_16691.jpg,pineapple,0.2285,0.1497,1
+f262_shared/pineapple/train-00001-of-00007_16648.jpg,pineapple,0.1304,0.2087,1
+f262_shared/pineapple/train-00001-of-00007_16741.jpg,pineapple,0.4258,0.0553,1
+f262_shared/pineapple/train-00001-of-00007_16855.jpg,pineapple,0.2659,0.41,1
+f262_shared/pineapple/train-00001-of-00007_16584.jpg,pineapple,0.2837,0.4547,1
+f262_shared/pineapple/train-00001-of-00007_17144.jpg,pineapple,0.0707,0.9621,0
+f262_shared/pineapple/train-00001-of-00007_16852.jpg,pineapple,0.4051,1.4315,0
+f262_shared/pineapple/train-00001-of-00007_17309.jpg,pineapple,0.0692,1.2289,0
+f262_shared/pineapple/train-00001-of-00007_17096.jpg,pineapple,0.533,0.6885,0
+f262_shared/pineapple/train-00001-of-00007_16735.jpg,pineapple,0.3229,0.0988,1
+f262_shared/pineapple/train-00001-of-00007_16728.jpg,pineapple,0.0755,4.0852,0
+f262_shared/pineapple/train-00001-of-00007_16706.jpg,pineapple,0.1141,2.3533,0
+f262_shared/pineapple/train-00001-of-00007_17090.jpg,pineapple,0.6252,0.2026,1
+f262_shared/pineapple/train-00001-of-00007_17312.jpg,pineapple,0.0042,29.7709,0
+f262_shared/pineapple/train-00001-of-00007_16470.jpg,pineapple,0.0963,1.2581,0
+f262_shared/pineapple/train-00001-of-00007_16607.jpg,pineapple,0.6993,0.0968,1
+f262_shared/pineapple/train-00001-of-00007_16920.jpg,pineapple,0.0911,0.2897,1
+f262_shared/pineapple/train-00001-of-00007_16439.jpg,pineapple,0.0016,74.8095,0
+f262_shared/pineapple/train-00001-of-00007_17047.jpg,pineapple,0.3618,0.3495,1
+f262_shared/pineapple/train-00001-of-00007_16805.jpg,pineapple,0.0853,0.1789,1
+f262_shared/pineapple/train-00001-of-00007_16901.jpg,pineapple,0.0042,11.1419,0
+f262_shared/pineapple/train-00001-of-00007_16409.jpg,pineapple,0.0666,1.321,0
+f262_shared/pineapple/train-00001-of-00007_16959.jpg,pineapple,0.1287,0.0716,1
+f262_shared/pineapple/train-00001-of-00007_16650.jpg,pineapple,0.0495,0.7415,0
+f262_shared/pineapple/train-00001-of-00007_16886.jpg,pineapple,0.3288,0.1649,1
+f262_shared/pineapple/train-00001-of-00007_17280.jpg,pineapple,0.0026,33.6938,0
+f262_shared/pineapple/train-00001-of-00007_17147.jpg,pineapple,0.0027,50.6811,0
+f262_shared/pineapple/train-00001-of-00007_16556.jpg,pineapple,0.2538,0.1797,1
+f262_shared/pineapple/train-00001-of-00007_16767.jpg,pineapple,0.005,13.6225,0
+f262_shared/pineapple/train-00001-of-00007_16961.jpg,pineapple,0.2895,0.1368,1
+f262_shared/pineapple/train-00001-of-00007_16588.jpg,pineapple,0.0141,6.9223,0
+f262_shared/pineapple/train-00001-of-00007_16864.jpg,pineapple,0.0364,0.364,1
+f262_shared/pineapple/train-00001-of-00007_17190.jpg,pineapple,0.119,0.2639,1
+f262_shared/pineapple/train-00001-of-00007_16481.jpg,pineapple,0.2428,1.5517,0
+f262_shared/pineapple/train-00001-of-00007_17326.jpg,pineapple,0.1496,0.5819,0
+f262_shared/pomegranate/train-00001-of-00007_12988.jpg,pomegranate,0.1106,0.3911,1
+f262_shared/pomegranate/train-00001-of-00007_12958.jpg,pomegranate,0.3385,0.0534,1
+f262_shared/pomegranate/train-00001-of-00007_12972.jpg,pomegranate,0.3608,0.0577,1
+f262_shared/pomegranate/train-00001-of-00007_12794.jpg,pomegranate,0.0413,3.2096,0
+f262_shared/pomegranate/train-00001-of-00007_13672.jpg,pomegranate,0.3382,0.0782,1
+f262_shared/pomegranate/train-00001-of-00007_13636.jpg,pomegranate,0.0971,0.1138,1
+f262_shared/pomegranate/train-00001-of-00007_13379.jpg,pomegranate,0.2393,0.0521,1
+f262_shared/pomegranate/train-00001-of-00007_13603.jpg,pomegranate,0.0385,0.3713,1
+f262_shared/pomegranate/train-00001-of-00007_13512.jpg,pomegranate,0.2455,0.3274,1
+f262_shared/pomegranate/train-00001-of-00007_12715.jpg,pomegranate,0.1929,0.0593,1
+f262_shared/pomegranate/train-00001-of-00007_13620.jpg,pomegranate,0.3869,0.117,1
+f262_shared/pomegranate/train-00001-of-00007_12731.jpg,pomegranate,0.2667,0.0602,1
+f262_shared/pomegranate/train-00001-of-00007_12965.jpg,pomegranate,0.3734,0.0592,1
+f262_shared/pomegranate/train-00001-of-00007_13428.jpg,pomegranate,0.1631,0.5853,0
+f262_shared/pomegranate/train-00001-of-00007_13114.jpg,pomegranate,0.1728,0.4481,1
+f262_shared/pomegranate/train-00001-of-00007_12757.jpg,pomegranate,0.0232,0.1848,1
+f262_shared/pomegranate/train-00001-of-00007_13552.jpg,pomegranate,0.2285,0.0988,1
+f262_shared/pomegranate/train-00001-of-00007_12874.jpg,pomegranate,0.0925,0.067,1
+f262_shared/pomegranate/train-00001-of-00007_13331.jpg,pomegranate,0.1316,0.7541,0
+f262_shared/pomegranate/train-00001-of-00007_13632.jpg,pomegranate,0.1653,0.1098,1
+f262_shared/pomegranate/train-00001-of-00007_13225.jpg,pomegranate,0.1781,0.0952,1
+f262_shared/pomegranate/train-00001-of-00007_12679.jpg,pomegranate,0.1365,0.1468,1
+f262_shared/pomegranate/train-00001-of-00007_12696.jpg,pomegranate,0.5768,0.0464,1
+f262_shared/pomegranate/train-00001-of-00007_13680.jpg,pomegranate,0.1249,0.1999,1
+f262_shared/pomegranate/train-00001-of-00007_12694.jpg,pomegranate,0.4024,0.0672,1
+f262_shared/pomegranate/train-00001-of-00007_13307.jpg,pomegranate,0.0082,11.3821,0
+f262_shared/pomegranate/train-00001-of-00007_13517.jpg,pomegranate,0.0789,0.7486,0
+f262_shared/pomegranate/train-00001-of-00007_12993.jpg,pomegranate,0.0063,1.7974,0
+f262_shared/pomegranate/train-00001-of-00007_12760.jpg,pomegranate,0.2254,0.063,1
+f262_shared/pomegranate/train-00001-of-00007_12931.jpg,pomegranate,0.3033,0.0758,1
+f262_shared/pomegranate/train-00001-of-00007_13176.jpg,pomegranate,0.0686,0.956,0
+f262_shared/pomegranate/train-00001-of-00007_13677.jpg,pomegranate,0.3422,0.0608,1
+f262_shared/pomegranate/train-00001-of-00007_13207.jpg,pomegranate,0.0961,0.2054,1
+f262_shared/pomegranate/train-00001-of-00007_13516.jpg,pomegranate,0.2727,0.0445,1
+f262_shared/pomegranate/train-00001-of-00007_13084.jpg,pomegranate,0.1261,0.7594,0
+f262_shared/pomegranate/train-00001-of-00007_13362.jpg,pomegranate,0.4097,0.1146,1
+f262_shared/pomegranate/train-00001-of-00007_13003.jpg,pomegranate,0.6939,0.0242,1
+f262_shared/pomegranate/train-00001-of-00007_13419.jpg,pomegranate,0.0947,0.1153,1
+f262_shared/pomegranate/train-00001-of-00007_13300.jpg,pomegranate,0.1537,0.0656,1
+f262_shared/pomegranate/train-00001-of-00007_12896.jpg,pomegranate,0.0536,0.1154,1
+f262_shared/pomelo/train-00003-of-00007_22564.jpg,pomelo,0.2371,0.2432,1
+f262_shared/pomelo/train-00003-of-00007_22912.jpg,pomelo,0.0,2049.1079,0
+f262_shared/pomelo/train-00003-of-00007_23384.jpg,pomelo,0.3743,0.0601,1
+f262_shared/pomelo/train-00003-of-00007_23230.jpg,pomelo,0.4781,0.0532,1
+f262_shared/pomelo/train-00003-of-00007_23130.jpg,pomelo,0.083,0.0915,1
+f262_shared/pomelo/train-00003-of-00007_23271.jpg,pomelo,0.2626,0.0551,1
+f262_shared/pomelo/train-00003-of-00007_23049.jpg,pomelo,0.3354,0.0878,1
+f262_shared/pomelo/train-00003-of-00007_23477.jpg,pomelo,0.5006,0.3797,1
+f262_shared/pomelo/train-00003-of-00007_23236.jpg,pomelo,0.3162,0.0627,1
+f262_shared/pomelo/train-00003-of-00007_23044.jpg,pomelo,0.5202,0.0476,1
+f262_shared/pomelo/train-00003-of-00007_23246.jpg,pomelo,0.0419,1.0941,0
+f262_shared/pomelo/train-00003-of-00007_22980.jpg,pomelo,0.1643,0.0812,1
+f262_shared/pomelo/train-00003-of-00007_22586.jpg,pomelo,0.4711,0.055,1
+f262_shared/pomelo/train-00003-of-00007_23184.jpg,pomelo,0.0205,2.2597,0
+f262_shared/pomelo/train-00003-of-00007_23202.jpg,pomelo,0.3969,0.0495,1
+f262_shared/pomelo/train-00003-of-00007_22893.jpg,pomelo,0.1534,0.1593,1
+f262_shared/pomelo/train-00003-of-00007_23415.jpg,pomelo,0.2591,0.1948,1
+f262_shared/pomelo/train-00003-of-00007_22918.jpg,pomelo,0.059,0.7329,0
+f262_shared/pomelo/train-00003-of-00007_22739.jpg,pomelo,0.4541,0.5572,0
+f262_shared/pomelo/train-00003-of-00007_23096.jpg,pomelo,0.432,0.0539,1
+f262_shared/pomelo/train-00003-of-00007_23478.jpg,pomelo,0.4648,0.0366,1
+f262_shared/pomelo/train-00003-of-00007_22796.jpg,pomelo,0.0484,0.4938,1
+f262_shared/pomelo/train-00003-of-00007_23107.jpg,pomelo,0.5019,0.4982,1
+f262_shared/pomelo/train-00003-of-00007_23189.jpg,pomelo,0.1728,0.0543,1
+f262_shared/pomelo/train-00003-of-00007_23078.jpg,pomelo,0.3766,0.0455,1
+f262_shared/pomelo/train-00003-of-00007_22894.jpg,pomelo,0.1301,0.0672,1
+f262_shared/pomelo/train-00003-of-00007_23346.jpg,pomelo,0.0819,0.2161,1
+f262_shared/pomelo/train-00003-of-00007_22962.jpg,pomelo,0.4795,0.0474,1
+f262_shared/pomelo/train-00003-of-00007_23090.jpg,pomelo,0.001,77.6829,0
+f262_shared/pomelo/train-00003-of-00007_23406.jpg,pomelo,0.4592,0.0517,1
+f262_shared/pomelo/train-00003-of-00007_23314.jpg,pomelo,0.1061,0.161,1
+f262_shared/pomelo/train-00003-of-00007_22606.jpg,pomelo,0.2342,0.0594,1
+f262_shared/pomelo/train-00003-of-00007_23190.jpg,pomelo,0.3555,0.7041,0
+f262_shared/pomelo/train-00003-of-00007_23199.jpg,pomelo,0.1495,0.42,1
+f262_shared/pomelo/train-00003-of-00007_23426.jpg,pomelo,0.5826,0.1407,1
+f262_shared/pomelo/train-00003-of-00007_23310.jpg,pomelo,0.1232,0.0784,1
+f262_shared/pomelo/train-00003-of-00007_23337.jpg,pomelo,0.6329,0.0319,1
+f262_shared/pomelo/train-00003-of-00007_22548.jpg,pomelo,0.3234,0.0962,1
+f262_shared/pomelo/train-00003-of-00007_22982.jpg,pomelo,0.5365,0.046,1
+f262_shared/pomelo/train-00003-of-00007_23020.jpg,pomelo,0.0465,2.7923,0
+f262_shared/prikly pear/train-00001-of-00007_25452.jpg,prikly pear,0.5774,0.0872,1
+f262_shared/prikly pear/train-00001-of-00007_25426.jpg,prikly pear,0.1878,0.4652,1
+f262_shared/prikly pear/train-00001-of-00007_26295.jpg,prikly pear,0.0205,2.2708,0
+f262_shared/prikly pear/train-00001-of-00007_25650.jpg,prikly pear,0.1287,0.0539,1
+f262_shared/prikly pear/train-00001-of-00007_26296.jpg,prikly pear,0.3491,0.5122,0
+f262_shared/prikly pear/train-00001-of-00007_26137.jpg,prikly pear,0.3619,1.1079,0
+f262_shared/prikly pear/train-00001-of-00007_25602.jpg,prikly pear,0.1745,0.0761,1
+f262_shared/prikly pear/train-00001-of-00007_26036.jpg,prikly pear,0.4591,0.0689,1
+f262_shared/prikly pear/train-00001-of-00007_25604.jpg,prikly pear,0.0074,9.9595,0
+f262_shared/prikly pear/train-00001-of-00007_25880.jpg,prikly pear,0.2252,0.077,1
+f262_shared/prikly pear/train-00001-of-00007_25595.jpg,prikly pear,0.1791,1.9644,0
+f262_shared/prikly pear/train-00001-of-00007_25849.jpg,prikly pear,0.0148,1.0577,0
+f262_shared/prikly pear/train-00001-of-00007_26189.jpg,prikly pear,0.0102,5.7157,0
+f262_shared/prikly pear/train-00001-of-00007_25812.jpg,prikly pear,0.4339,0.6897,0
+f262_shared/prikly pear/train-00001-of-00007_25786.jpg,prikly pear,0.4303,0.0676,1
+f262_shared/prikly pear/train-00001-of-00007_25903.jpg,prikly pear,0.1667,0.3169,1
+f262_shared/prikly pear/train-00001-of-00007_25794.jpg,prikly pear,0.1812,2.6546,0
+f262_shared/prikly pear/train-00001-of-00007_26275.jpg,prikly pear,0.3655,0.0909,1
+f262_shared/prikly pear/train-00001-of-00007_25347.jpg,prikly pear,0.0588,0.3613,1
+f262_shared/prikly pear/train-00001-of-00007_25425.jpg,prikly pear,0.0833,2.1466,0
+f262_shared/prikly pear/train-00001-of-00007_26298.jpg,prikly pear,0.3334,0.411,1
+f262_shared/prikly pear/train-00001-of-00007_26028.jpg,prikly pear,0.3035,0.0798,1
+f262_shared/prikly pear/train-00001-of-00007_25709.jpg,prikly pear,0.135,2.6759,0
+f262_shared/prikly pear/train-00001-of-00007_26117.jpg,prikly pear,0.1661,0.1227,1
+f262_shared/prikly pear/train-00001-of-00007_25625.jpg,prikly pear,0.0135,8.5739,0
+f262_shared/prikly pear/train-00001-of-00007_25764.jpg,prikly pear,0.0304,3.2817,0
+f262_shared/prikly pear/train-00001-of-00007_25942.jpg,prikly pear,0.3878,0.5245,0
+f262_shared/prikly pear/train-00001-of-00007_25723.jpg,prikly pear,0.058,2.5558,0
+f262_shared/prikly pear/train-00001-of-00007_25954.jpg,prikly pear,0.1157,0.1731,1
+f262_shared/prikly pear/train-00001-of-00007_26213.jpg,prikly pear,0.7459,0.3619,1
+f262_shared/prikly pear/train-00001-of-00007_25921.jpg,prikly pear,0.6261,0.3205,1
+f262_shared/prikly pear/train-00001-of-00007_26220.jpg,prikly pear,0.3882,0.1329,1
+f262_shared/prikly pear/train-00001-of-00007_26215.jpg,prikly pear,0.0,141.0,0
+f262_shared/prikly pear/train-00001-of-00007_25770.jpg,prikly pear,0.2657,0.2047,1
+f262_shared/prikly pear/train-00001-of-00007_25528.jpg,prikly pear,0.0727,0.1944,1
+f262_shared/prikly pear/train-00001-of-00007_26123.jpg,prikly pear,0.118,0.9063,0
+f262_shared/prikly pear/train-00001-of-00007_26077.jpg,prikly pear,0.0814,1.1532,0
+f262_shared/prikly pear/train-00001-of-00007_26060.jpg,prikly pear,0.2189,0.5011,0
+f262_shared/prikly pear/train-00001-of-00007_25796.jpg,prikly pear,0.06,0.123,1
+f262_shared/prikly pear/train-00001-of-00007_26319.jpg,prikly pear,0.0011,62.7091,0
+f262_shared/quince/train-00000-of-00007_5885.jpg,quince,0.0366,0.3396,1
+f262_shared/quince/train-00000-of-00007_6004.jpg,quince,0.3492,0.0672,1
+f262_shared/quince/train-00000-of-00007_5846.jpg,quince,0.1385,1.5839,0
+f262_shared/quince/train-00000-of-00007_6033.jpg,quince,0.3005,0.0708,1
+f262_shared/quince/train-00000-of-00007_5547.jpg,quince,0.1131,1.8543,0
+f262_shared/quince/train-00000-of-00007_5759.jpg,quince,0.0964,0.4105,1
+f262_shared/quince/train-00000-of-00007_5892.jpg,quince,0.3885,0.0876,1
+f262_shared/quince/train-00000-of-00007_5748.jpg,quince,0.398,0.0408,1
+f262_shared/quince/train-00000-of-00007_5534.jpg,quince,0.0347,0.1455,1
+f262_shared/quince/train-00000-of-00007_6280.jpg,quince,0.3002,0.1073,1
+f262_shared/quince/train-00000-of-00007_5730.jpg,quince,0.2215,0.0499,1
+f262_shared/quince/train-00000-of-00007_5816.jpg,quince,0.6379,0.0494,1
+f262_shared/quince/train-00000-of-00007_5825.jpg,quince,0.55,0.0974,1
+f262_shared/quince/train-00000-of-00007_5990.jpg,quince,0.1452,0.4277,1
+f262_shared/quince/train-00000-of-00007_6180.jpg,quince,0.3403,0.2194,1
+f262_shared/quince/train-00000-of-00007_6290.jpg,quince,0.1988,0.055,1
+f262_shared/quince/train-00000-of-00007_6268.jpg,quince,0.249,1.5269,0
+f262_shared/quince/train-00000-of-00007_5448.jpg,quince,0.6517,0.0626,1
+f262_shared/quince/train-00000-of-00007_5911.jpg,quince,0.4446,0.173,1
+f262_shared/quince/train-00000-of-00007_5950.jpg,quince,0.1959,0.1587,1
+f262_shared/quince/train-00000-of-00007_5552.jpg,quince,0.1161,0.2025,1
+f262_shared/quince/train-00000-of-00007_5453.jpg,quince,0.0926,0.5304,0
+f262_shared/quince/train-00000-of-00007_5915.jpg,quince,0.2884,0.0445,1
+f262_shared/quince/train-00000-of-00007_6285.jpg,quince,0.0226,0.2016,1
+f262_shared/quince/train-00000-of-00007_6041.jpg,quince,0.0773,0.2737,1
+f262_shared/quince/train-00000-of-00007_5497.jpg,quince,0.3469,0.0591,1
+f262_shared/quince/train-00000-of-00007_6137.jpg,quince,0.543,0.0691,1
+f262_shared/quince/train-00000-of-00007_6391.jpg,quince,0.0843,3.8711,0
+f262_shared/quince/train-00000-of-00007_6225.jpg,quince,0.0109,0.5466,0
+f262_shared/quince/train-00000-of-00007_5998.jpg,quince,0.1787,0.2172,1
+f262_shared/quince/train-00000-of-00007_6202.jpg,quince,0.1048,1.3241,0
+f262_shared/quince/train-00000-of-00007_5617.jpg,quince,0.0597,1.0829,0
+f262_shared/quince/train-00000-of-00007_5924.jpg,quince,0.0434,0.4859,1
+f262_shared/quince/train-00000-of-00007_5475.jpg,quince,0.2943,0.1055,1
+f262_shared/quince/train-00000-of-00007_5635.jpg,quince,0.2406,0.0465,1
+f262_shared/quince/train-00000-of-00007_5861.jpg,quince,0.1777,0.3997,1
+f262_shared/quince/train-00000-of-00007_6025.jpg,quince,0.0179,3.2077,0
+f262_shared/quince/train-00000-of-00007_6006.jpg,quince,0.4519,0.1,1
+f262_shared/quince/train-00000-of-00007_5826.jpg,quince,0.4973,0.0604,1
+f262_shared/quince/train-00000-of-00007_5888.jpg,quince,0.0896,0.1442,1
+f262_shared/rambutan/train-00003-of-00007_8363.jpg,rambutan,0.1034,0.5181,0
+f262_shared/rambutan/train-00003-of-00007_7815.jpg,rambutan,0.0585,0.4828,1
+f262_shared/rambutan/train-00003-of-00007_8382.jpg,rambutan,0.1513,0.086,1
+f262_shared/rambutan/train-00003-of-00007_8125.jpg,rambutan,0.1351,1.0047,0
+f262_shared/rambutan/train-00003-of-00007_8369.jpg,rambutan,0.4168,0.1992,1
+f262_shared/rambutan/train-00003-of-00007_8762.jpg,rambutan,0.0587,0.1668,1
+f262_shared/rambutan/train-00003-of-00007_8376.jpg,rambutan,0.3744,0.3478,1
+f262_shared/rambutan/train-00003-of-00007_8728.jpg,rambutan,0.0178,1.8255,0
+f262_shared/rambutan/train-00003-of-00007_8842.jpg,rambutan,0.2598,0.7358,0
+f262_shared/rambutan/train-00003-of-00007_7938.jpg,rambutan,0.0127,15.0348,0
+f262_shared/rambutan/train-00003-of-00007_8040.jpg,rambutan,0.2778,0.2091,1
+f262_shared/rambutan/train-00003-of-00007_8353.jpg,rambutan,0.1037,0.151,1
+f262_shared/rambutan/train-00003-of-00007_8599.jpg,rambutan,0.001,26.3023,0
+f262_shared/rambutan/train-00003-of-00007_7802.jpg,rambutan,0.0277,5.0316,0
+f262_shared/rambutan/train-00003-of-00007_8146.jpg,rambutan,0.0006,187.3667,0
+f262_shared/rambutan/train-00003-of-00007_8585.jpg,rambutan,0.0821,0.254,1
+f262_shared/rambutan/train-00003-of-00007_7973.jpg,rambutan,0.0689,7.8127,0
+f262_shared/rambutan/train-00003-of-00007_8545.jpg,rambutan,0.357,0.6087,0
+f262_shared/rambutan/train-00003-of-00007_8609.jpg,rambutan,0.5808,0.1715,1
+f262_shared/rambutan/train-00003-of-00007_7801.jpg,rambutan,0.1533,0.2551,1
+f262_shared/rambutan/train-00003-of-00007_7788.jpg,rambutan,0.2836,0.327,1
+f262_shared/rambutan/train-00003-of-00007_7925.jpg,rambutan,0.0111,5.8101,0
+f262_shared/rambutan/train-00003-of-00007_7894.jpg,rambutan,0.1753,0.2056,1
+f262_shared/rambutan/train-00003-of-00007_7823.jpg,rambutan,0.1232,0.1404,1
+f262_shared/rambutan/train-00003-of-00007_7872.jpg,rambutan,0.2577,0.2369,1
+f262_shared/rambutan/train-00003-of-00007_8438.jpg,rambutan,0.0015,35.8575,0
+f262_shared/rambutan/train-00003-of-00007_8046.jpg,rambutan,0.3471,0.155,1
+f262_shared/rambutan/train-00003-of-00007_7828.jpg,rambutan,0.3783,0.2018,1
+f262_shared/rambutan/train-00003-of-00007_7833.jpg,rambutan,0.0996,1.7145,0
+f262_shared/rambutan/train-00003-of-00007_8784.jpg,rambutan,0.0335,3.867,0
+f262_shared/rambutan/train-00003-of-00007_7887.jpg,rambutan,0.0396,0.9363,0
+f262_shared/rambutan/train-00003-of-00007_7826.jpg,rambutan,0.0081,25.2304,0
+f262_shared/rambutan/train-00003-of-00007_8008.jpg,rambutan,0.2528,0.7286,0
+f262_shared/rambutan/train-00003-of-00007_8701.jpg,rambutan,0.282,0.8871,0
+f262_shared/rambutan/train-00003-of-00007_8193.jpg,rambutan,0.3833,0.265,1
+f262_shared/rambutan/train-00003-of-00007_8093.jpg,rambutan,0.5614,0.1264,1
+f262_shared/rambutan/train-00003-of-00007_8789.jpg,rambutan,0.3643,0.7741,0
+f262_shared/rambutan/train-00003-of-00007_8195.jpg,rambutan,0.5038,0.1397,1
+f262_shared/rambutan/train-00003-of-00007_8235.jpg,rambutan,0.1317,0.1346,1
+f262_shared/rambutan/train-00003-of-00007_7864.jpg,rambutan,0.5321,0.2031,1
+f262_shared/raspberry/train-00005-of-00007_15486.jpg,raspberry,0.5447,0.1228,1
+f262_shared/raspberry/train-00005-of-00007_15560.jpg,raspberry,0.236,0.4737,1
+f262_shared/raspberry/train-00005-of-00007_15147.jpg,raspberry,0.0987,0.1658,1
+f262_shared/raspberry/train-00005-of-00007_15328.jpg,raspberry,0.3831,0.065,1
+f262_shared/raspberry/train-00005-of-00007_15157.jpg,raspberry,0.3778,0.0618,1
+f262_shared/raspberry/train-00005-of-00007_15425.jpg,raspberry,0.2485,0.1874,1
+f262_shared/raspberry/train-00005-of-00007_15619.jpg,raspberry,0.1217,0.1698,1
+f262_shared/raspberry/train-00005-of-00007_16120.jpg,raspberry,0.0189,1.1585,0
+f262_shared/raspberry/train-00005-of-00007_15603.jpg,raspberry,0.3061,0.1107,1
+f262_shared/raspberry/train-00005-of-00007_15583.jpg,raspberry,0.5226,0.367,1
+f262_shared/raspberry/train-00005-of-00007_15556.jpg,raspberry,0.0202,0.2523,1
+f262_shared/raspberry/train-00005-of-00007_15787.jpg,raspberry,0.0757,1.7476,0
+f262_shared/raspberry/train-00005-of-00007_15621.jpg,raspberry,0.3828,0.0831,1
+f262_shared/raspberry/train-00005-of-00007_15876.jpg,raspberry,0.6396,0.1387,1
+f262_shared/raspberry/train-00005-of-00007_15220.jpg,raspberry,0.003,10.5285,0
+f262_shared/raspberry/train-00005-of-00007_16022.jpg,raspberry,0.0591,0.4033,1
+f262_shared/raspberry/train-00005-of-00007_15522.jpg,raspberry,0.2577,0.0794,1
+f262_shared/raspberry/train-00005-of-00007_16100.jpg,raspberry,0.319,0.7894,0
+f262_shared/raspberry/train-00005-of-00007_15811.jpg,raspberry,0.3027,0.4324,1
+f262_shared/raspberry/train-00005-of-00007_15502.jpg,raspberry,0.2561,0.1358,1
+f262_shared/raspberry/train-00005-of-00007_15982.jpg,raspberry,0.3518,0.1397,1
+f262_shared/raspberry/train-00005-of-00007_15203.jpg,raspberry,0.0008,12.5926,0
+f262_shared/raspberry/train-00005-of-00007_16023.jpg,raspberry,0.3742,0.0566,1
+f262_shared/raspberry/train-00005-of-00007_15226.jpg,raspberry,0.2059,0.5086,0
+f262_shared/raspberry/train-00005-of-00007_15422.jpg,raspberry,0.0005,8.75,0
+f262_shared/raspberry/train-00005-of-00007_15505.jpg,raspberry,0.1293,1.1137,0
+f262_shared/raspberry/train-00005-of-00007_15367.jpg,raspberry,0.1069,0.1569,1
+f262_shared/raspberry/train-00005-of-00007_15471.jpg,raspberry,0.5,0.0704,1
+f262_shared/raspberry/train-00005-of-00007_15210.jpg,raspberry,0.3527,0.3087,1
+f262_shared/raspberry/train-00005-of-00007_15209.jpg,raspberry,0.0492,1.4509,0
+f262_shared/raspberry/train-00005-of-00007_15118.jpg,raspberry,0.3678,0.0706,1
+f262_shared/raspberry/train-00005-of-00007_15306.jpg,raspberry,0.0379,2.9747,0
+f262_shared/raspberry/train-00005-of-00007_15145.jpg,raspberry,0.0281,1.2244,0
+f262_shared/raspberry/train-00005-of-00007_15374.jpg,raspberry,0.0268,1.1098,0
+f262_shared/raspberry/train-00005-of-00007_15608.jpg,raspberry,0.1716,1.2569,0
+f262_shared/raspberry/train-00005-of-00007_15368.jpg,raspberry,0.0052,11.9127,0
+f262_shared/raspberry/train-00005-of-00007_16082.jpg,raspberry,0.4601,0.1168,1
+f262_shared/raspberry/train-00005-of-00007_15158.jpg,raspberry,0.1032,0.6989,0
+f262_shared/raspberry/train-00005-of-00007_15169.jpg,raspberry,0.0244,0.6916,0
+f262_shared/raspberry/train-00005-of-00007_15975.jpg,raspberry,0.2324,0.5158,0
+f262_shared/redcurrant/train-00003-of-00007_7086.jpg,redcurrant,0.0272,5.7743,0
+f262_shared/redcurrant/train-00003-of-00007_6777.jpg,redcurrant,0.3061,0.1116,1
+f262_shared/redcurrant/train-00003-of-00007_7444.jpg,redcurrant,0.4816,0.1984,1
+f262_shared/redcurrant/train-00003-of-00007_6989.jpg,redcurrant,0.0036,4.1905,0
+f262_shared/redcurrant/train-00003-of-00007_6776.jpg,redcurrant,0.4939,0.4184,1
+f262_shared/redcurrant/train-00003-of-00007_7750.jpg,redcurrant,0.0034,8.7309,0
+f262_shared/redcurrant/train-00003-of-00007_6779.jpg,redcurrant,0.0747,1.6266,0
+f262_shared/redcurrant/train-00003-of-00007_7090.jpg,redcurrant,0.3412,0.2047,1
+f262_shared/redcurrant/train-00003-of-00007_6953.jpg,redcurrant,0.0069,1.871,0
+f262_shared/redcurrant/train-00003-of-00007_7159.jpg,redcurrant,0.0038,36.1615,0
+f262_shared/redcurrant/train-00003-of-00007_6977.jpg,redcurrant,0.0136,1.2743,0
+f262_shared/redcurrant/train-00003-of-00007_7558.jpg,redcurrant,0.0164,4.4097,0
+f262_shared/redcurrant/train-00003-of-00007_7216.jpg,redcurrant,0.494,0.0393,1
+f262_shared/redcurrant/train-00003-of-00007_7763.jpg,redcurrant,0.2589,0.1182,1
+f262_shared/redcurrant/train-00003-of-00007_6867.jpg,redcurrant,0.0599,2.1917,0
+f262_shared/redcurrant/train-00003-of-00007_7668.jpg,redcurrant,0.0014,35.1138,0
+f262_shared/redcurrant/train-00003-of-00007_7204.jpg,redcurrant,0.0072,2.8552,0
+f262_shared/redcurrant/train-00003-of-00007_7261.jpg,redcurrant,0.0428,0.5012,0
+f262_shared/redcurrant/train-00003-of-00007_6880.jpg,redcurrant,0.014,14.4941,0
+f262_shared/redcurrant/train-00003-of-00007_7114.jpg,redcurrant,0.0031,28.0724,0
+f262_shared/redcurrant/train-00003-of-00007_7704.jpg,redcurrant,0.1895,0.1042,1
+f262_shared/redcurrant/train-00003-of-00007_7123.jpg,redcurrant,0.1228,0.1475,1
+f262_shared/redcurrant/train-00003-of-00007_6963.jpg,redcurrant,0.1018,0.2466,1
+f262_shared/redcurrant/train-00003-of-00007_7612.jpg,redcurrant,0.0017,3.6923,0
+f262_shared/redcurrant/train-00003-of-00007_7382.jpg,redcurrant,0.2984,0.1005,1
+f262_shared/redcurrant/train-00003-of-00007_7030.jpg,redcurrant,0.01,5.9401,0
+f262_shared/redcurrant/train-00003-of-00007_7710.jpg,redcurrant,0.653,0.2424,1
+f262_shared/redcurrant/train-00003-of-00007_6829.jpg,redcurrant,0.159,0.1096,1
+f262_shared/redcurrant/train-00003-of-00007_6864.jpg,redcurrant,0.0116,20.1385,0
+f262_shared/redcurrant/train-00003-of-00007_7684.jpg,redcurrant,0.2559,0.1176,1
+f262_shared/redcurrant/train-00003-of-00007_6917.jpg,redcurrant,0.2335,0.1306,1
+f262_shared/redcurrant/train-00003-of-00007_7192.jpg,redcurrant,0.4835,0.0835,1
+f262_shared/redcurrant/train-00003-of-00007_7214.jpg,redcurrant,0.0073,13.4247,0
+f262_shared/redcurrant/train-00003-of-00007_6827.jpg,redcurrant,0.2247,0.2317,1
+f262_shared/redcurrant/train-00003-of-00007_7277.jpg,redcurrant,0.0972,1.7012,0
+f262_shared/redcurrant/train-00003-of-00007_7512.jpg,redcurrant,0.004,15.775,0
+f262_shared/redcurrant/train-00003-of-00007_6876.jpg,redcurrant,0.0107,36.3346,0
+f262_shared/redcurrant/train-00003-of-00007_7583.jpg,redcurrant,0.1112,0.9494,0
+f262_shared/redcurrant/train-00003-of-00007_6930.jpg,redcurrant,0.0414,1.1139,0
+f262_shared/redcurrant/train-00003-of-00007_7578.jpg,redcurrant,0.0102,3.9129,0
+f262_shared/salak/train-00004-of-00007_2176.jpg,salak,0.1212,3.8203,0
+f262_shared/salak/train-00004-of-00007_2225.jpg,salak,0.6959,0.1338,1
+f262_shared/salak/train-00004-of-00007_1300.jpg,salak,0.1628,1.293,0
+f262_shared/salak/train-00004-of-00007_1956.jpg,salak,0.4702,0.0671,1
+f262_shared/salak/train-00004-of-00007_2274.jpg,salak,0.2912,2.1265,0
+f262_shared/salak/train-00004-of-00007_1625.jpg,salak,0.0987,1.5543,0
+f262_shared/salak/train-00004-of-00007_1619.jpg,salak,0.467,0.0643,1
+f262_shared/salak/train-00004-of-00007_1673.jpg,salak,0.3317,0.0854,1
+f262_shared/salak/train-00004-of-00007_2296.jpg,salak,0.3599,0.0588,1
+f262_shared/salak/train-00004-of-00007_1393.jpg,salak,0.5366,0.0788,1
+f262_shared/salak/train-00004-of-00007_1650.jpg,salak,0.5449,0.158,1
+f262_shared/salak/train-00004-of-00007_1659.jpg,salak,0.2708,0.1043,1
+f262_shared/salak/train-00004-of-00007_2258.jpg,salak,0.3998,0.0585,1
+f262_shared/salak/train-00004-of-00007_1377.jpg,salak,0.689,0.1516,1
+f262_shared/salak/train-00004-of-00007_1535.jpg,salak,0.3088,0.0699,1
+f262_shared/salak/train-00004-of-00007_2247.jpg,salak,0.175,0.091,1
+f262_shared/salak/train-00004-of-00007_1464.jpg,salak,0.5187,0.1073,1
+f262_shared/salak/train-00004-of-00007_2307.jpg,salak,0.2895,0.0593,1
+f262_shared/salak/train-00004-of-00007_2118.jpg,salak,0.304,0.6494,0
+f262_shared/salak/train-00004-of-00007_1517.jpg,salak,0.4994,0.0704,1
+f262_shared/salak/train-00004-of-00007_2017.jpg,salak,0.1392,1.3812,0
+f262_shared/salak/train-00004-of-00007_1511.jpg,salak,0.1884,0.1631,1
+f262_shared/salak/train-00004-of-00007_1551.jpg,salak,0.4507,0.0715,1
+f262_shared/salak/train-00004-of-00007_1476.jpg,salak,0.2735,0.1128,1
+f262_shared/salak/train-00004-of-00007_1848.jpg,salak,0.1642,0.4315,1
+f262_shared/salak/train-00004-of-00007_2252.jpg,salak,0.462,0.055,1
+f262_shared/salak/train-00004-of-00007_1306.jpg,salak,0.4074,0.0496,1
+f262_shared/salak/train-00004-of-00007_2079.jpg,salak,0.3426,0.058,1
+f262_shared/salak/train-00004-of-00007_2215.jpg,salak,0.0734,1.621,0
+f262_shared/salak/train-00004-of-00007_1958.jpg,salak,0.6187,0.047,1
+f262_shared/salak/train-00004-of-00007_1894.jpg,salak,0.5516,0.5272,0
+f262_shared/salak/train-00004-of-00007_1801.jpg,salak,0.0014,28.1846,0
+f262_shared/salak/train-00004-of-00007_1369.jpg,salak,0.3662,0.0442,1
+f262_shared/salak/train-00004-of-00007_2130.jpg,salak,0.26,0.0874,1
+f262_shared/salak/train-00004-of-00007_2065.jpg,salak,0.4055,1.4797,0
+f262_shared/salak/train-00004-of-00007_1739.jpg,salak,0.4706,0.1468,1
+f262_shared/salak/train-00004-of-00007_1933.jpg,salak,0.3783,0.0567,1
+f262_shared/salak/train-00004-of-00007_1450.jpg,salak,0.3128,0.0481,1
+f262_shared/salak/train-00004-of-00007_2104.jpg,salak,0.218,0.108,1
+f262_shared/salak/train-00004-of-00007_1576.jpg,salak,0.681,0.8807,0
+f262_shared/strawberry/train-00003-of-00007_5685.jpg,strawberry,0.0773,0.6423,0
+f262_shared/strawberry/train-00003-of-00007_5589.jpg,strawberry,0.6163,0.4115,1
+f262_shared/strawberry/train-00003-of-00007_5096.jpg,strawberry,0.0224,0.2016,1
+f262_shared/strawberry/train-00003-of-00007_5381.jpg,strawberry,0.023,9.7887,0
+f262_shared/strawberry/train-00003-of-00007_5260.jpg,strawberry,0.3643,0.066,1
+f262_shared/strawberry/train-00003-of-00007_4967.jpg,strawberry,0.3013,0.0809,1
+f262_shared/strawberry/train-00003-of-00007_5034.jpg,strawberry,0.449,0.0855,1
+f262_shared/strawberry/train-00003-of-00007_5350.jpg,strawberry,0.1136,0.0915,1
+f262_shared/strawberry/train-00003-of-00007_5512.jpg,strawberry,0.0106,4.1635,0
+f262_shared/strawberry/train-00003-of-00007_4844.jpg,strawberry,0.3971,0.7599,0
+f262_shared/strawberry/train-00003-of-00007_4899.jpg,strawberry,0.0656,0.2467,1
+f262_shared/strawberry/train-00003-of-00007_5048.jpg,strawberry,0.0025,2.7231,0
+f262_shared/strawberry/train-00003-of-00007_4878.jpg,strawberry,0.3896,0.0464,1
+f262_shared/strawberry/train-00003-of-00007_5247.jpg,strawberry,0.6451,0.0627,1
+f262_shared/strawberry/train-00003-of-00007_5677.jpg,strawberry,0.3281,0.1242,1
+f262_shared/strawberry/train-00003-of-00007_5476.jpg,strawberry,0.4196,0.0733,1
+f262_shared/strawberry/train-00003-of-00007_5473.jpg,strawberry,0.0856,0.8951,0
+f262_shared/strawberry/train-00003-of-00007_5498.jpg,strawberry,0.006,0.4452,0
+f262_shared/strawberry/train-00003-of-00007_4928.jpg,strawberry,0.3119,0.0967,1
+f262_shared/strawberry/train-00003-of-00007_5169.jpg,strawberry,0.0023,8.8957,0
+f262_shared/strawberry/train-00003-of-00007_5042.jpg,strawberry,0.2613,0.0739,1
+f262_shared/strawberry/train-00003-of-00007_5002.jpg,strawberry,0.1917,0.817,0
+f262_shared/strawberry/train-00003-of-00007_5531.jpg,strawberry,0.0881,0.1904,1
+f262_shared/strawberry/train-00003-of-00007_5205.jpg,strawberry,0.0594,3.9094,0
+f262_shared/strawberry/train-00003-of-00007_5185.jpg,strawberry,0.3962,0.0875,1
+f262_shared/strawberry/train-00003-of-00007_5577.jpg,strawberry,0.0609,6.239,0
+f262_shared/strawberry/train-00003-of-00007_4918.jpg,strawberry,0.2062,0.2631,1
+f262_shared/strawberry/train-00003-of-00007_5323.jpg,strawberry,0.0046,48.4854,0
+f262_shared/strawberry/train-00003-of-00007_5588.jpg,strawberry,0.5924,0.087,1
+f262_shared/strawberry/train-00003-of-00007_4934.jpg,strawberry,0.0077,0.8023,0
+f262_shared/strawberry/train-00003-of-00007_5375.jpg,strawberry,0.1139,0.1538,1
+f262_shared/strawberry/train-00003-of-00007_4776.jpg,strawberry,0.1179,0.0753,1
+f262_shared/strawberry/train-00003-of-00007_5451.jpg,strawberry,0.0089,0.5298,0
+f262_shared/strawberry/train-00003-of-00007_5640.jpg,strawberry,0.251,1.5035,0
+f262_shared/strawberry/train-00003-of-00007_5410.jpg,strawberry,0.0571,0.1424,1
+f262_shared/strawberry/train-00003-of-00007_5562.jpg,strawberry,0.2218,0.6324,0
+f262_shared/strawberry/train-00003-of-00007_4938.jpg,strawberry,0.0547,8.7637,0
+f262_shared/strawberry/train-00003-of-00007_4770.jpg,strawberry,0.4288,0.9455,0
+f262_shared/strawberry/train-00003-of-00007_5333.jpg,strawberry,0.0488,0.1641,1
+f262_shared/strawberry/train-00003-of-00007_5518.jpg,strawberry,0.144,0.7209,0
+f262_shared/tamarillo/train-00000-of-00007_16842.jpg,tamarillo,0.3496,0.1238,1
+f262_shared/tamarillo/train-00000-of-00007_16231.jpg,tamarillo,0.5543,0.233,1
+f262_shared/tamarillo/train-00000-of-00007_16820.jpg,tamarillo,0.5301,0.0538,1
+f262_shared/tamarillo/train-00000-of-00007_16848.jpg,tamarillo,0.3474,0.1203,1
+f262_shared/tamarillo/train-00000-of-00007_16408.jpg,tamarillo,0.1211,0.6125,0
+f262_shared/tamarillo/train-00000-of-00007_16253.jpg,tamarillo,0.1481,0.0502,1
+f262_shared/tamarillo/train-00000-of-00007_16734.jpg,tamarillo,0.2516,0.11,1
+f262_shared/tamarillo/train-00000-of-00007_16139.jpg,tamarillo,0.4626,0.1227,1
+f262_shared/tamarillo/train-00000-of-00007_16393.jpg,tamarillo,0.2379,0.0904,1
+f262_shared/tamarillo/train-00000-of-00007_16232.jpg,tamarillo,0.266,0.1096,1
+f262_shared/tamarillo/train-00000-of-00007_16506.jpg,tamarillo,0.3013,0.0685,1
+f262_shared/tamarillo/train-00000-of-00007_16259.jpg,tamarillo,0.5065,0.0503,1
+f262_shared/tamarillo/train-00000-of-00007_16620.jpg,tamarillo,0.5245,0.3763,1
+f262_shared/tamarillo/train-00000-of-00007_16329.jpg,tamarillo,0.4354,0.0597,1
+f262_shared/tamarillo/train-00000-of-00007_16562.jpg,tamarillo,0.4155,0.0582,1
+f262_shared/tamarillo/train-00000-of-00007_16806.jpg,tamarillo,0.3376,0.0482,1
+f262_shared/tamarillo/train-00000-of-00007_16136.jpg,tamarillo,0.2369,0.0798,1
+f262_shared/tamarillo/train-00000-of-00007_16796.jpg,tamarillo,0.1673,0.1221,1
+f262_shared/tamarillo/train-00000-of-00007_16699.jpg,tamarillo,0.1893,1.5847,0
+f262_shared/tamarillo/train-00000-of-00007_16735.jpg,tamarillo,0.3512,0.0599,1
+f262_shared/tamarillo/train-00000-of-00007_16815.jpg,tamarillo,0.3695,0.2727,1
+f262_shared/tamarillo/train-00000-of-00007_16474.jpg,tamarillo,0.493,0.0639,1
+f262_shared/tamarillo/train-00000-of-00007_16154.jpg,tamarillo,0.1962,0.0684,1
+f262_shared/tamarillo/train-00000-of-00007_16491.jpg,tamarillo,0.4842,0.3463,1
+f262_shared/tamarillo/train-00000-of-00007_16164.jpg,tamarillo,0.0702,2.1599,0
+f262_shared/tamarillo/train-00000-of-00007_16756.jpg,tamarillo,0.4329,0.0993,1
+f262_shared/tamarillo/train-00000-of-00007_16217.jpg,tamarillo,0.2928,0.5192,0
+f262_shared/tamarillo/train-00000-of-00007_16640.jpg,tamarillo,0.3726,0.0544,1
+f262_shared/tamarillo/train-00000-of-00007_16615.jpg,tamarillo,0.3166,0.2307,1
+f262_shared/tamarillo/train-00000-of-00007_16695.jpg,tamarillo,0.4891,1.3798,0
+f262_shared/tamarillo/train-00000-of-00007_16786.jpg,tamarillo,0.3754,0.0726,1
+f262_shared/tamarillo/train-00000-of-00007_16649.jpg,tamarillo,0.562,0.2291,1
+f262_shared/tamarillo/train-00000-of-00007_16546.jpg,tamarillo,0.0059,86.5,0
+f262_shared/tamarillo/train-00000-of-00007_16117.jpg,tamarillo,0.2135,0.1011,1
+f262_shared/tamarillo/train-00000-of-00007_16396.jpg,tamarillo,0.2377,0.1973,1
+f262_shared/tamarillo/train-00000-of-00007_16219.jpg,tamarillo,0.2059,0.1236,1
+f262_shared/tamarillo/train-00000-of-00007_16415.jpg,tamarillo,0.0926,6.3209,0
+f262_shared/tamarillo/train-00000-of-00007_16557.jpg,tamarillo,0.2496,0.1007,1
+f262_shared/tamarillo/train-00000-of-00007_16637.jpg,tamarillo,0.0197,1.2844,0
+f262_shared/tamarillo/train-00000-of-00007_16160.jpg,tamarillo,0.003,181.3733,0
+f262_shared/tangelo/train-00004-of-00007_7685.jpg,tangelo,0.1679,0.1467,1
+f262_shared/tangelo/train-00004-of-00007_7813.jpg,tangelo,0.5486,0.0439,1
+f262_shared/tangelo/train-00004-of-00007_7805.jpg,tangelo,0.4905,0.1311,1
+f262_shared/tangelo/train-00004-of-00007_8194.jpg,tangelo,0.2309,0.0627,1
+f262_shared/tangelo/train-00004-of-00007_7717.jpg,tangelo,0.4864,0.3509,1
+f262_shared/tangelo/train-00004-of-00007_7918.jpg,tangelo,0.4384,0.2425,1
+f262_shared/tangelo/train-00004-of-00007_7749.jpg,tangelo,0.2572,0.1481,1
+f262_shared/tangelo/train-00004-of-00007_7956.jpg,tangelo,0.514,0.0553,1
+f262_shared/tangelo/train-00004-of-00007_8155.jpg,tangelo,0.3904,0.0417,1
+f262_shared/tangelo/train-00004-of-00007_7941.jpg,tangelo,0.494,0.0628,1
+f262_shared/tangelo/train-00004-of-00007_8014.jpg,tangelo,0.6509,0.7282,0
+f262_shared/tangelo/train-00004-of-00007_7763.jpg,tangelo,0.3649,0.0569,1
+f262_shared/tangelo/train-00004-of-00007_8217.jpg,tangelo,0.4781,0.0757,1
+f262_shared/tangelo/train-00004-of-00007_8039.jpg,tangelo,0.5238,0.0611,1
+f262_shared/tangelo/train-00004-of-00007_8093.jpg,tangelo,0.2304,0.0552,1
+f262_shared/tangelo/train-00004-of-00007_7712.jpg,tangelo,0.5384,1.0717,0
+f262_shared/tangelo/train-00004-of-00007_8036.jpg,tangelo,0.0931,0.1315,1
+f262_shared/tangelo/train-00004-of-00007_7967.jpg,tangelo,0.521,1.3021,0
+f262_shared/tangelo/train-00004-of-00007_8274.jpg,tangelo,0.1923,0.0682,1
+f262_shared/tangelo/train-00004-of-00007_7606.jpg,tangelo,0.1659,0.3283,1
+f262_shared/tangelo/train-00004-of-00007_8215.jpg,tangelo,0.6081,0.3301,1
+f262_shared/tangelo/train-00004-of-00007_8078.jpg,tangelo,0.3857,0.8692,0
+f262_shared/tangelo/train-00004-of-00007_7709.jpg,tangelo,0.3248,0.3482,1
+f262_shared/tangelo/train-00004-of-00007_7678.jpg,tangelo,0.5365,0.3975,1
+f262_shared/tangelo/train-00004-of-00007_8265.jpg,tangelo,0.0697,2.5541,0
+f262_shared/tangelo/train-00004-of-00007_8153.jpg,tangelo,0.312,0.0846,1
+f262_shared/tangelo/train-00004-of-00007_7977.jpg,tangelo,0.6731,0.0395,1
+f262_shared/tangelo/train-00004-of-00007_8200.jpg,tangelo,0.2838,0.0685,1
+f262_shared/tangelo/train-00004-of-00007_7688.jpg,tangelo,0.6841,0.1001,1
+f262_shared/tangelo/train-00004-of-00007_7745.jpg,tangelo,0.4652,0.8644,0
+f262_shared/tangelo/train-00004-of-00007_7757.jpg,tangelo,0.2971,0.0568,1
+f262_shared/tangelo/train-00004-of-00007_8094.jpg,tangelo,0.1842,0.0712,1
+f262_shared/tangelo/train-00004-of-00007_7920.jpg,tangelo,0.4929,0.0854,1
+f262_shared/tangelo/train-00004-of-00007_7975.jpg,tangelo,0.6371,0.0352,1
+f262_shared/tangelo/train-00004-of-00007_7637.jpg,tangelo,0.5036,0.056,1
+f262_shared/tangelo/train-00004-of-00007_8030.jpg,tangelo,0.5033,0.0567,1
+f262_shared/tangelo/train-00004-of-00007_7619.jpg,tangelo,0.5036,0.5988,0
+f262_shared/tangelo/train-00004-of-00007_7585.jpg,tangelo,0.6271,0.1241,1
+f262_shared/tangelo/train-00004-of-00007_7738.jpg,tangelo,0.2597,0.0717,1
+f262_shared/tangelo/train-00004-of-00007_7702.jpg,tangelo,0.2874,0.1117,1
+f262_shared/tomato/train-00000-of-00007_18081.jpg,tomato,0.0131,34.9057,0
+f262_shared/tomato/train-00000-of-00007_18436.jpg,tomato,0.1184,0.3425,1
+f262_shared/tomato/train-00000-of-00007_18289.jpg,tomato,0.4039,0.0547,1
+f262_shared/tomato/train-00000-of-00007_18656.jpg,tomato,0.2621,0.1321,1
+f262_shared/tomato/train-00000-of-00007_18581.jpg,tomato,0.0429,0.5673,0
+f262_shared/tomato/train-00000-of-00007_18473.jpg,tomato,0.2031,1.1013,0
+f262_shared/tomato/train-00000-of-00007_18281.jpg,tomato,0.3805,0.0539,1
+f262_shared/tomato/train-00000-of-00007_18492.jpg,tomato,0.2125,0.1118,1
+f262_shared/tomato/train-00000-of-00007_18797.jpg,tomato,0.3365,0.099,1
+f262_shared/tomato/train-00000-of-00007_18208.jpg,tomato,0.4935,0.3765,1
+f262_shared/tomato/train-00000-of-00007_18070.jpg,tomato,0.0739,1.5773,0
+f262_shared/tomato/train-00000-of-00007_18141.jpg,tomato,0.1726,2.1409,0
+f262_shared/tomato/train-00000-of-00007_18090.jpg,tomato,0.0204,0.5302,0
+f262_shared/tomato/train-00000-of-00007_17996.jpg,tomato,0.3587,0.8243,0
+f262_shared/tomato/train-00000-of-00007_18385.jpg,tomato,0.2372,0.3544,1
+f262_shared/tomato/train-00000-of-00007_18170.jpg,tomato,0.4443,0.0537,1
+f262_shared/tomato/train-00000-of-00007_18675.jpg,tomato,0.2345,2.5909,0
+f262_shared/tomato/train-00000-of-00007_18282.jpg,tomato,0.3788,0.7704,0
+f262_shared/tomato/train-00000-of-00007_18767.jpg,tomato,0.3527,0.0754,1
+f262_shared/tomato/train-00000-of-00007_18195.jpg,tomato,0.1227,0.1255,1
+f262_shared/tomato/train-00000-of-00007_18758.jpg,tomato,0.314,0.5515,0
+f262_shared/tomato/train-00000-of-00007_18197.jpg,tomato,0.4853,0.0754,1
+f262_shared/tomato/train-00000-of-00007_17906.jpg,tomato,0.4628,0.1505,1
+f262_shared/tomato/train-00000-of-00007_17941.jpg,tomato,0.3669,0.051,1
+f262_shared/tomato/train-00000-of-00007_18066.jpg,tomato,0.1637,0.0878,1
+f262_shared/tomato/train-00000-of-00007_18766.jpg,tomato,0.0009,14.5708,0
+f262_shared/tomato/train-00000-of-00007_18840.jpg,tomato,0.1245,0.5111,0
+f262_shared/tomato/train-00000-of-00007_18643.jpg,tomato,0.465,0.0489,1
+f262_shared/tomato/train-00000-of-00007_18247.jpg,tomato,0.1161,0.4146,1
+f262_shared/tomato/train-00000-of-00007_17989.jpg,tomato,0.2394,0.0841,1
+f262_shared/tomato/train-00000-of-00007_17929.jpg,tomato,0.6284,0.1128,1
+f262_shared/tomato/train-00000-of-00007_18627.jpg,tomato,0.5709,0.0613,1
+f262_shared/tomato/train-00000-of-00007_18599.jpg,tomato,0.0032,21.5031,0
+f262_shared/tomato/train-00000-of-00007_18696.jpg,tomato,0.4769,0.6116,0
+f262_shared/tomato/train-00000-of-00007_17930.jpg,tomato,0.4606,0.0552,1
+f262_shared/tomato/train-00000-of-00007_18320.jpg,tomato,0.5702,0.0673,1
+f262_shared/tomato/train-00000-of-00007_18061.jpg,tomato,0.088,1.9201,0
+f262_shared/tomato/train-00000-of-00007_18773.jpg,tomato,0.0073,0.3692,0
+f262_shared/tomato/train-00000-of-00007_18779.jpg,tomato,0.241,0.0917,1
+f262_shared/tomato/train-00000-of-00007_18616.jpg,tomato,0.0675,0.1718,1
+f262_shared/watermelon/train-00006-of-00007_25508.jpg,watermelon,0.3481,0.0581,1
+f262_shared/watermelon/train-00006-of-00007_25983.jpg,watermelon,0.2141,1.0342,0
+f262_shared/watermelon/train-00006-of-00007_25081.jpg,watermelon,0.1133,2.3874,0
+f262_shared/watermelon/train-00006-of-00007_25746.jpg,watermelon,0.1448,0.1143,1
+f262_shared/watermelon/train-00006-of-00007_25738.jpg,watermelon,0.5065,0.1096,1
+f262_shared/watermelon/train-00006-of-00007_25946.jpg,watermelon,0.5051,0.0391,1
+f262_shared/watermelon/train-00006-of-00007_25910.jpg,watermelon,0.3044,0.068,1
+f262_shared/watermelon/train-00006-of-00007_25791.jpg,watermelon,0.4952,0.0523,1
+f262_shared/watermelon/train-00006-of-00007_25491.jpg,watermelon,0.0808,0.1376,1
+f262_shared/watermelon/train-00006-of-00007_25083.jpg,watermelon,0.0259,19.1376,0
+f262_shared/watermelon/train-00006-of-00007_25979.jpg,watermelon,0.4585,0.0427,1
+f262_shared/watermelon/train-00006-of-00007_25679.jpg,watermelon,0.4411,0.0366,1
+f262_shared/watermelon/train-00006-of-00007_25136.jpg,watermelon,0.5675,0.4213,1
+f262_shared/watermelon/train-00006-of-00007_25171.jpg,watermelon,0.3403,0.0468,1
+f262_shared/watermelon/train-00006-of-00007_25789.jpg,watermelon,0.1837,0.3807,1
+f262_shared/watermelon/train-00006-of-00007_25935.jpg,watermelon,0.4029,0.0401,1
+f262_shared/watermelon/train-00006-of-00007_25892.jpg,watermelon,0.2888,0.0766,1
+f262_shared/watermelon/train-00006-of-00007_25267.jpg,watermelon,0.3718,0.037,1
+f262_shared/watermelon/train-00006-of-00007_25228.jpg,watermelon,0.158,1.3039,0
+f262_shared/watermelon/train-00006-of-00007_25234.jpg,watermelon,0.6397,0.0343,1
+f262_shared/watermelon/train-00006-of-00007_25656.jpg,watermelon,0.4108,0.0592,1
+f262_shared/watermelon/train-00006-of-00007_25373.jpg,watermelon,0.0743,0.1337,1
+f262_shared/watermelon/train-00006-of-00007_25425.jpg,watermelon,0.4609,0.0405,1
+f262_shared/watermelon/train-00006-of-00007_25344.jpg,watermelon,0.5872,1.1087,0
+f262_shared/watermelon/train-00006-of-00007_25564.jpg,watermelon,0.0216,6.0745,0
+f262_shared/watermelon/train-00006-of-00007_25044.jpg,watermelon,0.2458,0.0591,1
+f262_shared/watermelon/train-00006-of-00007_25610.jpg,watermelon,0.2209,0.1197,1
+f262_shared/watermelon/train-00006-of-00007_25895.jpg,watermelon,0.1752,0.1018,1
+f262_shared/watermelon/train-00006-of-00007_25569.jpg,watermelon,0.0647,0.1333,1
+f262_shared/watermelon/train-00006-of-00007_25684.jpg,watermelon,0.4136,0.0519,1
+f262_shared/watermelon/train-00006-of-00007_25418.jpg,watermelon,0.4111,0.0731,1
+f262_shared/watermelon/train-00006-of-00007_25560.jpg,watermelon,0.282,0.1549,1
+f262_shared/watermelon/train-00006-of-00007_25022.jpg,watermelon,0.1755,0.0588,1
+f262_shared/watermelon/train-00006-of-00007_25797.jpg,watermelon,0.0848,0.2107,1
+f262_shared/watermelon/train-00006-of-00007_25119.jpg,watermelon,0.2608,0.0484,1
+f262_shared/watermelon/train-00006-of-00007_25326.jpg,watermelon,0.3194,0.0933,1
+f262_shared/watermelon/train-00006-of-00007_25253.jpg,watermelon,0.5353,0.0708,1
+f262_shared/watermelon/train-00006-of-00007_25220.jpg,watermelon,0.4668,0.0759,1
+f262_shared/watermelon/train-00006-of-00007_25123.jpg,watermelon,0.1026,0.0849,1
+f262_shared/watermelon/train-00006-of-00007_25401.jpg,watermelon,0.5295,0.0466,1
+f262_shared/zucchini/train-00001-of-00007_157.jpg,zucchini,0.5207,0.0594,1
+f262_shared/zucchini/train-00001-of-00007_132.jpg,zucchini,0.4123,0.0563,1
+f262_shared/zucchini/train-00001-of-00007_282.jpg,zucchini,0.3295,0.0521,1
+f262_shared/zucchini/train-00001-of-00007_1022.jpg,zucchini,0.3917,0.0732,1
+f262_shared/zucchini/train-00001-of-00007_735.jpg,zucchini,0.4147,0.144,1
+f262_shared/zucchini/train-00001-of-00007_1033.jpg,zucchini,0.4621,0.0317,1
+f262_shared/zucchini/train-00001-of-00007_115.jpg,zucchini,0.3233,0.0764,1
+f262_shared/zucchini/train-00001-of-00007_233.jpg,zucchini,0.6437,0.0539,1
+f262_shared/zucchini/train-00001-of-00007_264.jpg,zucchini,0.3389,0.0545,1
+f262_shared/zucchini/train-00001-of-00007_452.jpg,zucchini,0.0,5423.9878,0
+f262_shared/zucchini/train-00001-of-00007_97.jpg,zucchini,0.5141,0.0732,1
+f262_shared/zucchini/train-00001-of-00007_242.jpg,zucchini,0.2676,1.0047,0
+f262_shared/zucchini/train-00001-of-00007_193.jpg,zucchini,0.3347,0.0872,1
+f262_shared/zucchini/train-00001-of-00007_459.jpg,zucchini,0.2289,0.1023,1
+f262_shared/zucchini/train-00001-of-00007_945.jpg,zucchini,0.1618,0.0901,1
+f262_shared/zucchini/train-00001-of-00007_244.jpg,zucchini,0.2209,0.1033,1
+f262_shared/zucchini/train-00001-of-00007_472.jpg,zucchini,0.0807,0.563,0
+f262_shared/zucchini/train-00001-of-00007_1089.jpg,zucchini,0.3748,0.1892,1
+f262_shared/zucchini/train-00001-of-00007_831.jpg,zucchini,0.3566,0.0773,1
+f262_shared/zucchini/train-00001-of-00007_202.jpg,zucchini,0.0294,14.4869,0
+f262_shared/zucchini/train-00001-of-00007_167.jpg,zucchini,0.1972,0.0956,1
+f262_shared/zucchini/train-00001-of-00007_368.jpg,zucchini,0.3422,0.0555,1
+f262_shared/zucchini/train-00001-of-00007_642.jpg,zucchini,0.2926,0.1941,1
+f262_shared/zucchini/train-00001-of-00007_999.jpg,zucchini,0.4105,0.0557,1
+f262_shared/zucchini/train-00001-of-00007_221.jpg,zucchini,0.3981,0.1025,1
+f262_shared/zucchini/train-00001-of-00007_710.jpg,zucchini,0.0636,11.3192,0
+f262_shared/zucchini/train-00001-of-00007_763.jpg,zucchini,0.0726,0.7819,0
+f262_shared/zucchini/train-00001-of-00007_339.jpg,zucchini,0.2757,0.066,1
+f262_shared/zucchini/train-00001-of-00007_930.jpg,zucchini,0.1155,1.7872,0
+f262_shared/zucchini/train-00001-of-00007_201.jpg,zucchini,0.1755,0.1874,1
+f262_shared/zucchini/train-00001-of-00007_920.jpg,zucchini,0.3516,0.0691,1
+f262_shared/zucchini/train-00001-of-00007_628.jpg,zucchini,0.1745,0.0856,1
+f262_shared/zucchini/train-00001-of-00007_1101.jpg,zucchini,0.1369,0.9764,0
+f262_shared/zucchini/train-00001-of-00007_295.jpg,zucchini,0.1898,0.0839,1
+f262_shared/zucchini/train-00001-of-00007_388.jpg,zucchini,0.3023,0.7025,0
+f262_shared/zucchini/train-00001-of-00007_671.jpg,zucchini,0.2765,0.1088,1
+f262_shared/zucchini/train-00001-of-00007_112.jpg,zucchini,0.2701,0.0974,1
+f262_shared/zucchini/train-00001-of-00007_966.jpg,zucchini,0.2887,0.0611,1
+f262_shared/zucchini/train-00001-of-00007_639.jpg,zucchini,0.0146,3.7383,0
+f262_shared/zucchini/train-00001-of-00007_216.jpg,zucchini,0.2955,0.0705,1

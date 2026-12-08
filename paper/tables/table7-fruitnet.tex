@@ -1,0 +1,38 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Second target domain: FruitNet~\citep{meshram2022fruitnet} (C8; inference only, no tuning or selection on
+FruitNet). 19{,}248 phone photographs of 6 of our 54 species (apple, banana, guava, lime, orange, pomegranate; the
+ambiguous \texttt{Mixed/Lemon} folder, 278 images, is excluded); pomegranate is 7{,}252 images, so class-balanced accuracy is
+also reported. Top-1$_{54}$: top-1 with the full 54-way head (as for Fruit-262); Macro$_{54}$: mean over the 6 species of the
+54-way per-species accuracy; Top-1$_{6}$: top-1 when the prediction is restricted to the 6 species present. Same
+source-val checkpoints as in Tables~\ref{tab:fixes} and~\ref{tab:target}, seeds 0--2 ($n{=}3$; seeds 3--9 were not
+evaluated on FruitNet); mean$\pm$std (\%). Best label-free value per column in bold. Full results (all settings, both
+macro variants, Good/Bad/Mixed quality folders) in Table~\ref{tab:app-fruitnet}.}
+\label{tab:fruitnet}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l ccc ccc}
+\toprule
+ & \multicolumn{3}{c}{ConvNeXt-T LP-FT} & \multicolumn{3}{c}{ResNet-50 LP-FT} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Top-1$_{54}$ & Macro$_{54}$ & Top-1$_{6}$ & Top-1$_{54}$ & Macro$_{54}$ & Top-1$_{6}$ \\
+\midrule
+\multicolumn{7}{l}{\emph{No target images}} \\
+ERM & 37.5$\pm$2.0 & 31.0$\pm$1.0 & \textbf{70.1}$\pm$0.3 & 25.7$\pm$0.6 & 30.4$\pm$0.7 & 32.0$\pm$0.4 \\
+ColorJitter & 34.8$\pm$4.0 & 32.2$\pm$1.6 & 66.0$\pm$1.4 & 10.7$\pm$0.6 & 14.0$\pm$0.8 & 20.5$\pm$1.1 \\
+WB emulator & 43.4$\pm$1.0 & 35.0$\pm$0.2 & 69.5$\pm$0.7 & 26.7$\pm$0.5 & 31.2$\pm$0.5 & 33.6$\pm$0.5 \\
+AugMix + JSD & 28.7$\pm$1.8 & 28.5$\pm$1.0 & 64.8$\pm$1.1 & 31.0$\pm$1.9 & 28.9$\pm$0.8 & 60.8$\pm$1.5 \\
+BG-Places + geom & 46.7$\pm$2.2 & \textbf{38.8}$\pm$2.3 & 68.8$\pm$0.3 & \textbf{40.2}$\pm$1.5 & \textbf{34.3}$\pm$1.6 & \textbf{64.0}$\pm$1.2 \\
+MixStyle & 18.3$\pm$0.3 & 23.5$\pm$0.3 & 31.1$\pm$1.1 & 16.0$\pm$7.9 & 20.0$\pm$8.6 & 21.5$\pm$8.9 \\
+AmpMix (Places) & 21.7$\pm$0.4 & 26.7$\pm$0.1 & 54.0$\pm$1.6 & 24.7$\pm$0.5 & 29.1$\pm$0.6 & 44.7$\pm$1.5 \\
+BG-Places only & \textbf{48.3}$\pm$1.3 & \textbf{38.8}$\pm$0.7 & 69.7$\pm$0.7 & 17.8$\pm$0.1 & 23.6$\pm$0.0 & 27.3$\pm$0.3 \\
+geom only & 44.2$\pm$1.1 & 34.5$\pm$0.7 & 69.1$\pm$0.4 & 23.2$\pm$2.3 & 25.6$\pm$2.1 & 43.9$\pm$2.9 \\
+\multicolumn{7}{l}{\emph{Unlabeled \emph{Fruit-262} images (UDA adapted to Fruit-262, not to FruitNet)}} \\
+DANN & 31.8$\pm$7.9 & 28.3$\pm$4.3 & 68.3$\pm$2.0 & 25.4$\pm$0.4 & 30.0$\pm$0.1 & 32.1$\pm$0.7 \\
+LMMD & 36.7$\pm$0.6 & 30.9$\pm$0.3 & 69.7$\pm$0.3 & 25.4$\pm$0.4 & 30.0$\pm$0.1 & 32.1$\pm$0.7 \\
+BG + geom + DANN & 43.0$\pm$4.8 & 36.2$\pm$3.4 & 70.8$\pm$1.3 & 41.0$\pm$4.1 & 32.6$\pm$3.2 & 66.4$\pm$1.7 \\
+BG + geom + LMMD & 37.0$\pm$9.2 & 32.6$\pm$4.7 & 67.9$\pm$2.6 & 34.6$\pm$14.3 & 29.2$\pm$6.9 & 57.8$\pm$13.2 \\
+\bottomrule
+\end{tabular}
+\end{table*}

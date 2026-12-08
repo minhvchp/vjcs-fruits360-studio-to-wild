@@ -1,0 +1,28 @@
+{
+ "exp_id": "C6-sar-ind-E5-placesgeom-cnxt-LP-FT-byfruit-s2",
+ "base": "E5-placesgeom-cnxt-LP-FT-byfruit-s2",
+ "tta": "sar",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "C6-sar-ind-E5-placesgeom-cnxt-LP-FT-byfruit-s2",
+   "family": "tta",
+   "method": "BG-Places+geom+SAR",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 2,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.67956,
+   "target_top1": 0.33499,
+   "target_macro_acc": 0.32491,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00269,
+   "target_n_collapsed": 15,
+   "target_ece": 0.41098,
+   "train_gpu_hours": 0.0154,
+   "infer_ms_per_img": 0.403
+  }
+ ]
+}

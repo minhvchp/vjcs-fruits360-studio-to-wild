@@ -1,0 +1,28 @@
+{
+ "exp_id": "C6-shot-ind-E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+ "base": "E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+ "tta": "shot",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "C6-shot-ind-E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+   "family": "tta",
+   "method": "BG-Places+geom+SHOT",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.70077,
+   "target_top1": 0.38251,
+   "target_macro_acc": 0.37705,
+   "target_worst_class_acc": 0.00198,
+   "target_worst5_acc": 0.01362,
+   "target_n_collapsed": 11,
+   "target_ece": 0.50399,
+   "train_gpu_hours": 0.1566,
+   "infer_ms_per_img": 0.4038
+  }
+ ]
+}

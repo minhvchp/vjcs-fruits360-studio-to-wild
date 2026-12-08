@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-t3a-ind-E5-placesgeom-r50-LP-FT-byfruit-s0",
+ "base": "E5-placesgeom-r50-LP-FT-byfruit-s0",
+ "tta": "t3a",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-t3a-ind-E5-placesgeom-r50-LP-FT-byfruit-s0",
+   "family": "tta",
+   "method": "BG-Places+geom+T3A",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.60429,
+   "target_top1": 0.34943,
+   "target_macro_acc": 0.34112,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.01401,
+   "target_n_collapsed": 7,
+   "target_ece": 0.0588,
+   "train_gpu_hours": 0.0048,
+   "infer_ms_per_img": 0.3865
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "exp_id": "E7-t3a-tra-E6-dann-placesgeom-cnxt-LP-FT-byfruit-s2",
+ "base": "E6-dann-placesgeom-cnxt-LP-FT-byfruit-s2",
+ "tta": "t3a",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E7-t3a-tra-E6-dann-placesgeom-cnxt-LP-FT-byfruit-s2",
+   "family": "tta",
+   "method": "BG-Places+geom+DANN+T3A",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 2,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.64119,
+   "target_top1": 0.30564,
+   "target_macro_acc": 0.30461,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.04519,
+   "target_n_collapsed": 2,
+   "target_ece": 0.14331,
+   "train_gpu_hours": 0.0091,
+   "infer_ms_per_img": 1.2029
+  }
+ ]
+}

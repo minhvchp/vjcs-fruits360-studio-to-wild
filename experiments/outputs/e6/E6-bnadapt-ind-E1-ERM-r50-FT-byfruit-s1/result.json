@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-bnadapt-ind-E1-ERM-r50-FT-byfruit-s1",
+ "base": "E1-ERM-r50-FT-byfruit-s1",
+ "tta": "bnadapt",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-bnadapt-ind-E1-ERM-r50-FT-byfruit-s1",
+   "family": "tta",
+   "method": "ERM+BN-adapt",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.62584,
+   "target_top1": 0.13259,
+   "target_macro_acc": 0.12862,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00039,
+   "target_n_collapsed": 22,
+   "target_ece": 0.37272,
+   "train_gpu_hours": 0.0045,
+   "infer_ms_per_img": 0.3314
+  }
+ ]
+}

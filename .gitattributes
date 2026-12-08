@@ -1,0 +1,7 @@
+# Store text files with LF in the repository and check them out with LF on every OS, so that tables/CSVs
+# regenerated on Windows (CRLF) or Linux (LF) compare equal with `git diff` / `git status`.
+* text=auto eol=lf
+*.sh text eol=lf
+*.npz binary
+*.png binary
+*.pdf binary

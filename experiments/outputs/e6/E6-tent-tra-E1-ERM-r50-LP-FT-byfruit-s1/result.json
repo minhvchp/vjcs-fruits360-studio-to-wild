@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-tent-tra-E1-ERM-r50-LP-FT-byfruit-s1",
+ "base": "E1-ERM-r50-LP-FT-byfruit-s1",
+ "tta": "tent",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-tent-tra-E1-ERM-r50-LP-FT-byfruit-s1",
+   "family": "tta",
+   "method": "ERM+Tent",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.63143,
+   "target_top1": 0.13735,
+   "target_macro_acc": 0.13144,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 33,
+   "target_ece": 0.3912,
+   "train_gpu_hours": 0.0064,
+   "infer_ms_per_img": 0.8488
+  }
+ ]
+}

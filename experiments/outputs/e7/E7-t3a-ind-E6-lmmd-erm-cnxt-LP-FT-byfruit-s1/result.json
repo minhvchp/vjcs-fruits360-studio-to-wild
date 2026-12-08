@@ -1,0 +1,28 @@
+{
+ "exp_id": "E7-t3a-ind-E6-lmmd-erm-cnxt-LP-FT-byfruit-s1",
+ "base": "E6-lmmd-erm-cnxt-LP-FT-byfruit-s1",
+ "tta": "t3a",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "E7-t3a-ind-E6-lmmd-erm-cnxt-LP-FT-byfruit-s1",
+   "family": "tta",
+   "method": "LMMD+T3A",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.59859,
+   "target_top1": 0.34888,
+   "target_macro_acc": 0.33871,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00886,
+   "target_n_collapsed": 8,
+   "target_ece": 0.13898,
+   "train_gpu_hours": 0.0059,
+   "infer_ms_per_img": 0.4652
+  }
+ ]
+}

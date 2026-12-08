@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-tent-tra-E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+ "base": "E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+ "tta": "tent",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-tent-tra-E5-placesgeom-cnxt-LP-FT-byfruit-s1",
+   "family": "tta",
+   "method": "BG-Places+geom+Tent",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.70077,
+   "target_top1": 0.15888,
+   "target_macro_acc": 0.15386,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00038,
+   "target_n_collapsed": 23,
+   "target_ece": 0.7152,
+   "train_gpu_hours": 0.0072,
+   "infer_ms_per_img": 0.9514
+  }
+ ]
+}

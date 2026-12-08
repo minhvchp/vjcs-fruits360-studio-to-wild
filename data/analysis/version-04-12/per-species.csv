@@ -1,0 +1,109 @@
+species,ERM,BG+geom,BG+geom+LMMD,backbone,finetune
+apple,68.38,57.59,33.89,ConvNeXt-T,LP-FT
+apricot,9.93,12.23,23.64,ConvNeXt-T,LP-FT
+avocado,63.08,76.87,73.45,ConvNeXt-T,LP-FT
+banana,88.30,89.62,89.79,ConvNeXt-T,LP-FT
+bell pepper,96.87,97.27,89.67,ConvNeXt-T,LP-FT
+black berry,21.59,25.72,37.29,ConvNeXt-T,LP-FT
+black mullberry,34.57,40.48,53.28,ConvNeXt-T,LP-FT
+blueberry,1.13,30.87,88.22,ConvNeXt-T,LP-FT
+cantaloupe,36.05,44.91,62.50,ConvNeXt-T,LP-FT
+cape gooseberry,5.29,21.23,16.67,ConvNeXt-T,LP-FT
+carambola,0.00,0.00,0.00,ConvNeXt-T,LP-FT
+cherimoya,97.55,96.77,91.67,ConvNeXt-T,LP-FT
+cherry,2.92,11.35,38.31,ConvNeXt-T,LP-FT
+clementine,13.92,1.33,18.29,ConvNeXt-T,LP-FT
+coconut,12.37,15.23,25.98,ConvNeXt-T,LP-FT
+date,6.45,29.14,54.96,ConvNeXt-T,LP-FT
+dragonfruit,47.68,57.40,69.18,ConvNeXt-T,LP-FT
+eggplant,23.72,38.01,84.98,ConvNeXt-T,LP-FT
+fig,95.26,89.46,91.50,ConvNeXt-T,LP-FT
+gooseberry,0.00,0.00,0.00,ConvNeXt-T,LP-FT
+grape,0.19,3.22,0.00,ConvNeXt-T,LP-FT
+grapefruit,15.74,26.28,21.34,ConvNeXt-T,LP-FT
+grenadilla,8.24,14.90,41.76,ConvNeXt-T,LP-FT
+guava,10.22,4.23,16.28,ConvNeXt-T,LP-FT
+kiwi,8.61,3.48,46.42,ConvNeXt-T,LP-FT
+kumquat,1.85,1.91,0.38,ConvNeXt-T,LP-FT
+lemon,21.67,4.55,11.33,ConvNeXt-T,LP-FT
+lime,50.03,55.64,39.08,ConvNeXt-T,LP-FT
+lychee,23.21,56.68,58.07,ConvNeXt-T,LP-FT
+mandarine,18.24,14.37,14.17,ConvNeXt-T,LP-FT
+mango,17.22,3.90,0.78,ConvNeXt-T,LP-FT
+mangosteen,31.46,16.52,51.12,ConvNeXt-T,LP-FT
+nectarine,0.78,4.13,34.88,ConvNeXt-T,LP-FT
+orange,0.81,4.06,9.89,ConvNeXt-T,LP-FT
+papaya,5.84,20.56,6.49,ConvNeXt-T,LP-FT
+passion fruit,0.65,1.69,0.00,ConvNeXt-T,LP-FT
+peanut,2.47,12.27,0.93,ConvNeXt-T,LP-FT
+pear,43.98,73.08,54.96,ConvNeXt-T,LP-FT
+persimmon,2.08,2.15,12.54,ConvNeXt-T,LP-FT
+pineapple,96.21,96.92,95.63,ConvNeXt-T,LP-FT
+pomegranate,83.56,57.27,60.95,ConvNeXt-T,LP-FT
+pomelo,38.21,38.41,23.25,ConvNeXt-T,LP-FT
+prikly pear,36.95,36.31,82.51,ConvNeXt-T,LP-FT
+quince,1.71,0.63,0.51,ConvNeXt-T,LP-FT
+rambutan,47.35,71.68,96.66,ConvNeXt-T,LP-FT
+raspberry,27.40,46.25,69.24,ConvNeXt-T,LP-FT
+redcurrant,2.03,0.79,0.00,ConvNeXt-T,LP-FT
+salak,16.29,37.83,85.42,ConvNeXt-T,LP-FT
+strawberry,97.34,96.34,93.68,ConvNeXt-T,LP-FT
+tamarillo,15.17,5.82,59.61,ConvNeXt-T,LP-FT
+tangelo,20.64,47.36,47.54,ConvNeXt-T,LP-FT
+tomato,76.87,58.67,44.73,ConvNeXt-T,LP-FT
+watermelon,61.27,58.27,69.73,ConvNeXt-T,LP-FT
+zucchini,59.80,54.65,91.62,ConvNeXt-T,LP-FT
+apple,87.32,56.37,30.18,ResNet-50,LP-FT
+apricot,3.55,8.16,16.73,ResNet-50,LP-FT
+avocado,42.11,54.13,71.57,ResNet-50,LP-FT
+banana,71.66,73.55,69.71,ResNet-50,LP-FT
+bell pepper,98.73,95.80,81.07,ResNet-50,LP-FT
+black berry,15.10,53.75,42.89,ResNet-50,LP-FT
+black mullberry,63.42,22.03,45.55,ResNet-50,LP-FT
+blueberry,0.07,12.91,76.71,ResNet-50,LP-FT
+cantaloupe,8.99,25.60,55.36,ResNet-50,LP-FT
+cape gooseberry,9.46,8.93,13.49,ResNet-50,LP-FT
+carambola,0.00,0.00,0.00,ResNet-50,LP-FT
+cherimoya,78.88,86.05,78.75,ResNet-50,LP-FT
+cherry,0.93,3.85,54.65,ResNet-50,LP-FT
+clementine,3.31,5.37,17.96,ResNet-50,LP-FT
+coconut,18.42,22.59,27.80,ResNet-50,LP-FT
+date,5.66,20.36,51.76,ResNet-50,LP-FT
+dragonfruit,47.88,49.03,58.37,ResNet-50,LP-FT
+eggplant,19.76,49.93,82.21,ResNet-50,LP-FT
+fig,86.17,84.06,82.81,ResNet-50,LP-FT
+gooseberry,0.00,1.66,0.00,ResNet-50,LP-FT
+grape,0.26,1.87,0.84,ResNet-50,LP-FT
+grapefruit,4.08,11.73,21.61,ResNet-50,LP-FT
+grenadilla,23.46,23.01,7.71,ResNet-50,LP-FT
+guava,0.85,1.37,10.55,ResNet-50,LP-FT
+kiwi,0.00,5.65,41.75,ResNet-50,LP-FT
+kumquat,8.67,22.56,9.88,ResNet-50,LP-FT
+lemon,17.52,8.50,9.49,ResNet-50,LP-FT
+lime,65.61,70.50,44.42,ResNet-50,LP-FT
+lychee,6.75,38.36,41.07,ResNet-50,LP-FT
+mandarine,4.99,10.63,9.51,ResNet-50,LP-FT
+mango,1.43,6.37,0.45,ResNet-50,LP-FT
+mangosteen,49.91,35.32,46.11,ResNet-50,LP-FT
+nectarine,5.94,12.40,30.49,ResNet-50,LP-FT
+orange,1.46,6.73,6.49,ResNet-50,LP-FT
+papaya,5.19,19.07,8.56,ResNet-50,LP-FT
+passion fruit,0.00,0.91,0.00,ResNet-50,LP-FT
+peanut,6.17,6.79,3.40,ResNet-50,LP-FT
+pear,31.02,46.63,43.39,ResNet-50,LP-FT
+persimmon,2.65,3.58,21.86,ResNet-50,LP-FT
+pineapple,65.90,92.10,81.89,ResNet-50,LP-FT
+pomegranate,53.19,52.86,50.69,ResNet-50,LP-FT
+pomelo,12.38,21.01,20.09,ResNet-50,LP-FT
+prikly pear,22.75,24.33,74.72,ResNet-50,LP-FT
+quince,2.72,1.27,1.71,ResNet-50,LP-FT
+rambutan,62.73,49.67,40.19,ResNet-50,LP-FT
+raspberry,24.57,33.27,67.33,ResNet-50,LP-FT
+redcurrant,1.31,0.85,0.00,ResNet-50,LP-FT
+salak,21.10,38.78,72.62,ResNet-50,LP-FT
+strawberry,90.82,81.97,91.15,ResNet-50,LP-FT
+tamarillo,12.26,4.94,0.00,ResNet-50,LP-FT
+tangelo,27.79,12.87,47.45,ResNet-50,LP-FT
+tomato,62.87,53.67,42.20,ResNet-50,LP-FT
+watermelon,45.93,52.73,63.87,ResNet-50,LP-FT
+zucchini,37.82,64.75,85.61,ResNet-50,LP-FT

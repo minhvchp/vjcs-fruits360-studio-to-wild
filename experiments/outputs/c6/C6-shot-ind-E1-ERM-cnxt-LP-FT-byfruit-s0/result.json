@@ -1,0 +1,28 @@
+{
+ "exp_id": "C6-shot-ind-E1-ERM-cnxt-LP-FT-byfruit-s0",
+ "base": "E1-ERM-cnxt-LP-FT-byfruit-s0",
+ "tta": "shot",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "C6-shot-ind-E1-ERM-cnxt-LP-FT-byfruit-s0",
+   "family": "tta",
+   "method": "ERM+SHOT",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.70273,
+   "target_top1": 0.38598,
+   "target_macro_acc": 0.37651,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00473,
+   "target_n_collapsed": 10,
+   "target_ece": 0.5087,
+   "train_gpu_hours": 0.1575,
+   "infer_ms_per_img": 0.4042
+  }
+ ]
+}

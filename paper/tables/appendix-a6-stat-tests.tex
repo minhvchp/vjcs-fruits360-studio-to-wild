@@ -1,0 +1,167 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{p{4.3cm}l c c c c c c c c c}
+\caption{Statistical tests (Fruit-262 test top-1, source-val selection), 144 comparisons. $n$: seeds shared by A and B (10 when both arms were run with seeds 0--9, otherwise 3). $\Delta$ (pp): mean over the $n$ seeds of acc(A)$-$acc(B). CI$_{\text{img}}$, $p_{\text{img}}^{\text{H}}$: paired bootstrap over images (2{,}000 resamples of the 22{,}830 near-duplicate clusters of the 27{,}084 test images), 95\% percentile CI and Wald $p$ Holm-corrected over all comparisons; captures test-set sampling error only. CI$_{\text{2-lev}}$: two-level bootstrap resampling seeds (paired) \emph{and} image clusters, which also captures training variance (coarse for $n{=}3$). $p_{\text{seed}}$: paired $t$-test over the $n$ seeds (df$=n{-}1$), uncorrected; $p_{\text{seed}}^{\text{H}}$: Holm-corrected over all comparisons (``--'' if all seed differences are identical). Sign: seeds whose difference has the sign of $\Delta$. McN.: seeds with a significant exact McNemar test~\citep{mcnemar1947note} after Holm correction over all per-seed tests. $^{\S}$: primary family (both arms with 10 seeds; Table~\ref{tab:tests10}).}\label{tab:app-tests}\\
+\toprule
+Comparison (A vs B) & Setting & $n$ & $\Delta$ & CI$_{\text{img}}$ & $p_{\text{img}}^{\text{H}}$ & CI$_{\text{2-lev}}$ & $p_{\text{seed}}$ & $p_{\text{seed}}^{\text{H}}$ & Sign & McN. \\
+\midrule
+\endfirsthead
+\toprule
+Comparison (A vs B) & Setting & $n$ & $\Delta$ & CI$_{\text{img}}$ & $p_{\text{img}}^{\text{H}}$ & CI$_{\text{2-lev}}$ & $p_{\text{seed}}$ & $p_{\text{seed}}^{\text{H}}$ & Sign & McN. \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+\multicolumn{11}{l}{\emph{E5 vs ERM}} \\
+ColorJitter vs ERM & ConvNeXt-T FT & 3 & +2.1 & [+1.8, +2.5] & $<$0.001 & [+1.0, +3.4] & 0.097 & 1.000 & 3/3 & 3/3 \\
+WB-emulator vs ERM & ConvNeXt-T FT & 3 & +1.8 & [+1.6, +2.1] & $<$0.001 & [+1.0, +2.5] & 0.054 & 1.000 & 3/3 & 3/3 \\
+AugMix-JSD vs ERM & ConvNeXt-T FT & 3 & +1.3 & [+1.0, +1.5] & $<$0.001 & [+0.7, +1.9] & 0.059 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs ERM$^{\S}$ & ConvNeXt-T FT & 10 & +2.3 & [+1.9, +2.7] & $<$0.001 & [+1.4, +3.3] & $<$0.001 & 0.072 & 10/10 & 9/10 \\
+MixStyle vs ERM & ConvNeXt-T FT & 3 & $-$8.6 & [$-$9.1, $-$8.2] & $<$0.001 & [$-$12.1, $-$4.9] & 0.056 & 1.000 & 3/3 & 3/3 \\
+AmpMix-Places vs ERM & ConvNeXt-T FT & 3 & +0.8 & [+0.4, +1.2] & $<$0.001 & [$-$0.6, +2.5] & 0.490 & 1.000 & 2/3 & 1/3 \\
+ColorJitter vs ERM & ConvNeXt-T LP-FT & 3 & +2.4 & [+2.0, +2.8] & $<$0.001 & [+1.9, +2.8] & 0.001 & 0.142 & 3/3 & 3/3 \\
+WB-emulator vs ERM & ConvNeXt-T LP-FT & 3 & +1.4 & [+1.1, +1.8] & $<$0.001 & [+1.1, +1.8] & 0.004 & 0.341 & 3/3 & 3/3 \\
+AugMix-JSD vs ERM & ConvNeXt-T LP-FT & 3 & +0.7 & [+0.4, +1.1] & 0.001 & [+0.2, +1.2] & 0.057 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom vs ERM$^{\S}$ & ConvNeXt-T LP-FT & 10 & +3.8 & [+3.3, +4.3] & $<$0.001 & [+3.2, +4.4] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+MixStyle vs ERM & ConvNeXt-T LP-FT & 3 & $-$7.4 & [$-$7.9, $-$6.9] & $<$0.001 & [$-$8.0, $-$6.8] & $<$0.001 & 0.033 & 3/3 & 3/3 \\
+AmpMix-Places vs ERM & ConvNeXt-T LP-FT & 3 & $-$1.8 & [$-$2.2, $-$1.4] & $<$0.001 & [$-$2.3, $-$1.3] & 0.006 & 0.481 & 3/3 & 3/3 \\
+ColorJitter vs ERM & ResNet-50 FT & 3 & +5.0 & [+4.7, +5.3] & $<$0.001 & [+4.2, +6.0] & 0.011 & 0.732 & 3/3 & 3/3 \\
+WB-emulator vs ERM & ResNet-50 FT & 3 & +1.9 & [+1.7, +2.1] & $<$0.001 & [+0.0, +3.7] & 0.227 & 1.000 & 2/3 & 2/3 \\
+AugMix-JSD vs ERM & ResNet-50 FT & 3 & +8.2 & [+7.8, +8.6] & $<$0.001 & [+7.7, +8.7] & $<$0.001 & 0.057 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs ERM$^{\S}$ & ResNet-50 FT & 10 & +16.3 & [+15.9, +16.8] & $<$0.001 & [+15.2, +17.4] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+MixStyle vs ERM & ResNet-50 FT & 3 & +3.2 & [+2.9, +3.5] & $<$0.001 & [+2.1, +4.3] & 0.041 & 1.000 & 3/3 & 3/3 \\
+AmpMix-Places vs ERM & ResNet-50 FT & 3 & +8.4 & [+8.0, +8.7] & $<$0.001 & [+7.3, +9.5] & 0.007 & 0.501 & 3/3 & 3/3 \\
+ColorJitter vs ERM & ResNet-50 LP-FT & 3 & $-$20.5 & [$-$21.0, $-$19.9] & $<$0.001 & [$-$21.3, $-$19.7] & $<$0.001 & 0.031 & 3/3 & 3/3 \\
+WB-emulator vs ERM & ResNet-50 LP-FT & 3 & +0.1 & [$-$0.2, +0.5] & 1.000 & [$-$0.3, +0.5] & 0.373 & 1.000 & 2/3 & 0/3 \\
+AugMix-JSD vs ERM & ResNet-50 LP-FT & 3 & +3.4 & [+3.0, +3.7] & $<$0.001 & [+3.0, +3.8] & $<$0.001 & 0.050 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs ERM$^{\S}$ & ResNet-50 LP-FT & 10 & +3.0 & [+2.5, +3.4] & $<$0.001 & [+2.0, +3.9] & $<$0.001 & 0.008 & 10/10 & 10/10 \\
+MixStyle vs ERM & ResNet-50 LP-FT & 3 & $-$14.9 & [$-$15.3, $-$14.5] & $<$0.001 & [$-$22.9, $-$0.0] & 0.183 & 1.000 & 3/3 & 2/3 \\
+AmpMix-Places vs ERM & ResNet-50 LP-FT & 3 & +0.2 & [$-$0.2, +0.5] & 1.000 & [$-$0.3, +0.7] & 0.414 & 1.000 & 2/3 & 0/3 \\
+\multicolumn{11}{l}{\emph{E7a ablation}} \\
+BG only vs ERM$^{\S}$ & ConvNeXt-T FT & 10 & +3.7 & [+3.5, +4.0] & $<$0.001 & [+2.9, +4.7] & $<$0.001 & 0.002 & 10/10 & 10/10 \\
+geom-only vs ERM$^{\S}$ & ConvNeXt-T FT & 10 & +2.7 & [+2.5, +3.0] & $<$0.001 & [+2.0, +3.5] & $<$0.001 & 0.004 & 10/10 & 10/10 \\
+BG+\allowbreak geom vs BG only$^{\S}$ & ConvNeXt-T FT & 10 & $-$1.5 & [$-$1.8, $-$1.2] & $<$0.001 & [$-$2.1, $-$0.8] & $<$0.001 & 0.061 & 10/10 & 8/10 \\
+BG+\allowbreak geom vs geom-only$^{\S}$ & ConvNeXt-T FT & 10 & $-$0.4 & [$-$0.8, $-$0.1] & 0.089 & [$-$1.1, +0.2] & 0.174 & 1.000 & 6/10 & 6/10 \\
+BG only vs ERM$^{\S}$ & ConvNeXt-T LP-FT & 10 & +1.8 & [+1.5, +2.2] & $<$0.001 & [+1.4, +2.3] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+geom-only vs ERM$^{\S}$ & ConvNeXt-T LP-FT & 10 & +2.0 & [+1.6, +2.3] & $<$0.001 & [+1.6, +2.4] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+BG+\allowbreak geom vs BG only$^{\S}$ & ConvNeXt-T LP-FT & 10 & +2.0 & [+1.6, +2.4] & $<$0.001 & [+1.4, +2.5] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+BG+\allowbreak geom vs geom-only$^{\S}$ & ConvNeXt-T LP-FT & 10 & +1.9 & [+1.4, +2.3] & $<$0.001 & [+1.3, +2.4] & $<$0.001 & 0.001 & 10/10 & 9/10 \\
+BG only vs ERM & ResNet-50 FT & 3 & +4.7 & [+4.5, +5.0] & $<$0.001 & [+3.6, +6.6] & 0.039 & 1.000 & 3/3 & 3/3 \\
+geom-only vs ERM & ResNet-50 FT & 3 & +11.7 & [+11.3, +12.1] & $<$0.001 & [+9.5, +13.3] & 0.010 & 0.687 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs BG only & ResNet-50 FT & 3 & +12.6 & [+12.1, +13.0] & $<$0.001 & [+11.2, +13.9] & 0.004 & 0.320 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs geom-only & ResNet-50 FT & 3 & +5.6 & [+5.2, +6.1] & $<$0.001 & [+4.5, +6.8] & 0.014 & 0.829 & 3/3 & 3/3 \\
+BG only vs ERM & ResNet-50 LP-FT & 3 & $-$14.8 & [$-$15.4, $-$14.2] & $<$0.001 & [$-$15.8, $-$13.6] & 0.001 & 0.147 & 3/3 & 3/3 \\
+geom-only vs ERM & ResNet-50 LP-FT & 3 & $-$6.3 & [$-$6.9, $-$5.7] & $<$0.001 & [$-$7.0, $-$5.6] & 0.002 & 0.200 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs BG only & ResNet-50 LP-FT & 3 & +18.7 & [+18.2, +19.2] & $<$0.001 & [+17.6, +20.2] & 0.002 & 0.164 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs geom-only & ResNet-50 LP-FT & 3 & +10.2 & [+9.7, +10.7] & $<$0.001 & [+8.3, +11.8] & 0.011 & 0.734 & 3/3 & 3/3 \\
+\multicolumn{11}{l}{\emph{C5: strong RandomResizedCrop baseline}} \\
+ERM+\allowbreak RRC vs ERM & ConvNeXt-T FT & 3 & +1.0 & [+0.7, +1.3] & $<$0.001 & [+0.5, +1.6] & 0.061 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom vs ERM+\allowbreak RRC & ConvNeXt-T FT & 3 & +2.7 & [+2.2, +3.1] & $<$0.001 & [+1.6, +4.0] & 0.065 & 1.000 & 3/3 & 3/3 \\
+ERM+\allowbreak RRC vs ERM & ConvNeXt-T LP-FT & 3 & $-$1.3 & [$-$1.7, $-$1.0] & $<$0.001 & [$-$1.8, $-$0.9] & 0.017 & 0.909 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs ERM+\allowbreak RRC & ConvNeXt-T LP-FT & 3 & +4.9 & [+4.3, +5.4] & $<$0.001 & [+4.0, +5.8] & 0.011 & 0.732 & 3/3 & 3/3 \\
+ERM+\allowbreak RRC vs ERM & ResNet-50 FT & 3 & +0.3 & [+0.1, +0.5] & 0.089 & [$-$1.3, +1.9] & 0.803 & 1.000 & 2/3 & 2/3 \\
+BG+\allowbreak geom vs ERM+\allowbreak RRC & ResNet-50 FT & 3 & +17.0 & [+16.6, +17.5] & $<$0.001 & [+15.6, +19.0] & 0.004 & 0.320 & 3/3 & 3/3 \\
+ERM+\allowbreak RRC vs ERM & ResNet-50 LP-FT & 3 & $-$0.9 & [$-$1.2, $-$0.6] & $<$0.001 & [$-$1.2, $-$0.5] & 0.006 & 0.494 & 3/3 & 3/3 \\
+BG+\allowbreak geom vs ERM+\allowbreak RRC & ResNet-50 LP-FT & 3 & +4.8 & [+4.4, +5.2] & $<$0.001 & [+3.3, +5.9] & 0.029 & 1.000 & 3/3 & 3/3 \\
+\multicolumn{11}{l}{\emph{BG+geom vs runner-up no-target method (runner-up chosen post hoc by mean top-1)}} \\
+BG+\allowbreak geom vs ColorJitter & ConvNeXt-T LP-FT & 3 & +1.2 & [+0.6, +1.8] & 0.002 & [+0.3, +2.0] & 0.079 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom vs AugMix-JSD & ResNet-50 LP-FT & 3 & +0.5 & [+0.1, +1.0] & 0.152 & [$-$0.9, +1.6] & 0.583 & 1.000 & 2/3 & 3/3 \\
+\multicolumn{11}{l}{\emph{UDA vs source-only}} \\
+DANN vs ERM & ConvNeXt-T LP-FT & 3 & $-$2.8 & [$-$3.1, $-$2.5] & $<$0.001 & [$-$3.5, $-$2.2] & 0.013 & 0.824 & 3/3 & 3/3 \\
+LMMD vs ERM$^{\S}$ & ConvNeXt-T LP-FT & 10 & $-$2.6 & [$-$2.9, $-$2.3] & $<$0.001 & [$-$2.9, $-$2.3] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+BG+\allowbreak geom+\allowbreak DANN vs BG+\allowbreak geom & ConvNeXt-T LP-FT & 3 & +0.4 & [$-$0.2, +0.9] & 1.000 & [$-$0.4, +1.1] & 0.410 & 1.000 & 2/3 & 0/3 \\
+BG+\allowbreak geom+\allowbreak LMMD vs BG+\allowbreak geom$^{\S}$ & ConvNeXt-T LP-FT & 10 & +8.9 & [+8.3, +9.5] & $<$0.001 & [+8.0, +9.8] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+DANN vs ERM & ResNet-50 LP-FT & 3 & $-$0.2 & [$-$0.3, $-$0.1] & 0.013 & [$-$0.3, +0.0] & 0.136 & 1.000 & 3/3 & 1/3 \\
+LMMD vs ERM$^{\S}$ & ResNet-50 LP-FT & 10 & $-$0.0 & [$-$0.1, +0.0] & 1.000 & [$-$0.2, +0.1] & 0.536 & 1.000 & 6/10 & 3/10 \\
+BG+\allowbreak geom+\allowbreak DANN vs BG+\allowbreak geom & ResNet-50 LP-FT & 3 & +0.3 & [$-$0.3, +0.8] & 1.000 & [$-$3.0, +2.5] & 0.885 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak LMMD vs BG+\allowbreak geom$^{\S}$ & ResNet-50 LP-FT & 10 & +8.7 & [+8.2, +9.2] & $<$0.001 & [+7.1, +10.3] & $<$0.001 & $<$0.001 & 10/10 & 10/10 \\
+\multicolumn{11}{l}{\emph{TTA vs base checkpoint}} \\
+ERM+\allowbreak BN-adapt vs ERM (ind.) & ResNet-50 FT & 3 & +8.6 & [+8.2, +9.0] & $<$0.001 & [+7.5, +9.5] & 0.004 & 0.364 & 3/3 & 3/3 \\
+ERM+\allowbreak BN-adapt vs ERM (online) & ResNet-50 FT & 3 & +8.0 & [+7.6, +8.4] & $<$0.001 & [+6.8, +8.9] & 0.006 & 0.481 & 3/3 & 3/3 \\
+ERM+\allowbreak BN-adapt vs ERM (ind.) & ResNet-50 LP-FT & 3 & $-$12.7 & [$-$13.3, $-$12.1] & $<$0.001 & [$-$13.3, $-$12.1] & $<$0.001 & 0.013 & 3/3 & 3/3 \\
+ERM+\allowbreak BN-adapt vs ERM (online) & ResNet-50 LP-FT & 3 & $-$13.7 & [$-$14.3, $-$13.1] & $<$0.001 & [$-$14.3, $-$13.1] & $<$0.001 & 0.021 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (ind.) & ConvNeXt-T FT & 3 & $-$21.7 & [$-$22.2, $-$21.2] & $<$0.001 & [$-$24.0, $-$19.3] & 0.004 & 0.338 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (online) & ConvNeXt-T FT & 3 & $-$19.5 & [$-$20.0, $-$19.1] & $<$0.001 & [$-$21.3, $-$17.8] & 0.003 & 0.237 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (ind.) & ConvNeXt-T LP-FT & 3 & $-$29.9 & [$-$30.6, $-$29.3] & $<$0.001 & [$-$30.6, $-$29.2] & $<$0.001 & 0.002 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (online) & ConvNeXt-T LP-FT & 3 & $-$20.9 & [$-$21.5, $-$20.3] & $<$0.001 & [$-$21.9, $-$19.9] & $<$0.001 & 0.066 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (ind.) & ResNet-50 FT & 3 & +8.5 & [+8.1, +8.9] & $<$0.001 & [+7.5, +9.4] & 0.004 & 0.377 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (online) & ResNet-50 FT & 3 & +7.9 & [+7.5, +8.3] & $<$0.001 & [+6.8, +8.9] & 0.006 & 0.489 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (ind.) & ResNet-50 LP-FT & 3 & $-$13.2 & [$-$13.8, $-$12.6] & $<$0.001 & [$-$13.8, $-$12.6] & $<$0.001 & 0.017 & 3/3 & 3/3 \\
+ERM+\allowbreak Tent vs ERM (online) & ResNet-50 LP-FT & 3 & $-$13.9 & [$-$14.5, $-$13.4] & $<$0.001 & [$-$14.6, $-$13.3] & $<$0.001 & 0.020 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (ind.) & ConvNeXt-T FT & 3 & +6.2 & [+5.8, +6.5] & $<$0.001 & [+4.2, +8.7] & 0.047 & 1.000 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (online) & ConvNeXt-T FT & 3 & +5.9 & [+5.5, +6.2] & $<$0.001 & [+4.7, +7.0] & 0.013 & 0.824 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (ind.) & ConvNeXt-T LP-FT & 3 & +6.0 & [+5.5, +6.4] & $<$0.001 & [+5.5, +6.5] & $<$0.001 & 0.032 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (online) & ConvNeXt-T LP-FT & 3 & +6.2 & [+5.7, +6.6] & $<$0.001 & [+5.7, +6.6] & $<$0.001 & 0.006 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (ind.) & ResNet-50 FT & 3 & +0.9 & [+0.7, +1.1] & $<$0.001 & [+0.0, +1.7] & 0.218 & 1.000 & 2/3 & 2/3 \\
+ERM+\allowbreak T3A vs ERM (online) & ResNet-50 FT & 3 & +0.6 & [+0.4, +0.8] & $<$0.001 & [+0.0, +1.2] & 0.236 & 1.000 & 2/3 & 2/3 \\
+ERM+\allowbreak T3A vs ERM (ind.) & ResNet-50 LP-FT & 3 & +5.9 & [+5.4, +6.5] & $<$0.001 & [+5.3, +6.6] & 0.001 & 0.142 & 3/3 & 3/3 \\
+ERM+\allowbreak T3A vs ERM (online) & ResNet-50 LP-FT & 3 & +5.2 & [+4.7, +5.7] & $<$0.001 & [+4.6, +5.8] & 0.001 & 0.122 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak BN-adapt vs BG+\allowbreak geom (ind.) & ResNet-50 FT & 3 & +4.0 & [+3.6, +4.4] & $<$0.001 & [+3.1, +5.0] & 0.014 & 0.829 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak BN-adapt vs BG+\allowbreak geom (online) & ResNet-50 FT & 3 & +3.3 & [+2.8, +3.7] & $<$0.001 & [+2.4, +4.2] & 0.022 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak BN-adapt vs BG+\allowbreak geom (ind.) & ResNet-50 LP-FT & 3 & $-$1.9 & [$-$2.4, $-$1.5] & $<$0.001 & [$-$4.2, +1.7] & 0.414 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak BN-adapt vs BG+\allowbreak geom (online) & ResNet-50 LP-FT & 3 & $-$3.0 & [$-$3.5, $-$2.6] & $<$0.001 & [$-$5.3, +0.7] & 0.258 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (ind.) & ConvNeXt-T FT & 3 & $-$25.5 & [$-$26.1, $-$25.0] & $<$0.001 & [$-$26.6, $-$24.6] & $<$0.001 & 0.053 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (online) & ConvNeXt-T FT & 3 & $-$19.4 & [$-$19.9, $-$18.9] & $<$0.001 & [$-$21.7, $-$17.7] & 0.004 & 0.338 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (ind.) & ConvNeXt-T LP-FT & 3 & $-$30.8 & [$-$31.4, $-$30.2] & $<$0.001 & [$-$32.7, $-$27.9] & 0.002 & 0.224 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (online) & ConvNeXt-T LP-FT & 3 & $-$14.3 & [$-$14.7, $-$13.9] & $<$0.001 & [$-$18.8, $-$9.3] & 0.037 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (ind.) & ResNet-50 FT & 3 & +4.1 & [+3.7, +4.5] & $<$0.001 & [+3.2, +5.1] & 0.014 & 0.829 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (online) & ResNet-50 FT & 3 & +3.3 & [+2.9, +3.7] & $<$0.001 & [+2.4, +4.3] & 0.021 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (ind.) & ResNet-50 LP-FT & 3 & $-$2.0 & [$-$2.4, $-$1.5] & $<$0.001 & [$-$4.3, +1.8] & 0.422 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak Tent vs BG+\allowbreak geom (online) & ResNet-50 LP-FT & 3 & $-$3.0 & [$-$3.5, $-$2.6] & $<$0.001 & [$-$5.3, +0.7] & 0.256 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (ind.) & ConvNeXt-T FT & 3 & +4.8 & [+4.5, +5.1] & $<$0.001 & [+4.3, +5.3] & 0.001 & 0.137 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (online) & ConvNeXt-T FT & 3 & +4.6 & [+4.3, +5.0] & $<$0.001 & [+4.1, +5.1] & 0.002 & 0.214 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (ind.) & ConvNeXt-T LP-FT & 3 & +5.4 & [+4.9, +5.9] & $<$0.001 & [+4.7, +6.2] & 0.005 & 0.377 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (online) & ConvNeXt-T LP-FT & 3 & +5.7 & [+5.3, +6.1] & $<$0.001 & [+5.1, +6.3] & 0.001 & 0.142 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (ind.) & ResNet-50 FT & 3 & +5.7 & [+5.4, +6.1] & $<$0.001 & [+5.2, +6.3] & 0.002 & 0.190 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (online) & ResNet-50 FT & 3 & +5.1 & [+4.8, +5.4] & $<$0.001 & [+4.5, +5.7] & 0.003 & 0.270 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (ind.) & ResNet-50 LP-FT & 3 & +3.5 & [+3.1, +3.9] & $<$0.001 & [+2.2, +4.9] & 0.052 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak T3A vs BG+\allowbreak geom (online) & ResNet-50 LP-FT & 3 & +3.2 & [+2.8, +3.6] & $<$0.001 & [+2.0, +4.8] & 0.065 & 1.000 & 3/3 & 3/3 \\
+\multicolumn{11}{l}{\emph{UDA+T3A vs UDA}} \\
+DANN+\allowbreak T3A vs DANN (ind.) & ConvNeXt-T LP-FT & 3 & +2.8 & [+2.4, +3.2] & $<$0.001 & [$-$2.0, +5.6] & 0.379 & 1.000 & 2/3 & 3/3 \\
+DANN+\allowbreak T3A vs DANN (online) & ConvNeXt-T LP-FT & 3 & +2.6 & [+2.2, +3.0] & $<$0.001 & [$-$1.3, +4.9] & 0.328 & 1.000 & 2/3 & 3/3 \\
+DANN+\allowbreak T3A vs DANN (ind.) & ResNet-50 LP-FT & 3 & +6.3 & [+5.8, +6.9] & $<$0.001 & [+5.7, +6.9] & $<$0.001 & 0.009 & 3/3 & 3/3 \\
+DANN+\allowbreak T3A vs DANN (online) & ResNet-50 LP-FT & 3 & +5.5 & [+5.0, +6.0] & $<$0.001 & [+4.9, +6.1] & $<$0.001 & 0.082 & 3/3 & 3/3 \\
+LMMD+\allowbreak T3A vs LMMD (ind.) & ConvNeXt-T LP-FT & 3 & +5.4 & [+4.9, +5.8] & $<$0.001 & [+4.8, +5.9] & $<$0.001 & 0.087 & 3/3 & 3/3 \\
+LMMD+\allowbreak T3A vs LMMD (online) & ConvNeXt-T LP-FT & 3 & +4.7 & [+4.2, +5.1] & $<$0.001 & [+4.2, +5.1] & $<$0.001 & 0.022 & 3/3 & 3/3 \\
+LMMD+\allowbreak T3A vs LMMD (ind.) & ResNet-50 LP-FT & 3 & +6.3 & [+5.8, +6.9] & $<$0.001 & [+5.7, +6.9] & $<$0.001 & 0.009 & 3/3 & 3/3 \\
+LMMD+\allowbreak T3A vs LMMD (online) & ResNet-50 LP-FT & 3 & +5.5 & [+5.0, +6.0] & $<$0.001 & [+4.9, +6.1] & $<$0.001 & 0.082 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak DANN+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak DANN (ind.) & ConvNeXt-T LP-FT & 3 & $-$2.4 & [$-$2.7, $-$2.1] & $<$0.001 & [$-$5.0, $-$0.5] & 0.220 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom+\allowbreak DANN+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak DANN (online) & ConvNeXt-T LP-FT & 3 & $-$1.7 & [$-$2.0, $-$1.4] & $<$0.001 & [$-$4.6, +0.1] & 0.375 & 1.000 & 3/3 & 1/3 \\
+BG+\allowbreak geom+\allowbreak DANN+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak DANN (ind.) & ResNet-50 LP-FT & 3 & $-$4.3 & [$-$4.6, $-$4.0] & $<$0.001 & [$-$4.9, $-$3.5] & 0.008 & 0.593 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak DANN+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak DANN (online) & ResNet-50 LP-FT & 3 & $-$3.9 & [$-$4.2, $-$3.6] & $<$0.001 & [$-$4.7, $-$3.0] & 0.017 & 0.929 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak LMMD+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak LMMD (ind.) & ConvNeXt-T LP-FT & 3 & $-$0.3 & [$-$0.5, $-$0.2] & $<$0.001 & [$-$0.6, +0.1] & 0.241 & 1.000 & 2/3 & 2/3 \\
+BG+\allowbreak geom+\allowbreak LMMD+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak LMMD (online) & ConvNeXt-T LP-FT & 3 & $-$0.3 & [$-$0.4, $-$0.1] & $<$0.001 & [$-$0.5, $-$0.0] & 0.119 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom+\allowbreak LMMD+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak LMMD (ind.) & ResNet-50 LP-FT & 3 & $-$0.0 & [$-$0.1, +0.1] & 1.000 & [$-$0.2, +0.1] & 0.655 & 1.000 & 1/3 & 0/3 \\
+BG+\allowbreak geom+\allowbreak LMMD+\allowbreak T3A vs BG+\allowbreak geom+\allowbreak LMMD (online) & ResNet-50 LP-FT & 3 & +0.0 & [$-$0.1, +0.1] & 1.000 & [$-$0.1, +0.1] & 0.918 & 1.000 & 2/3 & 0/3 \\
+\multicolumn{11}{l}{\emph{C6: SAR / SHOT}} \\
+ERM+\allowbreak SAR vs ERM (ind.) & ConvNeXt-T FT & 3 & $-$17.7 & [$-$18.2, $-$17.3] & $<$0.001 & [$-$21.4, $-$14.8] & 0.013 & 0.824 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (online) & ConvNeXt-T FT & 3 & $-$12.8 & [$-$13.1, $-$12.4] & $<$0.001 & [$-$13.5, $-$12.1] & $<$0.001 & 0.072 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (ind.) & ConvNeXt-T LP-FT & 3 & $-$6.0 & [$-$6.4, $-$5.6] & $<$0.001 & [$-$6.5, $-$5.5] & $<$0.001 & 0.082 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (online) & ConvNeXt-T LP-FT & 3 & $-$4.2 & [$-$4.6, $-$3.9] & $<$0.001 & [$-$5.0, $-$3.6] & 0.008 & 0.593 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (ind.) & ResNet-50 FT & 3 & +8.6 & [+8.2, +9.0] & $<$0.001 & [+7.6, +9.5] & 0.004 & 0.357 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (online) & ResNet-50 FT & 3 & +8.0 & [+7.6, +8.4] & $<$0.001 & [+6.8, +9.0] & 0.006 & 0.492 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (ind.) & ResNet-50 LP-FT & 3 & $-$13.0 & [$-$13.6, $-$12.4] & $<$0.001 & [$-$13.6, $-$12.4] & $<$0.001 & 0.013 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM (online) & ResNet-50 LP-FT & 3 & $-$13.8 & [$-$14.4, $-$13.3] & $<$0.001 & [$-$14.5, $-$13.2] & $<$0.001 & 0.019 & 3/3 & 3/3 \\
+ERM+\allowbreak SHOT vs ERM (ind.) & ConvNeXt-T LP-FT & 3 & +6.6 & [+5.9, +7.2] & $<$0.001 & [+5.6, +7.5] & 0.005 & 0.385 & 3/3 & 3/3 \\
+ERM+\allowbreak SHOT vs ERM (ind.) & ResNet-50 LP-FT & 3 & +2.4 & [+1.8, +3.1] & $<$0.001 & [+1.5, +3.4] & 0.034 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (ind.) & ConvNeXt-T FT & 3 & $-$14.8 & [$-$15.3, $-$14.4] & $<$0.001 & [$-$21.6, $-$3.3] & 0.129 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (online) & ConvNeXt-T FT & 3 & $-$4.5 & [$-$4.9, $-$4.2] & $<$0.001 & [$-$7.1, $-$1.2] & 0.132 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (ind.) & ConvNeXt-T LP-FT & 3 & $-$2.7 & [$-$3.0, $-$2.3] & $<$0.001 & [$-$4.2, $-$1.5] & 0.083 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (online) & ConvNeXt-T LP-FT & 3 & $-$1.4 & [$-$1.7, $-$1.1] & $<$0.001 & [$-$1.8, $-$0.9] & 0.014 & 0.829 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (ind.) & ResNet-50 FT & 3 & +4.1 & [+3.7, +4.5] & $<$0.001 & [+3.2, +5.1] & 0.014 & 0.829 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (online) & ResNet-50 FT & 3 & +3.3 & [+2.9, +3.7] & $<$0.001 & [+2.4, +4.2] & 0.022 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (ind.) & ResNet-50 LP-FT & 3 & $-$1.9 & [$-$2.4, $-$1.4] & $<$0.001 & [$-$4.2, +1.8] & 0.427 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom (online) & ResNet-50 LP-FT & 3 & $-$3.0 & [$-$3.5, $-$2.6] & $<$0.001 & [$-$5.4, +0.7] & 0.261 & 1.000 & 2/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SHOT vs BG+\allowbreak geom (ind.) & ConvNeXt-T LP-FT & 3 & +3.2 & [+2.6, +3.7] & $<$0.001 & [+2.5, +3.8] & 0.001 & 0.107 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SHOT vs BG+\allowbreak geom (ind.) & ResNet-50 LP-FT & 3 & $-$6.9 & [$-$7.5, $-$6.4] & $<$0.001 & [$-$8.1, $-$5.7] & 0.008 & 0.593 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM+\allowbreak T3A (ind.) & ConvNeXt-T FT & 3 & $-$23.9 & [$-$24.4, $-$23.3] & $<$0.001 & [$-$27.0, $-$20.9] & 0.006 & 0.480 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM+\allowbreak T3A (ind.) & ConvNeXt-T LP-FT & 3 & $-$11.9 & [$-$12.5, $-$11.4] & $<$0.001 & [$-$12.5, $-$11.3] & $<$0.001 & 0.009 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM+\allowbreak T3A (ind.) & ResNet-50 FT & 3 & +7.7 & [+7.3, +8.1] & $<$0.001 & [+6.4, +9.1] & 0.012 & 0.762 & 3/3 & 3/3 \\
+ERM+\allowbreak SAR vs ERM+\allowbreak T3A (ind.) & ResNet-50 LP-FT & 3 & $-$18.9 & [$-$19.6, $-$18.3] & $<$0.001 & [$-$19.6, $-$18.2] & $<$0.001 & 0.005 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom+\allowbreak T3A (ind.) & ConvNeXt-T FT & 3 & $-$19.6 & [$-$20.1, $-$19.1] & $<$0.001 & [$-$26.7, $-$7.7] & 0.084 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom+\allowbreak T3A (ind.) & ConvNeXt-T LP-FT & 3 & $-$8.0 & [$-$8.5, $-$7.6] & $<$0.001 & [$-$9.3, $-$6.7] & 0.009 & 0.653 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom+\allowbreak T3A (ind.) & ResNet-50 FT & 3 & $-$1.6 & [$-$2.1, $-$1.2] & $<$0.001 & [$-$2.5, $-$0.7] & 0.072 & 1.000 & 3/3 & 2/3 \\
+BG+\allowbreak geom+\allowbreak SAR vs BG+\allowbreak geom+\allowbreak T3A (ind.) & ResNet-50 LP-FT & 3 & $-$5.4 & [$-$5.9, $-$4.9] & $<$0.001 & [$-$7.1, $-$3.3] & 0.043 & 1.000 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SHOT vs BG+\allowbreak geom+\allowbreak LMMD (ind.) & ConvNeXt-T LP-FT & 3 & $-$6.0 & [$-$6.5, $-$5.5] & $<$0.001 & [$-$7.2, $-$4.8] & 0.013 & 0.811 & 3/3 & 3/3 \\
+BG+\allowbreak geom+\allowbreak SHOT vs BG+\allowbreak geom+\allowbreak LMMD (ind.) & ResNet-50 LP-FT & 3 & $-$14.0 & [$-$14.7, $-$13.4] & $<$0.001 & [$-$16.2, $-$11.1] & 0.012 & 0.802 & 3/3 & 3/3 \\
+\end{longtable}}

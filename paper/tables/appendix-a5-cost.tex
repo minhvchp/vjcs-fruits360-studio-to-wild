@@ -1,0 +1,41 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table}[t]
+\centering
+\caption{Compute cost on one RTX~3090: training GPU-hours per run (3{,}000 steps, batch 128; includes on-the-fly
+augmentation; UDA adds 128 unlabeled target images per step), mean$\pm$std over runs (number of runs in parentheses).
+Adaptation rows pool the ERM and BG+geom checkpoints. Inference (forward pass only, batch evaluation): ConvNeXt-T: 0.41$\pm$0.05 ms/image (n=119 runs); DeiT-S: 0.26$\pm$0.01 ms/image (n=9 runs); ResNet-50: 0.32$\pm$0.04 ms/image (n=91 runs).}
+\label{tab:app-cost}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{l cccc}
+\toprule
+Method & ConvNeXt-T FT & ConvNeXt-T LP-FT & ResNet-50 FT & ResNet-50 LP-FT \\
+\midrule
+ERM & 0.129$\pm$0.002 (10) & 0.088$\pm$0.001 (10) & 0.106$\pm$0.001 (10) & 0.071$\pm$0.001 (10) \\
+ERM + RRC(0.08--1) & 0.131$\pm$0.004 (3) & 0.087$\pm$0.000 (3) & 0.107$\pm$0.002 (3) & 0.072$\pm$0.000 (3) \\
+ColorJitter & 0.135$\pm$0.004 (3) & 0.092$\pm$0.001 (3) & 0.109$\pm$0.002 (3) & 0.074$\pm$0.000 (3) \\
+WB emulator & 0.130$\pm$0.001 (3) & 0.089$\pm$0.000 (3) & 0.106$\pm$0.000 (3) & 0.072$\pm$0.000 (3) \\
+AugMix + JSD & 0.616$\pm$0.010 (3) & 0.487$\pm$0.000 (3) & 0.567$\pm$0.004 (3) & 0.436$\pm$0.001 (3) \\
+BG-Places + geom & 0.145$\pm$0.001 (10) & 0.103$\pm$0.000 (10) & 0.122$\pm$0.000 (10) & 0.088$\pm$0.001 (10) \\
+MixStyle & 0.132$\pm$0.000 (3) & 0.090$\pm$0.001 (3) & 0.113$\pm$0.001 (3) & 0.075$\pm$0.001 (3) \\
+AmpMix (Places) & 0.137$\pm$0.001 (3) & 0.096$\pm$0.000 (3) & 0.113$\pm$0.001 (3) & 0.079$\pm$0.000 (3) \\
+BG-Places only & 0.134$\pm$0.003 (10) & 0.092$\pm$0.000 (10) & 0.110$\pm$0.002 (3) & 0.075$\pm$0.000 (3) \\
+geom only & 0.142$\pm$0.001 (10) & 0.101$\pm$0.000 (10) & 0.118$\pm$0.000 (3) & 0.084$\pm$0.000 (3) \\
+DANN & -- & 0.175$\pm$0.004 (3) & -- & 0.142$\pm$0.002 (3) \\
+LMMD & -- & 0.172$\pm$0.000 (10) & -- & 0.140$\pm$0.001 (10) \\
+BG + geom + DANN & -- & 0.189$\pm$0.000 (3) & -- & 0.158$\pm$0.001 (3) \\
+BG + geom + LMMD & -- & 0.189$\pm$0.002 (10) & -- & 0.157$\pm$0.001 (10) \\
+\midrule
+\multicolumn{5}{l}{\emph{Test-time / source-free adaptation (adaptation time; online includes prediction)}} \\
+BN-adapt (ind.) & -- & -- & 0.004$\pm$0.000 (6) & 0.004$\pm$0.000 (6) \\
+BN-adapt (online) & -- & -- & 0.003$\pm$0.000 (6) & 0.003$\pm$0.000 (6) \\
+Tent (ind.) & 0.006$\pm$0.000 (6) & 0.006$\pm$0.000 (6) & 0.009$\pm$0.000 (6) & 0.009$\pm$0.000 (6) \\
+Tent (online) & 0.007$\pm$0.000 (6) & 0.007$\pm$0.000 (6) & 0.006$\pm$0.000 (6) & 0.006$\pm$0.000 (6) \\
+SAR (ind.) & 0.027$\pm$0.008 (6) & 0.025$\pm$0.008 (6) & 0.026$\pm$0.013 (6) & 0.025$\pm$0.012 (6) \\
+SAR (online) & 0.035$\pm$0.009 (6) & 0.031$\pm$0.011 (6) & 0.025$\pm$0.014 (6) & 0.022$\pm$0.011 (6) \\
+T3A (ind.) & 0.006$\pm$0.000 (6) & 0.006$\pm$0.000 (6) & 0.005$\pm$0.000 (6) & 0.005$\pm$0.000 (6) \\
+T3A (online) & 0.007$\pm$0.000 (6) & 0.007$\pm$0.000 (6) & 0.006$\pm$0.000 (6) & 0.006$\pm$0.000 (6) \\
+SHOT (ind.) & -- & 0.157$\pm$0.000 (6) & -- & 0.127$\pm$0.000 (6) \\
+\bottomrule
+\end{tabular}
+\end{table}

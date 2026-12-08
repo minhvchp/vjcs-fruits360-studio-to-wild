@@ -1,0 +1,25 @@
+{
+ "exp_id": "C3-clip-b16-zeroshot-P2",
+ "result_rows": [
+  {
+   "exp_id": "C3-clip-b16-zeroshot-P2",
+   "family": "foundation",
+   "method": "CLIP-B/16 zero-shot (P2)",
+   "backbone": "ViT-B-16.openai (open_clip)",
+   "finetune": "zero-shot",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "foundation",
+   "source_acc": 0.41496,
+   "target_top1": 0.76285,
+   "target_macro_acc": 0.75986,
+   "target_worst_class_acc": 0.00268,
+   "target_worst5_acc": 0.09007,
+   "target_n_collapsed": 1,
+   "target_ece": 0.04568,
+   "train_gpu_hours": 0.0008,
+   "infer_ms_per_img": ""
+  }
+ ]
+}

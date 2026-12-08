@@ -1,0 +1,72 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+{\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{longtable}{lll cccccccc}
+\caption{FruitNet (C8), all evaluated checkpoints (by-fruit split, source-val selection, seeds 0--2, mean$\pm$std, $n{=}3$). Top-1$_{54}$ / Top-1$_{6}$: top-1 with the 54-way head / restricted to the 6 species present; Macro$_{54}$ / Macro$_{6}$: mean over the 6 species of the per-species accuracy under the 54-way / 6-way prediction; Good / Bad / Mixed: Top-1$_{54}$ on FruitNet's quality folders; F262: Fruit-262 test top-1 of the same checkpoints (seeds 0--2), for reference. DANN/LMMD rows were adapted with unlabeled Fruit-262 images.}\label{tab:app-fruitnet}\\
+\toprule
+Backbone & Prot. & Method & Top-1$_{54}$ & Top-1$_{6}$ & Macro$_{54}$ & Macro$_{6}$ & Good & Bad & Mixed & F262 \\
+\midrule
+\endfirsthead
+\toprule
+Backbone & Prot. & Method & Top-1$_{54}$ & Top-1$_{6}$ & Macro$_{54}$ & Macro$_{6}$ & Good & Bad & Mixed & F262 \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+ConvNeXt-T & FT & ERM & 26.8$\pm$4.0 & 58.3$\pm$0.6 & 25.9$\pm$2.2 & 50.8$\pm$1.6 & 32.9$\pm$6.6 & 15.3$\pm$4.4 & 36.1$\pm$2.3 & 23.7$\pm$2.1 \\
+ConvNeXt-T & FT & ColorJitter & 25.0$\pm$6.6 & 54.4$\pm$2.7 & 25.4$\pm$5.3 & 51.9$\pm$1.9 & 31.3$\pm$9.0 & 12.6$\pm$3.9 & 38.8$\pm$2.1 & 25.8$\pm$1.0 \\
+ConvNeXt-T & FT & WB emulator & 29.3$\pm$6.2 & 55.8$\pm$0.8 & 27.8$\pm$4.3 & 49.7$\pm$0.9 & 36.2$\pm$8.8 & 16.1$\pm$4.7 & 41.8$\pm$1.3 & 25.5$\pm$1.4 \\
+ConvNeXt-T & FT & AugMix + JSD & 24.5$\pm$3.8 & 47.4$\pm$6.5 & 27.2$\pm$1.1 & 48.1$\pm$1.4 & 26.7$\pm$6.1 & 19.3$\pm$1.3 & 37.9$\pm$1.4 & 24.9$\pm$1.7 \\
+ConvNeXt-T & FT & BG-Places + geom & 32.4$\pm$3.7 & 60.9$\pm$2.1 & 30.0$\pm$1.6 & 54.5$\pm$1.6 & 34.6$\pm$5.9 & 26.5$\pm$2.7 & 49.8$\pm$2.6 & 27.4$\pm$1.0 \\
+ConvNeXt-T & FT & MixStyle & 13.9$\pm$1.9 & 24.7$\pm$1.1 & 18.2$\pm$2.4 & 31.5$\pm$1.1 & 13.8$\pm$2.0 & 12.8$\pm$1.9 & 24.2$\pm$6.0 & 15.0$\pm$1.6 \\
+ConvNeXt-T & FT & AmpMix (Places) & 19.2$\pm$0.1 & 37.6$\pm$9.1 & 24.9$\pm$0.2 & 40.7$\pm$5.2 & 17.9$\pm$0.3 & 19.5$\pm$0.7 & 35.7$\pm$2.0 & 24.5$\pm$1.6 \\
+ConvNeXt-T & FT & BG-Places only & 35.5$\pm$9.4 & 58.5$\pm$5.9 & 30.9$\pm$4.7 & 51.9$\pm$2.7 & 38.9$\pm$14.0 & 28.6$\pm$3.1 & 44.1$\pm$3.8 & 28.3$\pm$1.0 \\
+ConvNeXt-T & FT & geom only & 29.6$\pm$5.6 & 62.0$\pm$1.8 & 25.4$\pm$2.7 & 54.5$\pm$1.1 & 38.3$\pm$8.3 & 13.2$\pm$5.2 & 42.2$\pm$1.3 & 27.3$\pm$0.9 \\
+\midrule
+ConvNeXt-T & LP & ERM & 36.5$\pm$0.3 & 68.9$\pm$0.1 & 30.7$\pm$0.1 & 60.2$\pm$0.1 & 40.6$\pm$0.5 & 29.6$\pm$0.3 & 35.5$\pm$0.3 & 29.1$\pm$0.0 \\
+\midrule
+ConvNeXt-T & LP-FT & ERM & 37.5$\pm$2.0 & 70.1$\pm$0.3 & 31.0$\pm$1.0 & 62.5$\pm$0.4 & 45.5$\pm$2.9 & 23.9$\pm$2.0 & 37.4$\pm$1.6 & 32.0$\pm$0.1 \\
+ConvNeXt-T & LP-FT & ColorJitter & 34.8$\pm$4.0 & 66.0$\pm$1.4 & 32.2$\pm$1.6 & 59.4$\pm$0.4 & 43.2$\pm$6.2 & 20.3$\pm$0.5 & 36.5$\pm$3.2 & 34.3$\pm$0.1 \\
+ConvNeXt-T & LP-FT & WB emulator & 43.4$\pm$1.0 & 69.5$\pm$0.7 & 35.0$\pm$0.2 & 61.3$\pm$0.8 & 54.0$\pm$1.0 & 25.4$\pm$0.9 & 41.7$\pm$0.8 & 33.4$\pm$0.2 \\
+ConvNeXt-T & LP-FT & AugMix + JSD & 28.7$\pm$1.8 & 64.8$\pm$1.1 & 28.5$\pm$1.0 & 58.8$\pm$0.5 & 30.9$\pm$3.0 & 24.1$\pm$0.7 & 36.1$\pm$0.5 & 32.7$\pm$0.2 \\
+ConvNeXt-T & LP-FT & BG-Places + geom & 46.7$\pm$2.2 & 68.8$\pm$0.3 & 38.8$\pm$2.3 & 61.3$\pm$0.3 & 54.1$\pm$2.6 & 33.1$\pm$1.5 & 53.9$\pm$1.7 & 35.5$\pm$0.6 \\
+ConvNeXt-T & LP-FT & MixStyle & 18.3$\pm$0.3 & 31.1$\pm$1.1 & 23.5$\pm$0.3 & 38.1$\pm$0.8 & 18.0$\pm$0.2 & 17.2$\pm$0.7 & 32.0$\pm$1.4 & 24.6$\pm$0.2 \\
+ConvNeXt-T & LP-FT & AmpMix (Places) & 21.7$\pm$0.4 & 54.0$\pm$1.6 & 26.7$\pm$0.1 & 53.8$\pm$0.3 & 20.7$\pm$0.5 & 21.5$\pm$0.7 & 37.7$\pm$0.4 & 30.1$\pm$0.2 \\
+ConvNeXt-T & LP-FT & BG-Places only & 48.3$\pm$1.3 & 69.7$\pm$0.7 & 38.8$\pm$0.7 & 61.2$\pm$0.4 & 56.0$\pm$2.0 & 34.7$\pm$0.6 & 52.0$\pm$0.4 & 34.0$\pm$0.2 \\
+ConvNeXt-T & LP-FT & geom only & 44.2$\pm$1.1 & 69.1$\pm$0.4 & 34.5$\pm$0.7 & 61.5$\pm$0.6 & 55.6$\pm$1.5 & 25.0$\pm$0.5 & 39.4$\pm$3.1 & 34.1$\pm$0.2 \\
+ConvNeXt-T & LP-FT & DANN & 31.8$\pm$7.9 & 68.3$\pm$2.0 & 28.3$\pm$4.3 & 61.5$\pm$1.5 & 34.9$\pm$9.0 & 25.9$\pm$7.1 & 37.4$\pm$0.8 & 29.1$\pm$0.6 \\
+ConvNeXt-T & LP-FT & LMMD & 36.7$\pm$0.6 & 69.7$\pm$0.3 & 30.9$\pm$0.3 & 60.8$\pm$0.5 & 40.4$\pm$0.9 & 30.3$\pm$0.6 & 37.1$\pm$0.3 & 29.5$\pm$0.0 \\
+ConvNeXt-T & LP-FT & BG + geom + DANN & 43.0$\pm$4.8 & 70.8$\pm$1.3 & 36.2$\pm$3.4 & 64.3$\pm$0.9 & 50.3$\pm$5.8 & 29.8$\pm$6.5 & 46.6$\pm$2.4 & 35.9$\pm$0.7 \\
+ConvNeXt-T & LP-FT & BG + geom + LMMD & 37.0$\pm$9.2 & 67.9$\pm$2.6 & 32.6$\pm$4.7 & 63.2$\pm$2.5 & 40.9$\pm$13.7 & 28.1$\pm$3.0 & 57.0$\pm$1.2 & 44.6$\pm$1.5 \\
+\midrule
+ResNet-50 & FT & ERM & 10.8$\pm$2.3 & 24.4$\pm$0.5 & 14.3$\pm$3.0 & 31.5$\pm$0.3 & 10.2$\pm$2.3 & 9.9$\pm$1.9 & 28.0$\pm$5.5 & 5.0$\pm$1.1 \\
+ResNet-50 & FT & ColorJitter & 9.5$\pm$3.4 & 28.5$\pm$1.9 & 12.4$\pm$4.5 & 37.9$\pm$2.5 & 10.1$\pm$3.9 & 7.3$\pm$2.7 & 18.6$\pm$3.7 & 10.0$\pm$1.3 \\
+ResNet-50 & FT & WB emulator & 12.2$\pm$5.7 & 27.0$\pm$0.6 & 16.2$\pm$7.8 & 35.5$\pm$0.7 & 11.8$\pm$5.7 & 11.6$\pm$5.7 & 22.8$\pm$7.9 & 6.8$\pm$1.9 \\
+ResNet-50 & FT & AugMix + JSD & 15.7$\pm$2.3 & 30.7$\pm$2.2 & 20.7$\pm$3.0 & 40.2$\pm$3.2 & 16.2$\pm$1.8 & 14.0$\pm$3.4 & 21.8$\pm$1.6 & 13.2$\pm$0.8 \\
+ResNet-50 & FT & BG-Places + geom & 24.9$\pm$6.1 & 60.8$\pm$5.6 & 24.2$\pm$3.0 & 58.4$\pm$3.3 & 29.0$\pm$9.7 & 16.3$\pm$0.5 & 37.5$\pm$3.4 & 22.3$\pm$0.7 \\
+ResNet-50 & FT & MixStyle & 12.2$\pm$1.9 & 22.6$\pm$0.6 & 15.9$\pm$2.5 & 29.2$\pm$1.1 & 13.3$\pm$1.9 & 9.6$\pm$2.6 & 19.1$\pm$0.9 & 8.2$\pm$0.4 \\
+ResNet-50 & FT & AmpMix (Places) & 15.3$\pm$1.1 & 28.3$\pm$3.5 & 20.0$\pm$1.5 & 35.8$\pm$3.7 & 14.6$\pm$0.7 & 15.8$\pm$2.0 & 21.4$\pm$0.8 & 13.3$\pm$0.3 \\
+ResNet-50 & FT & BG-Places only & 17.9$\pm$2.6 & 27.0$\pm$1.5 & 23.5$\pm$3.5 & 35.2$\pm$2.1 & 16.0$\pm$1.8 & 19.4$\pm$4.6 & 34.0$\pm$1.0 & 9.7$\pm$0.7 \\
+ResNet-50 & FT & geom only & 11.7$\pm$3.9 & 48.1$\pm$10.8 & 12.2$\pm$3.0 & 44.9$\pm$6.0 & 14.5$\pm$6.0 & 6.0$\pm$1.4 & 19.3$\pm$8.8 & 16.7$\pm$1.3 \\
+\midrule
+ResNet-50 & LP & ERM & 25.4$\pm$0.4 & 33.1$\pm$0.2 & 29.9$\pm$0.5 & 38.5$\pm$0.1 & 21.2$\pm$0.2 & 31.6$\pm$0.7 & 34.8$\pm$1.2 & 27.3$\pm$0.2 \\
+\midrule
+ResNet-50 & LP-FT & ERM & 25.7$\pm$0.6 & 32.0$\pm$0.4 & 30.4$\pm$0.7 & 37.9$\pm$0.3 & 20.9$\pm$0.3 & 32.8$\pm$0.9 & 35.9$\pm$2.5 & 27.6$\pm$0.2 \\
+ResNet-50 & LP-FT & ColorJitter & 10.7$\pm$0.6 & 20.5$\pm$1.1 & 14.0$\pm$0.8 & 27.0$\pm$1.4 & 11.3$\pm$1.3 & 7.6$\pm$1.3 & 29.8$\pm$7.0 & 7.1$\pm$0.4 \\
+ResNet-50 & LP-FT & WB emulator & 26.7$\pm$0.5 & 33.6$\pm$0.5 & 31.2$\pm$0.5 & 38.8$\pm$0.3 & 21.5$\pm$0.3 & 33.5$\pm$0.7 & 43.9$\pm$2.7 & 27.7$\pm$0.1 \\
+ResNet-50 & LP-FT & AugMix + JSD & 31.0$\pm$1.9 & 60.8$\pm$1.5 & 28.9$\pm$0.8 & 53.4$\pm$0.7 & 32.1$\pm$2.8 & 28.4$\pm$0.5 & 36.8$\pm$1.4 & 31.0$\pm$0.3 \\
+ResNet-50 & LP-FT & BG-Places + geom & 40.2$\pm$1.5 & 64.0$\pm$1.2 & 34.3$\pm$1.6 & 58.6$\pm$0.9 & 48.0$\pm$0.9 & 26.4$\pm$4.5 & 43.0$\pm$2.7 & 31.5$\pm$1.6 \\
+ResNet-50 & LP-FT & MixStyle & 16.0$\pm$7.9 & 21.5$\pm$8.9 & 20.0$\pm$8.6 & 26.9$\pm$9.4 & 14.6$\pm$5.1 & 16.6$\pm$13.4 & 30.7$\pm$2.7 & 12.7$\pm$13.0 \\
+ResNet-50 & LP-FT & AmpMix (Places) & 24.7$\pm$0.5 & 44.7$\pm$1.5 & 29.1$\pm$0.6 & 45.9$\pm$0.4 & 19.9$\pm$0.1 & 31.3$\pm$1.1 & 39.5$\pm$0.4 & 27.8$\pm$0.4 \\
+ResNet-50 & LP-FT & BG-Places only & 17.8$\pm$0.1 & 27.3$\pm$0.3 & 23.6$\pm$0.0 & 35.9$\pm$0.3 & 18.8$\pm$0.4 & 14.2$\pm$0.4 & 34.3$\pm$0.5 & 12.8$\pm$1.1 \\
+ResNet-50 & LP-FT & geom only & 23.2$\pm$2.3 & 43.9$\pm$2.9 & 25.6$\pm$2.1 & 46.3$\pm$1.6 & 29.9$\pm$3.2 & 10.8$\pm$1.0 & 29.9$\pm$0.3 & 21.3$\pm$0.3 \\
+ResNet-50 & LP-FT & DANN & 25.4$\pm$0.4 & 32.1$\pm$0.7 & 30.0$\pm$0.1 & 37.8$\pm$0.3 & 20.9$\pm$0.4 & 31.9$\pm$0.3 & 35.3$\pm$0.8 & 27.4$\pm$0.3 \\
+ResNet-50 & LP-FT & LMMD & 25.4$\pm$0.4 & 32.1$\pm$0.7 & 30.0$\pm$0.1 & 37.8$\pm$0.3 & 20.9$\pm$0.4 & 31.9$\pm$0.3 & 35.3$\pm$0.8 & 27.4$\pm$0.3 \\
+ResNet-50 & LP-FT & BG + geom + DANN & 41.0$\pm$4.1 & 66.4$\pm$1.7 & 32.6$\pm$3.2 & 61.6$\pm$1.9 & 49.6$\pm$7.0 & 26.0$\pm$2.0 & 42.7$\pm$3.3 & 31.8$\pm$2.5 \\
+ResNet-50 & LP-FT & BG + geom + LMMD & 34.6$\pm$14.3 & 57.8$\pm$13.2 & 29.2$\pm$6.9 & 57.2$\pm$5.4 & 42.6$\pm$21.9 & 19.9$\pm$3.2 & 42.6$\pm$0.8 & 38.6$\pm$1.9 \\
+\midrule
+DeiT-S & FT & ERM & 21.1$\pm$1.2 & 40.0$\pm$4.9 & 24.6$\pm$0.9 & 44.5$\pm$3.2 & 23.7$\pm$4.1 & 14.6$\pm$3.5 & 37.6$\pm$5.6 & 21.3$\pm$1.4 \\
+\midrule
+DeiT-S & LP & ERM & 37.7$\pm$0.9 & 67.2$\pm$0.9 & 33.5$\pm$0.5 & 63.4$\pm$0.8 & 46.1$\pm$1.2 & 23.1$\pm$0.7 & 38.6$\pm$1.8 & 27.8$\pm$0.4 \\
+\midrule
+DeiT-S & LP-FT & ERM & 21.5$\pm$0.9 & 60.3$\pm$0.9 & 23.2$\pm$1.9 & 58.0$\pm$2.1 & 26.0$\pm$2.5 & 12.4$\pm$1.9 & 32.9$\pm$0.8 & 27.1$\pm$0.5 \\
+\end{longtable}}

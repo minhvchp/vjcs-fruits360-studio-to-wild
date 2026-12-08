@@ -1,0 +1,28 @@
+{
+ "exp_id": "E7-t3a-tra-E6-dann-erm-r50-LP-FT-byfruit-s0",
+ "base": "E6-dann-erm-r50-LP-FT-byfruit-s0",
+ "tta": "t3a",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E7-t3a-tra-E6-dann-erm-r50-LP-FT-byfruit-s0",
+   "family": "tta",
+   "method": "DANN+T3A",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "LP-FT",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.62911,
+   "target_top1": 0.33034,
+   "target_macro_acc": 0.32119,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 13,
+   "target_ece": 0.03271,
+   "train_gpu_hours": 0.0062,
+   "infer_ms_per_img": 0.8243
+  }
+ ]
+}

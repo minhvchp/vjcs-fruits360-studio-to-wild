@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-t3a-tra-E1-ERM-r50-FT-byfruit-s1",
+ "base": "E1-ERM-r50-FT-byfruit-s1",
+ "tta": "t3a",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-t3a-tra-E1-ERM-r50-FT-byfruit-s1",
+   "family": "tta",
+   "method": "ERM+T3A",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.62584,
+   "target_top1": 0.06539,
+   "target_macro_acc": 0.06321,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 33,
+   "target_ece": 0.76007,
+   "train_gpu_hours": 0.006,
+   "infer_ms_per_img": 0.7922
+  }
+ ]
+}

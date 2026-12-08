@@ -1,0 +1,31 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Fixes that use no target-domain images (E5), by-fruit split. F262: top-1 on Fruit-262 test (27{,}084 images);
+Clean: top-1 on the verified clean subset (2{,}156 images). Cost: training GPU-hours relative to ERM, averaged over the
+four backbone/protocol settings (includes on-the-fly augmentation). Mean$\pm$std over seeds (\%): $n{=}10$ seeds (0--9) for ERM and BG-Places + geom in the four by-fruit settings, for BG-Places only and geom only on ConvNeXt-T, and (where present) for the LMMD rows; $n{=}3$ seeds (0--2) for all other rows. Checkpoints selected on source validation (no target labels). $^{\uparrow}$/$^{\downarrow}$: significantly higher/lower than the reference row (image-level paired cluster bootstrap on the 27{,}084 Fruit-262 test images, paired on the seeds both rows share, Holm-corrected over 144 comparisons, $p<0.05$; seed-level tests in Table~\ref{tab:app-tests}). $^{\dagger k}$: in $k$ of the $n$ seeds the selected LP-FT checkpoint lies in the linear-probing phase. Reference row for
+$^{\uparrow}$/$^{\downarrow}$: ERM with the same backbone, protocol and seed (for 3-seed rows the test uses ERM seeds
+0--2, whereas the ERM row shows the 10-seed mean). Best per column in bold (means over different seed sets).}
+\label{tab:fixes}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l cc cc cc cc c}
+\toprule
+ & \multicolumn{2}{c}{ConvNeXt-T FT} & \multicolumn{2}{c}{ConvNeXt-T LP-FT} & \multicolumn{2}{c}{ResNet-50 FT} & \multicolumn{2}{c}{ResNet-50 LP-FT} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Method & F262 & Clean & F262 & Clean & F262 & Clean & F262 & Clean & Cost \\
+\midrule
+\multicolumn{10}{l}{\emph{Baseline}} \\
+ERM & 25.2$\pm$1.8 & 24.4$\pm$2.1 & 32.1$\pm$0.3 & 31.1$\pm$0.5 & 5.3$\pm$0.9 & 4.9$\pm$0.9 & 27.3$\pm$0.2$^{\dagger10}$ & 26.9$\pm$0.2 & 1.0$\times$ \\
+\multicolumn{10}{l}{\emph{Colour / illumination}} \\
+ColorJitter & 25.8$\pm$1.0$^{\uparrow}$ & 25.0$\pm$0.6 & 34.3$\pm$0.1$^{\uparrow}$ & 33.2$\pm$0.2 & 10.0$\pm$1.3$^{\uparrow}$ & 9.5$\pm$1.3 & 7.1$\pm$0.4$^{\downarrow}$ & 6.5$\pm$0.3 & 1.0$\times$ \\
+WB emulator & 25.5$\pm$1.4$^{\uparrow}$ & 24.0$\pm$1.5 & 33.4$\pm$0.2$^{\uparrow}$ & 31.8$\pm$0.3 & 6.8$\pm$1.9$^{\uparrow}$ & 6.4$\pm$2.1 & 27.7$\pm$0.1$^{\dagger3}$ & 26.9$\pm$0.1 & 1.0$\times$ \\
+AugMix + JSD & 24.9$\pm$1.7$^{\uparrow}$ & 23.4$\pm$2.0 & 32.7$\pm$0.2$^{\uparrow}$ & 30.7$\pm$0.7 & 13.2$\pm$0.8$^{\uparrow}$ & 12.9$\pm$0.4 & \textbf{31.0}$\pm$0.3$^{\uparrow}$$^{\dagger3}$ & \textbf{29.8}$\pm$0.3 & 5.4$\times$ \\
+\multicolumn{10}{l}{\emph{Background / geometry}} \\
+BG-Places + geom & \textbf{27.5}$\pm$0.9$^{\uparrow}$ & \textbf{26.6}$\pm$1.1 & \textbf{35.9}$\pm$0.5$^{\uparrow}$ & \textbf{33.9}$\pm$0.6 & \textbf{21.6}$\pm$1.4$^{\uparrow}$ & \textbf{20.9}$\pm$1.2 & 30.3$\pm$1.5$^{\uparrow}$$^{\dagger3}$ & 29.2$\pm$1.4 & 1.2$\times$ \\
+\multicolumn{10}{l}{\emph{Style / Fourier}} \\
+MixStyle & 15.0$\pm$1.6$^{\downarrow}$ & 13.5$\pm$1.4 & 24.6$\pm$0.2$^{\downarrow}$ & 22.7$\pm$0.4 & 8.2$\pm$0.4$^{\uparrow}$ & 7.2$\pm$0.6 & 12.7$\pm$13.0$^{\downarrow}$$^{\dagger1}$ & 12.0$\pm$12.8 & 1.0$\times$ \\
+AmpMix (Places) & 24.5$\pm$1.6$^{\uparrow}$ & 22.9$\pm$1.8 & 30.1$\pm$0.2$^{\downarrow}$ & 28.7$\pm$0.2 & 13.3$\pm$0.3$^{\uparrow}$ & 12.6$\pm$0.2 & 27.8$\pm$0.4$^{\dagger3}$ & 26.7$\pm$0.7 & 1.1$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table*}

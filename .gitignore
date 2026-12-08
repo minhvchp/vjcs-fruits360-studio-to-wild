@@ -1,0 +1,32 @@
+# Python / environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# Datasets (download separately, see README "Data")
+experiments/data/
+# Preprocessed image arrays
+experiments/cache/
+
+# Heavy experiment outputs (checkpoints, full probability files, image caches, logs)
+*.pt
+*.pth
+*.ckpt
+*.npy
+experiments/outputs/**/probs_*.npz
+experiments/outputs/**/preds_*.npz
+!experiments/outputs/preds_compact.npz
+experiments/outputs/*_log.txt
+experiments/outputs/**/*.jpg
+experiments/outputs/**/*.html
+experiments/outputs/e0/f360_images.csv
+experiments/outputs/e0/hash_*.csv
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

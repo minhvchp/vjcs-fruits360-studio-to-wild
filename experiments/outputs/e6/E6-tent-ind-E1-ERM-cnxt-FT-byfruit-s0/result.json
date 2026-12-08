@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-tent-ind-E1-ERM-cnxt-FT-byfruit-s0",
+ "base": "E1-ERM-cnxt-FT-byfruit-s0",
+ "tta": "tent",
+ "setting": "inductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-tent-ind-E1-ERM-cnxt-FT-byfruit-s0",
+   "family": "tta",
+   "method": "ERM+Tent",
+   "backbone": "convnext_tiny.fb_in1k",
+   "finetune": "FT",
+   "split": "by-fruit",
+   "seed": 0,
+   "selection": "source-val",
+   "setting": "inductive",
+   "source_acc": 0.69608,
+   "target_top1": 0.02223,
+   "target_macro_acc": 0.01852,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.0,
+   "target_n_collapsed": 53,
+   "target_ece": 0.97581,
+   "train_gpu_hours": 0.0069,
+   "infer_ms_per_img": 0.6259
+  }
+ ]
+}

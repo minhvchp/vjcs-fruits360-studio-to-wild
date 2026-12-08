@@ -1,0 +1,28 @@
+{
+ "exp_id": "E6-bnadapt-tra-E5-placesgeom-r50-FT-byfruit-s1",
+ "base": "E5-placesgeom-r50-FT-byfruit-s1",
+ "tta": "bnadapt",
+ "setting": "transductive",
+ "result_rows": [
+  {
+   "exp_id": "E6-bnadapt-tra-E5-placesgeom-r50-FT-byfruit-s1",
+   "family": "tta",
+   "method": "BG-Places+geom+BN-adapt",
+   "backbone": "resnet50.tv2_in1k",
+   "finetune": "FT",
+   "split": "by-fruit",
+   "seed": 1,
+   "selection": "source-val",
+   "setting": "transductive",
+   "source_acc": 0.61742,
+   "target_top1": 0.24646,
+   "target_macro_acc": 0.23908,
+   "target_worst_class_acc": 0.0,
+   "target_worst5_acc": 0.00932,
+   "target_n_collapsed": 11,
+   "target_ece": 0.38647,
+   "train_gpu_hours": 0.0033,
+   "infer_ms_per_img": 0.4424
+  }
+ ]
+}

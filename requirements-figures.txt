@@ -1,0 +1,9 @@
+# Separate environment for the journal-style figures (paper/scripts/figures_cnsplots.py, fig5_cnsplots.py).
+# cnsplots pulls in seaborn and pins its own pandas/numpy, so keep it apart from requirements-analysis.txt.
+# Versions are those used by the author.
+cnsplots==0.8.0
+matplotlib==3.11.2
+numpy==2.4.6
+pandas==2.3.3
+scipy==1.18.1
+seaborn==0.13.2

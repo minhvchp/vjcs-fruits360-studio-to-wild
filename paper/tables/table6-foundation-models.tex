@@ -1,0 +1,37 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Foundation-model baselines (C3), reported separately. \textbf{Caution:} CLIP (400M web image--text pairs) and DINOv2
+(LVD-142M, curated by retrieval from web images) were pre-trained on web imagery that may overlap in distribution, and
+possibly in individual images, with Fruit-262, whose collection process we could not verify; their Fruit-262 accuracy is
+therefore not a clean measure of studio-to-wild transfer and is not directly comparable to our ImageNet-1k-initialised
+models. Encoders are frozen; single deterministic run ($n{=}1$). $^{a}$Two prompts fixed before evaluation (P1: ``a photo
+of a \{\}.''; P2: ``a photo of \{\}, a type of fruit.''), species names only spell-corrected; both are reported, none
+selected. Linear probes: class-balanced multinomial logistic regression, $\lambda$ selected on Fruits-360 validation
+(no target data) or, for the label-using rows, on the labeled \texttt{oracle\_val} split. The DINOv2 Fruits-360 probe chose the
+largest $\lambda$ of the grid ($10^{-9}$--$10^{-2}$). Src: Fruits-360 by-fruit test top-1; F262: Fruit-262 test top-1;
+other columns as in Table~\ref{tab:app-full-src}.}
+\label{tab:foundation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l c ccccccc}
+\toprule
+Model & $n$ & Src & F262 & Macro & Worst-5 & \#Coll & ECE & Clean \\
+\midrule
+\multicolumn{9}{l}{\emph{No target labels (frozen web-pretrained encoders)}} \\
+CLIP ViT-B/16 zero-shot, prompt P1$^{a}$ & 1 & 38.6 & 71.3 & 71.1 & 10.0 & 3 & 2.7 & 69.8 \\
+CLIP ViT-B/16 zero-shot, prompt P2$^{a}$ & 1 & 41.5 & 76.3 & 76.0 & 9.0 & 1 & 4.6 & 75.8 \\
+CLIP ViT-B/16 linear probe on Fruits-360 train ($\lambda{=}$1e-06) & 1 & 68.2 & 31.0 & 30.6 & 0.0 & 16 & 23.9 & 30.4 \\
+DINOv2 ViT-B/14 linear probe on Fruits-360 train ($\lambda{=}$1e-02) & 1 & 82.8 & 58.0 & 57.0 & 4.1 & 2 & 9.1 & 55.9 \\
+\multicolumn{9}{l}{\emph{Our ImageNet-1k models, for comparison (ConvNeXt-T LP-FT, source-val)}} \\
+ERM (no target data) & 10 & 70.5$\pm$0.5 & 32.1$\pm$0.3 & 31.0$\pm$0.3 & 0.3$\pm$0.1 & 13.2$\pm$0.4 & 26.5$\pm$0.5 & 31.1$\pm$0.5 \\
+BG+geom (no target data) & 10 & 69.5$\pm$0.9 & 35.9$\pm$0.5 & 34.9$\pm$0.5 & 0.6$\pm$0.1 & 13.7$\pm$0.8 & 33.1$\pm$0.7 & 33.9$\pm$0.6 \\
+BG+geom + LMMD (unlabeled target) & 10 & 68.4$\pm$1.5 & 44.8$\pm$1.1 & 44.2$\pm$1.1 & 0.0$\pm$0.0 & 10.0$\pm$1.8 & 29.2$\pm$2.4 & 44.7$\pm$1.1 \\
+\midrule
+\multicolumn{9}{l}{\emph{Uses Fruit-262 labels (reference only)}} \\
+CLIP ViT-B/16 linear probe on labeled \texttt{adapt} ($\lambda{=}$3e-07) & 1 & 40.2 & 91.1 & 90.9 & 70.2 & 0 & 1.3 & 91.1 \\
+DINOv2 ViT-B/14 linear probe on labeled \texttt{adapt} ($\lambda{=}$1e-03) & 1 & 62.0 & 93.5 & 93.4 & 69.1 & 0 & 0.5 & 93.5 \\
+ConvNeXt-T FT on all labeled \texttt{adapt} (C2, last ckpt) & 3 & 47.8$\pm$0.8 & 91.3$\pm$0.1 & 91.0$\pm$0.1 & 68.8$\pm$0.6 & 0.0$\pm$0.0 & 3.7$\pm$0.1 & 90.3$\pm$0.2 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,41 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Cross-split near-duplicate check (B1/B2). \textbf{(a)} For each of the 27{,}084 Fruit-262 test images, the minimum
+64-bit pHash Hamming distance to any image of the reference set (all species). Cells: number of test images within the
+threshold (in parentheses: those whose nearest neighbour has the \emph{same} species). The split was built by
+clustering same-species near-duplicates (Hamming $\le 6$), so no same-species pair $\le 6$ can cross Fruit-262 splits;
+the 0-bit cross-species pairs (e.g.\ tamarillo/tomato, clementine/mandarine) are identical images carrying two labels in
+Fruit-262 (label noise), not leakage. \textbf{(b)} Sensitivity: top-1 (\%) on the full test set vs.\ after removing the
+975 test images within 8 bits of an \texttt{adapt} image (any species); LP-FT, seeds 0--2.}
+\label{tab:app-leak}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l r c cccc c}
+\toprule
+\multicolumn{8}{l}{\textbf{(a) Nearest-neighbour Hamming distance}} \\
+Test $\rightarrow$ reference & Ref.\ images & Median & $=0$ & $\le 4$ & $\le 6$ & $\le 8$ & $\le 8$ (\%) \\
+\midrule
+Fruit-262 test $\rightarrow$ \texttt{adapt} & 21{,}661 & 14 & 63 (0) & 99 (0) & 193 (0) & 975 (310) & 3.60 \\
+Fruit-262 test $\rightarrow$ \texttt{oracle\_val} & 5{,}379 & 16 & 16 (0) & 35 (0) & 66 (0) & 296 (116) & 1.09 \\
+Fruit-262 test $\rightarrow$ Fruits-360 (all splits) & 146{,}321 & 16 & 0 (0) & 26 (1) & 146 (6) & 760 (22) & 2.81 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{tabular}{l ccc ccc}
+\toprule
+\multicolumn{7}{l}{\textbf{(b) Sensitivity of Fruit-262 top-1 to removing near-duplicates of \texttt{adapt}}} \\
+ & \multicolumn{3}{c}{ConvNeXt-T LP-FT} & \multicolumn{3}{c}{ResNet-50 LP-FT} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Full & Filtered & $\Delta$ & Full & Filtered & $\Delta$ \\
+\midrule
+ERM & 32.0 & 31.6 & $-$0.34 & 27.6 & 27.3 & $-$0.28 \\
+BG+geom & 35.5 & 35.3 & $-$0.26 & 31.5 & 31.2 & $-$0.32 \\
+BG+geom + T3A (ind.) & 40.9 & 40.7 & $-$0.21 & 35.0 & 34.7 & $-$0.30 \\
+BG+geom + SHOT & 38.7 & 38.5 & $-$0.20 & 24.6 & 24.4 & $-$0.16 \\
+BG+geom + LMMD & 44.6 & 44.4 & $-$0.26 & 38.6 & 38.4 & $-$0.18 \\
+ERM + LMMD, oracle-lite & 35.0 & 34.8 & $-$0.16 & 31.0 & 30.7 & $-$0.24 \\
+\bottomrule
+\end{tabular}
+\end{table*}

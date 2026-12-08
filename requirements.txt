@@ -1,0 +1,25 @@
+# Full environment used for all experiments (training + evaluation + analysis).
+# Pinned from `pip freeze` of the authors' virtual environment (Python 3.12.10, Windows 11, CUDA 12.8 wheels).
+# Only direct dependencies (and packages whose version affects numerics) are pinned here; pip resolves the rest.
+# PyTorch CUDA 12.8 wheels are served from the PyTorch index:
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+timm==1.0.31
+open_clip_torch==4.2.2
+huggingface_hub==2.5.0
+safetensors==0.8.0
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pillow==13.0.0
+ImageHash==4.3.2
+PyWavelets==1.10.0
+pyarrow==26.0.1
+opencv-python-headless==5.1.0.95
+rembg==2.0.88
+onnxruntime==1.32.0
+scikit-image==0.26.0
+tqdm==4.70.1

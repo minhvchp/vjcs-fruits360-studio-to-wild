@@ -1,0 +1,61 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Synthetic decomposition of the gap (E2/E3; ERM models, seeds 0--2; mean$\pm$std over $n{=}3$ seeds; top-1 in \%).
+\textbf{(a) E2, forward bridge}: 3{,}240 by-fruit Fruits-360 test images (60/species) re-rendered with four factors switched
+on/off (BG: Places365 background; Col: colour/white-balance; Geom: scale, off-centre, 2--3 fruits; Qual: image quality).
+White: fruit re-pasted on white (all factors off); All: all four factors on; columns BG--Qual are exact Shapley values of
+each factor (in accuracy points, sum = All $-$ White), recomputed from \texttt{decomposition.csv}.
+\textbf{(b) E3, backward bridge}: the 2{,}156 clean Fruit-262 images, cumulatively: L0 original; L1 background replaced by
+white; L2 tight crop; L3 downsampled to 100\,px; left block all images, right block the 1{,}459 images whose rembg mask
+passed the quality check.}
+\label{tab:app-decomp}
+\scriptsize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{ll ccccccc}
+\toprule
+\multicolumn{9}{l}{\textbf{(a) E2 forward bridge (by-fruit models)}} \\
+Backbone & Prot. & White & All & BG & Col & Geom & Qual & All$-$White \\
+\midrule
+ConvNeXt-T & FT & 69.1$\pm$1.0 & 36.8$\pm$1.0 & -6.5$\pm$1.0 & -7.6$\pm$0.4 & -12.8$\pm$1.2 & -5.4$\pm$1.1 & -32.3$\pm$1.8 \\
+ConvNeXt-T & LP & 68.8$\pm$0.1 & 33.0$\pm$0.1 & -12.3$\pm$0.1 & -4.4$\pm$0.0 & -14.2$\pm$0.0 & -5.0$\pm$0.0 & -35.8$\pm$0.1 \\
+ConvNeXt-T & LP-FT & 70.9$\pm$0.3 & 40.6$\pm$0.4 & -8.7$\pm$0.1 & -5.4$\pm$0.4 & -11.5$\pm$0.6 & -4.7$\pm$0.1 & -30.4$\pm$0.4 \\
+ResNet-50 & FT & 64.7$\pm$1.3 & 7.4$\pm$0.6 & -23.0$\pm$1.3 & -6.0$\pm$0.6 & -26.6$\pm$1.4 & -1.7$\pm$0.7 & -57.3$\pm$1.6 \\
+ResNet-50 & LP & 67.4$\pm$0.2 & 17.2$\pm$0.4 & -23.7$\pm$0.6 & -5.0$\pm$0.1 & -20.2$\pm$0.1 & -1.3$\pm$0.1 & -50.2$\pm$0.6 \\
+ResNet-50 & LP-FT & 67.2$\pm$0.3 & 16.8$\pm$0.1 & -23.8$\pm$0.5 & -5.0$\pm$0.2 & -20.4$\pm$0.2 & -1.2$\pm$0.1 & -50.4$\pm$0.4 \\
+DeiT-S & FT & 68.5$\pm$1.0 & 25.9$\pm$1.2 & -12.8$\pm$0.4 & -7.6$\pm$0.1 & -16.1$\pm$1.1 & -6.0$\pm$1.0 & -42.6$\pm$0.2 \\
+DeiT-S & LP & 67.6$\pm$0.3 & 28.8$\pm$0.5 & -16.6$\pm$0.6 & -4.4$\pm$0.2 & -12.9$\pm$0.2 & -4.9$\pm$0.3 & -38.8$\pm$0.7 \\
+DeiT-S & LP-FT & 69.0$\pm$0.5 & 34.8$\pm$0.7 & -10.8$\pm$0.3 & -6.6$\pm$0.6 & -11.4$\pm$0.5 & -5.5$\pm$0.5 & -34.2$\pm$1.1 \\
+\bottomrule
+\end{tabular}
+
+\vspace{4pt}
+\begin{tabular}{lll cccc cccc}
+\toprule
+\multicolumn{11}{l}{\textbf{(b) E3 backward bridge}} \\
+ & & & \multicolumn{4}{c}{All 2{,}156 images} & \multicolumn{4}{c}{mask\_ok (1{,}459 images)} \\
+\cmidrule(lr){4-7}\cmidrule(lr){8-11}
+Split & Backbone & Prot. & L0 & L1 & L2 & L3 & L0 & L1 & L2 & L3 \\
+\midrule
+by-fruit & ConvNeXt-T & FT & 22.6$\pm$2.2 & 21.8$\pm$1.6 & 22.9$\pm$1.7 & 20.4$\pm$1.3 & 26.2$\pm$2.6 & 26.3$\pm$2.1 & 27.2$\pm$1.9 & 24.4$\pm$1.8 \\
+ & ConvNeXt-T & LP & 28.4$\pm$0.0 & 28.3$\pm$0.2 & 29.4$\pm$0.1 & 27.3$\pm$0.1 & 32.5$\pm$0.1 & 33.5$\pm$0.3 & 34.5$\pm$0.2 & 32.6$\pm$0.1 \\
+ & ConvNeXt-T & LP-FT & 31.0$\pm$0.1 & 28.7$\pm$0.3 & 29.7$\pm$0.5 & 27.0$\pm$0.4 & 34.8$\pm$0.5 & 34.6$\pm$0.2 & 35.3$\pm$0.6 & 32.5$\pm$0.3 \\
+ & ResNet-50 & FT & 4.7$\pm$1.3 & 5.8$\pm$1.1 & 7.5$\pm$0.9 & 12.7$\pm$0.5 & 6.0$\pm$1.8 & 7.2$\pm$1.0 & 8.5$\pm$1.4 & 14.9$\pm$0.8 \\
+ & ResNet-50 & LP & 26.9$\pm$0.1 & 24.6$\pm$0.1 & 25.6$\pm$0.2 & 22.6$\pm$0.1 & 30.5$\pm$0.4 & 30.0$\pm$0.1 & 30.7$\pm$0.2 & 27.7$\pm$0.1 \\
+ & ResNet-50 & LP-FT & 27.0$\pm$0.2 & 24.6$\pm$0.7 & 25.6$\pm$0.1 & 23.0$\pm$0.1 & 30.5$\pm$0.6 & 30.1$\pm$0.9 & 30.6$\pm$0.3 & 27.9$\pm$0.1 \\
+ & DeiT-S & FT & 20.8$\pm$1.2 & 19.0$\pm$0.9 & 19.4$\pm$0.3 & 17.4$\pm$0.4 & 23.7$\pm$0.9 & 22.7$\pm$0.8 & 23.0$\pm$0.3 & 20.9$\pm$0.3 \\
+ & DeiT-S & LP & 26.8$\pm$0.3 & 25.8$\pm$0.4 & 27.2$\pm$0.1 & 26.0$\pm$0.8 & 30.0$\pm$0.2 & 30.7$\pm$0.4 & 31.9$\pm$0.2 & 30.7$\pm$0.8 \\
+ & DeiT-S & LP-FT & 25.8$\pm$0.6 & 25.0$\pm$0.6 & 25.1$\pm$0.7 & 22.9$\pm$0.8 & 28.8$\pm$0.9 & 29.8$\pm$0.6 & 29.7$\pm$0.8 & 27.4$\pm$0.7 \\
+\midrule
+orig & ConvNeXt-T & FT & 25.4$\pm$1.7 & 23.1$\pm$1.1 & 23.6$\pm$1.2 & 19.9$\pm$0.5 & 28.6$\pm$2.0 & 28.3$\pm$1.4 & 28.2$\pm$1.5 & 23.8$\pm$0.7 \\
+ & ConvNeXt-T & LP & 31.3$\pm$0.1 & 29.4$\pm$0.1 & 30.8$\pm$0.3 & 28.5$\pm$0.1 & 35.8$\pm$0.2 & 35.4$\pm$0.1 & 36.9$\pm$0.3 & 34.3$\pm$0.2 \\
+ & ConvNeXt-T & LP-FT & 33.5$\pm$0.0 & 31.0$\pm$0.2 & 31.4$\pm$0.1 & 27.9$\pm$0.1 & 37.5$\pm$0.1 & 37.5$\pm$0.3 & 37.9$\pm$0.4 & 33.8$\pm$0.2 \\
+ & ResNet-50 & FT & 6.8$\pm$1.2 & 8.2$\pm$1.5 & 8.8$\pm$0.4 & 14.2$\pm$0.9 & 8.6$\pm$1.7 & 10.2$\pm$1.6 & 10.2$\pm$0.3 & 17.1$\pm$0.8 \\
+ & ResNet-50 & LP & 27.6$\pm$0.1 & 24.5$\pm$0.1 & 25.1$\pm$0.0 & 22.7$\pm$0.3 & 31.8$\pm$0.1 & 30.2$\pm$0.1 & 31.1$\pm$0.0 & 28.1$\pm$0.4 \\
+ & ResNet-50 & LP-FT & 4.7$\pm$0.1 & 5.0$\pm$0.4 & 6.6$\pm$0.4 & 17.9$\pm$0.7 & 5.1$\pm$0.4 & 6.1$\pm$0.5 & 7.4$\pm$0.4 & 21.9$\pm$0.7 \\
+ & DeiT-S & FT & 22.0$\pm$1.6 & 20.0$\pm$1.7 & 20.5$\pm$1.9 & 18.8$\pm$1.5 & 24.9$\pm$1.8 & 23.9$\pm$1.2 & 24.2$\pm$1.9 & 22.4$\pm$1.6 \\
+ & DeiT-S & LP & 30.5$\pm$0.4 & 28.6$\pm$0.2 & 29.3$\pm$0.1 & 27.6$\pm$0.1 & 33.8$\pm$0.4 & 34.2$\pm$0.1 & 34.6$\pm$0.1 & 32.9$\pm$0.1 \\
+ & DeiT-S & LP-FT & 30.9$\pm$0.5 & 28.1$\pm$0.3 & 27.7$\pm$0.6 & 24.7$\pm$0.9 & 34.5$\pm$0.6 & 33.5$\pm$0.4 & 33.2$\pm$0.9 & 29.8$\pm$1.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}

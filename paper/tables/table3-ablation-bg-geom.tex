@@ -1,0 +1,27 @@
+% Generated automatically by paper/scripts/tables.py; do not edit by hand
+\begin{table*}[t]
+\centering
+\caption{Background/geometry ablation (E7a + E5 + C5), no target images. BG-Places only: fruit pasted on a Places365
+background at its original position and scale; geom only: 1--3 rescaled, shifted, flipped copies of the fruit on a white
+background; BG-Places + geom: both. $^{b}$Stronger generic geometric baseline: ERM with RandomResizedCrop area range
+0.08--1 (torchvision default) instead of 0.7--1, $n{=}3$. F262: Fruit-262 top-1; \#Coll: species with accuracy $<5\%$
+(of 54). Mean$\pm$std over seeds (\%): $n{=}10$ seeds (0--9) for ERM and BG-Places + geom in the four by-fruit settings, for BG-Places only and geom only on ConvNeXt-T, and (where present) for the LMMD rows; $n{=}3$ seeds (0--2) for all other rows. Checkpoints selected on source validation (no target labels). $^{\uparrow}$/$^{\downarrow}$: significantly higher/lower than the reference row (image-level paired cluster bootstrap on the 27{,}084 Fruit-262 test images, paired on the seeds both rows share, Holm-corrected over 144 comparisons, $p<0.05$; seed-level tests in Table~\ref{tab:app-tests}). $^{\dagger k}$: in $k$ of the $n$ seeds the selected LP-FT checkpoint lies in the linear-probing phase. Reference row for $^{\uparrow}$/$^{\downarrow}$: ERM. $^{\star}$: BG-Places + geom is
+significantly better than \emph{both} single-component variants; $^{\diamond}$: BG-Places + geom is significantly better
+than ERM + strong RRC. Best per column in bold.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{l cc cc cc cc}
+\toprule
+ & \multicolumn{2}{c}{ConvNeXt-T FT} & \multicolumn{2}{c}{ConvNeXt-T LP-FT} & \multicolumn{2}{c}{ResNet-50 FT} & \multicolumn{2}{c}{ResNet-50 LP-FT} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Training data & F262 & \#Coll & F262 & \#Coll & F262 & \#Coll & F262 & \#Coll \\
+\midrule
+ERM (RRC area 0.7--1; no BG, no geom) & 25.2$\pm$1.8 & 18.6$\pm$1.6 & 32.1$\pm$0.3 & 13.2$\pm$0.4 & 5.3$\pm$0.9 & 41.5$\pm$2.4 & 27.3$\pm$0.2$^{\dagger10}$ & 17.8$\pm$0.8 \\
+ERM + strong RRC (area 0.08--1)$^{b}$ & 24.7$\pm$1.7$^{\uparrow}$ & 17.7$\pm$1.2 & 30.6$\pm$0.4$^{\downarrow}$ & 13.3$\pm$2.1 & 5.2$\pm$1.1 & 43.0$\pm$5.3 & 26.7$\pm$0.2$^{\downarrow}$$^{\dagger3}$ & 19.0$\pm$1.0 \\
++ BG-Places only & \textbf{29.0}$\pm$1.2$^{\uparrow}$ & 16.5$\pm$1.6 & 33.9$\pm$0.3$^{\uparrow}$ & 12.7$\pm$0.7 & 9.7$\pm$0.7$^{\uparrow}$ & 37.0$\pm$2.0 & 12.8$\pm$1.1$^{\downarrow}$ & 29.3$\pm$0.6 \\
++ geom only & 27.9$\pm$1.0$^{\uparrow}$ & 14.0$\pm$1.4 & 34.0$\pm$0.3$^{\uparrow}$ & 12.9$\pm$1.6 & 16.7$\pm$1.3$^{\uparrow}$ & 21.0$\pm$1.7 & 21.3$\pm$0.3$^{\downarrow}$ & 17.7$\pm$2.1 \\
++ BG-Places + geom & 27.5$\pm$0.9$^{\uparrow}$$^{\diamond}$ & 15.9$\pm$1.3 & \textbf{35.9}$\pm$0.5$^{\uparrow}$$^{\star}$$^{\diamond}$ & 13.7$\pm$0.8 & \textbf{21.6}$\pm$1.4$^{\uparrow}$$^{\star}$$^{\diamond}$ & 16.1$\pm$1.3 & \textbf{30.3}$\pm$1.5$^{\uparrow}$$^{\star}$$^{\diamond}$$^{\dagger3}$ & 12.6$\pm$1.7 \\
+\bottomrule
+\end{tabular}
+\end{table*}
