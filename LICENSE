@@ -23,8 +23,8 @@ SOFTWARE.
 -------------------------------------------------------------------------------
 SCOPE OF THIS LICENSE
 
-The MIT License above applies ONLY to the source code written by the authors
-(the *.py and *.sh files under thuc-nghiem/scripts/ and ban-thao/scripts/).
+The MIT License above applies ONLY to the source code written by the author
+(the *.py and *.sh files under experiments/scripts/ and paper/scripts/).
 
 It does NOT apply to:
   * The datasets Fruits-360 (CC BY-SA 4.0), Fruit-262 (CC0 1.0 per its Kaggle
@@ -35,11 +35,13 @@ It does NOT apply to:
   * Third-party code used at run time but not included here (e.g.
     WB_color_augmenter by Afifi & Brown, MIT License; pretrained weights
     obtained through timm / open_clip, under their respective licenses).
-  * Derived metadata files in du-lieu/ and thuc-nghiem/outputs/ that list file
-    names, perceptual hashes, class names or split assignments of the above
-    datasets. These are provided for reproducibility only; any use must also
-    respect the license of the dataset they refer to (e.g. split/hash lists of
-    Fruits-360 images are derived from a CC BY-SA 4.0 dataset).
-  * The experimental result files (CSV/JSON/NPZ) are released by the authors
-    for reproducibility of the paper. [PLACEHOLDER: choose a license for the
-    result files, e.g. CC BY 4.0, before publication.]
+  * The experimental result files and released lists (CSV/JSON/NPZ files in
+    data/ and experiments/outputs/, and the generated tables and figures in
+    paper/tables/ and paper/figures/). These are licensed under the Creative
+    Commons Attribution 4.0 International License (CC BY 4.0,
+    https://creativecommons.org/licenses/by/4.0/). Files that list file names,
+    perceptual hashes, class names or split assignments of the above datasets
+    refer to those datasets; any use of the images themselves must also respect
+    the license of the dataset concerned (e.g. Fruits-360, CC BY-SA 4.0).
+  * The model checkpoints archived on Zenodo (https://doi.org/10.5281/zenodo.24961106),
+    which are licensed under CC BY-SA 4.0.
